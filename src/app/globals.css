@@ -1,0 +1,118 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: light;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    /* Compensa o header fixo quando a navegacao usa ancoras */
+    scroll-padding-top: 5.5rem;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  /* Respeita quem desativou animacao no sistema */
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+
+  body {
+    @apply bg-areia-50 text-mata-900 font-sans antialiased;
+    font-size: 1rem;
+    line-height: 1.7;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-serif font-light text-balance;
+  }
+
+  ::selection {
+    @apply bg-mata-800 text-areia-100;
+  }
+
+  :focus-visible {
+    @apply outline-none ring-2 ring-mata-600 ring-offset-2 ring-offset-areia-50;
+  }
+}
+
+@layer components {
+  .container-site {
+    @apply mx-auto w-full max-w-[76rem] px-6 sm:px-8 lg:px-12;
+  }
+
+  .section {
+    @apply py-section;
+  }
+
+  .eyebrow {
+    @apply font-sans text-[0.7rem] font-medium uppercase tracking-[0.28em];
+  }
+
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-full px-7 py-3.5 text-sm font-medium tracking-wide transition-all duration-500 ease-calm disabled:cursor-not-allowed disabled:opacity-60;
+  }
+
+  .btn-primary {
+    @apply btn bg-mata-800 text-areia-100 hover:bg-mata-700 hover:shadow-lg hover:shadow-mata-900/15;
+  }
+
+  .btn-ghost {
+    @apply btn border border-mata-900/20 text-mata-900 hover:border-mata-900/50 hover:bg-mata-900/[0.04];
+  }
+
+  .btn-light {
+    @apply btn border border-areia-100/35 text-areia-100 hover:border-areia-100/70 hover:bg-areia-100/10;
+  }
+
+  .field-label {
+    @apply mb-2 block text-xs font-medium uppercase tracking-[0.14em] text-pedra-700;
+  }
+
+  .field {
+    @apply w-full rounded-xl border border-mata-900/15 bg-areia-50 px-4 py-3 text-base text-mata-900 transition-colors duration-300 placeholder:text-pedra-500/70 hover:border-mata-900/30 focus:border-mata-600 focus:outline-none focus:ring-1 focus:ring-mata-600;
+  }
+
+  .hairline {
+    @apply h-px w-full bg-mata-900/10;
+  }
+
+  /* Textura sutil de papel/pedra, sem peso de imagem */
+  .grain::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    opacity: 0.035;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .text-pretty {
+    text-wrap: pretty;
+  }
+
+  .mask-fade-b {
+    mask-image: linear-gradient(to bottom, black 55%, transparent 100%);
+    -webkit-mask-image: linear-gradient(to bottom, black 55%, transparent 100%);
+  }
+}

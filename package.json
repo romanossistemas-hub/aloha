@@ -1,0 +1,22 @@
+{
+  "name": "aloha-malie-site",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Site institucional - casa de retiro e recovery em Sao Conrado, Rio de Janeiro (Etapa 1)",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "next": "14.2.15",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "autoprefixer": "10.4.20",
+    "postcss": "8.4.47",
+    "tailwindcss": "3.4.14"
+  }
+}

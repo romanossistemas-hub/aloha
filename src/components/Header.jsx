@@ -1,0 +1,155 @@
+'use client';
+
+import { useEffect, useState } from 'react';
+import Link from 'next/link';
+import LocaleSwitcher from './LocaleSwitcher';
+import { siteConfig } from '@/content/site.config';
+
+export default function Header({ locale, dict }) {
+  const [scrolled, setScrolled] = useState(false);
+  const [open, setOpen] = useState(false);
+
+  const links = [
+    { href: '#a-casa', label: dict.nav.house },
+    { href: '#experiencias', label: dict.nav.experiences },
+    { href: '#planos', label: dict.nav.plans },
+    { href: '#retiros', label: dict.nav.retreats },
+    { href: '#cursos', label: dict.nav.events },
+    { href: '#sobre', label: dict.nav.about },
+  ];
+
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 24);
+    onScroll();
+    window.addEventListener('scroll', onScroll, { passive: true });
+    return () => window.removeEventListener('scroll', onScroll);
+  }, []);
+
+  useEffect(() => {
+    document.body.style.overflow = open ? 'hidden' : '';
+    return () => {
+      document.body.style.overflow = '';
+    };
+  }, [open]);
+
+  useEffect(() => {
+    const onKey = (event) => event.key === 'Escape' && setOpen(false);
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, []);
+
+  // Sobre o hero o header e transparente com texto claro; depois inverte.
+  const light = !scrolled && !open;
+
+  return (
+    <>
+      <a
+        href="#conteudo"
+        className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[60] focus:rounded-full focus:bg-mata-800 focus:px-5 focus:py-2 focus:text-sm focus:text-areia-100"
+      >
+        {dict.nav.skipToContent}
+      </a>
+
+      <header
+        className={`fixed inset-x-0 top-0 z-50 transition-all duration-700 ease-calm ${
+          scrolled
+            ? 'border-b border-mata-900/10 bg-areia-50/85 py-3 backdrop-blur-md'
+            : 'border-b border-transparent py-6'
+        }`}
+      >
+        <div className="container-site flex items-center justify-between gap-6">
+          <Link
+            href={`/${locale}`}
+            className={`font-serif text-xl leading-none tracking-[0.06em] transition-colors duration-500 ${
+              light ? 'text-areia-100' : 'text-mata-900'
+            }`}
+          >
+            <span className="font-medium">{siteConfig.brandNameParts[0]}</span>{' '}
+            <span className="font-light italic">{siteConfig.brandNameParts[1]}</span>
+          </Link>
+
+          <nav className="hidden items-center gap-8 lg:flex" aria-label={dict.nav.menu}>
+            {links.map((link) => (
+              <a
+                key={link.href}
+                href={link.href}
+                className={`text-[0.82rem] tracking-wide transition-colors duration-300 ${
+                  light
+                    ? 'text-areia-100/75 hover:text-areia-100'
+                    : 'text-mata-900/65 hover:text-mata-900'
+                }`}
+              >
+                {link.label}
+              </a>
+            ))}
+          </nav>
+
+          <div className="flex items-center gap-4">
+            <LocaleSwitcher
+              current={locale}
+              label={dict.common.languageLabel}
+              tone={light ? 'light' : 'dark'}
+            />
+
+            <a
+              href="#contato"
+              className={`hidden rounded-full px-5 py-2.5 text-[0.8rem] font-medium tracking-wide transition-all duration-500 sm:inline-flex ${
+                light
+                  ? 'border border-areia-100/40 text-areia-100 hover:bg-areia-100 hover:text-mata-900'
+                  : 'bg-mata-800 text-areia-100 hover:bg-mata-700'
+              }`}
+            >
+              {dict.nav.cta}
+            </a>
+
+            <button
+              type="button"
+              onClick={() => setOpen((value) => !value)}
+              aria-expanded={open}
+              aria-controls="menu-mobile"
+              aria-label={open ? dict.nav.close : dict.nav.menu}
+              className={`flex h-10 w-10 items-center justify-center lg:hidden ${
+                light ? 'text-areia-100' : 'text-mata-900'
+              }`}
+            >
+              <span className="relative block h-3 w-6">
+                <span
+                  className={`absolute left-0 block h-px w-6 bg-current transition-all duration-400 ease-calm ${
+                    open ? 'top-1.5 rotate-45' : 'top-0'
+                  }`}
+                />
+                <span
+                  className={`absolute left-0 block h-px w-6 bg-current transition-all duration-400 ease-calm ${
+                    open ? 'top-1.5 -rotate-45' : 'top-3'
+                  }`}
+                />
+              </span>
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <div
+        id="menu-mobile"
+        hidden={!open}
+        className="fixed inset-0 z-40 bg-areia-50 px-6 pb-10 pt-28 lg:hidden"
+      >
+        <nav className="flex flex-col" aria-label={dict.nav.menu}>
+          {[...links, { href: '#contato', label: dict.nav.contact }].map((link, index) => (
+            <a
+              key={link.href}
+              href={link.href}
+              onClick={() => setOpen(false)}
+              className="border-b border-mata-900/10 py-5 font-serif text-3xl font-light text-mata-900"
+              style={{ animationDelay: `${index * 45}ms` }}
+            >
+              {link.label}
+            </a>
+          ))}
+        </nav>
+
+        <p className="mt-10 max-w-measure text-sm text-pedra-700">{siteConfig.location[locale]}</p>
+      </div>
+    </>
+  );
+}

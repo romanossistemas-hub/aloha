@@ -1,0 +1,472 @@
+{
+  "meta": {
+    "title": "Aloha Malie — casa de retiro e recovery em São Conrado, Rio de Janeiro",
+    "description": "Massagem terapêutica, recovery, movimento e hospedagem de retiro ao pé da Pedra da Gávea. Poucas pessoas por vez, a cerca de 30 minutos da Zona Sul.",
+    "keywords": "massagem terapêutica Rio de Janeiro, recovery São Conrado, sauna e banheira de gelo, retiro Rio de Janeiro, Lomi Lomi, Thai, Deep Tissue, yoga São Conrado"
+  },
+  "nav": {
+    "house": "A Casa",
+    "experiences": "Experiências",
+    "plans": "Planos",
+    "retreats": "Retiros",
+    "events": "Cursos e Eventos",
+    "about": "Sobre",
+    "contact": "Contato",
+    "cta": "Agendar",
+    "menu": "Menu",
+    "close": "Fechar",
+    "skipToContent": "Ir para o conteúdo"
+  },
+  "hero": {
+    "eyebrow": "São Conrado · Rio de Janeiro",
+    "titleLine1": "Respire",
+    "titleLine2": "mais devagar",
+    "lead": "Uma casa ao pé da Pedra da Gávea, cercada de Mata Atlântica, com riacho ao lado e som de cachoeira. Massagem terapêutica, recovery, movimento e poucos hóspedes por vez.",
+    "primaryCta": "Agendar uma sessão",
+    "secondaryCta": "Conhecer a casa",
+    "note": "A cerca de 30 minutos da Zona Sul. Sem voo, sem traslado, sem estrada."
+  },
+  "manifesto": {
+    "lines": [
+      "A saída do caos não precisa de passagem aérea.",
+      "Aqui o cuidado é feito por mão humana, com tempo e silêncio.",
+      "Você chega no barulho e vai embora sabendo o que fazer na segunda-feira."
+    ],
+    "body": "A casa funciona como portal e como ponte: bem-estar, terapias integrativas, comunidade e hospedagem no mesmo endereço. O eixo é detox, autocuidado e autoconhecimento. Cuidado de verdade, sem promessa milagrosa."
+  },
+  "paths": {
+    "title": "Três caminhos",
+    "intro": "Escolha pelo tempo que você tem.",
+    "items": [
+      {
+        "duration": "Algumas horas",
+        "title": "Cuidar do corpo",
+        "body": "Massagem terapêutica, sauna, banheira de gelo, jacuzzi e chuveirão. Entra e sai no mesmo dia.",
+        "cta": "Ver experiências",
+        "href": "#experiencias"
+      },
+      {
+        "duration": "Alguns dias",
+        "title": "Ficar na casa",
+        "body": "Hospedagem de retiro com pensão completa, alimentação viva pela manhã e pela noite, e o terreno inteiro à disposição.",
+        "cta": "Ver retiros e hospedagem",
+        "href": "#retiros"
+      },
+      {
+        "duration": "Uma manhã, uma tarde",
+        "title": "Participar de um curso",
+        "body": "Yoga, breathwork, meditação, rituais e formações no salão de prática. Um grupo por vez.",
+        "cta": "Ver agenda",
+        "href": "#cursos"
+      }
+    ]
+  },
+  "house": {
+    "eyebrow": "A Casa",
+    "title": "1.250 m² de terreno, Mata Atlântica em volta e um riacho ao lado",
+    "body": "Três funções no mesmo endereço: recovery center, estúdio de movimento e pousada de retiro. É a continuação de duas casas anteriores do mesmo time, agora reunidas em endereço próprio, onde os responsáveis também moram.",
+    "features": [
+      { "title": "Sauna", "body": "Calor seco, sessões conduzidas ou livres." },
+      { "title": "Banheira de gelo", "body": "Imersão fria com acompanhamento de respiração." },
+      { "title": "Jacuzzi", "body": "Água quente ao ar livre, de frente para a mata." },
+      { "title": "Chuveirão", "body": "Contraste imediato, no jardim." },
+      { "title": "Salão de prática", "body": "Espaço para yoga, breathwork, cursos e cerimônias." },
+      { "title": "Jardim e mata", "body": "Terreno inteiro cercado de Mata Atlântica, com som de cachoeira." }
+    ],
+    "quiet": {
+      "title": "Discrição é premissa",
+      "body": "Poucas pessoas por vez, por opção. Nada de movimento intenso, som alto ou aglomeração. O silêncio é parte do que a casa oferece — e do acordo com a vizinhança."
+    },
+    "galleryNote": "O ensaio fotográfico da casa está sendo produzido. As imagens definitivas entram aqui."
+  },
+  "experiences": {
+    "eyebrow": "Experiências",
+    "title": "A massagem é o centro, não um item de menu",
+    "intro": "Trabalho de padrão internacional, com leitura do corpo antes de qualquer toque.",
+    "items": [
+      {
+        "title": "Massagem terapêutica",
+        "body": "Thai, Deep Tissue e Lomi Lomi, com trabalho complementar de pedras quentes, ventosas e outros recursos, conforme o que o corpo pede no dia.",
+        "meta": "Sessão de 1h"
+      },
+      {
+        "title": "Recovery",
+        "body": "Sauna, banheira de gelo, jacuzzi e chuveirão em sequência de contraste. Útil para quem treina e para quem passa o dia sentado.",
+        "meta": "Avulso ou liberado no plano"
+      },
+      {
+        "title": "Movimento e yoga",
+        "body": "Yoga, breathwork, meditação e práticas de movimento no salão. Em grupo pequeno ou individual.",
+        "meta": "Aulas e sessões"
+      },
+      {
+        "title": "Alimentação viva",
+        "body": "Pela manhã e pela noite, para quem está hospedado. Comida de verdade, preparada na casa.",
+        "meta": "Para hóspedes"
+      },
+      {
+        "title": "Aterramento e geobiologia",
+        "body": "Terapias de aterramento com a Pedra da Gávea como âncora do lugar.",
+        "meta": "Sob agendamento"
+      },
+      {
+        "title": "Trilhas e cultura",
+        "body": "Curadoria da experiência inteira, com guias de trilha e parceiros locais da região.",
+        "meta": "Extra contratável"
+      }
+    ],
+    "priceNote": "Sessão de 1h a R$ 400 no lançamento (valor cheio R$ 500). Pacote de apresentação para vizinhos: 3h por R$ 900.",
+    "cta": "Agendar uma sessão"
+  },
+  "plans": {
+    "eyebrow": "Planos",
+    "title": "Uma rotina, não uma visita",
+    "intro": "Quem entra no plano mensal tem massagem todo mês e recovery liberado o mês inteiro. Em vez de desconto, a gente libera o acesso.",
+    "cards": [
+      {
+        "name": "Plano com a equipe",
+        "price": "R$ 1.200",
+        "period": "por mês",
+        "highlight": false,
+        "includes": [
+          "4h de massagem por mês",
+          "Sauna e banheira de gelo liberadas o mês inteiro",
+          "Aula de yoga em grupo",
+          "Desconto nas aulas especiais"
+        ]
+      },
+      {
+        "name": "Plano com o Renato",
+        "price": "R$ 1.800",
+        "period": "por mês",
+        "highlight": true,
+        "includes": [
+          "4h de massagem por mês com o Renato",
+          "Sauna e banheira de gelo liberadas o mês inteiro",
+          "Aula de yoga em grupo",
+          "Prioridade de horário"
+        ]
+      }
+    ],
+    "lockedTitle": "Valor travado",
+    "lockedBody": "Versões trimestral, semestral e anual ficam sem reajuste pelo período contratado. Taxa de adesão simbólica de R$ 200 para os primeiros membros.",
+    "trialTitle": "Começa por uma sessão avulsa",
+    "trialBody": "O plano mensal não é vendido de primeira. A gente pede que você venha uma vez, sinta o trabalho e converse com a equipe. Se fizer sentido para os dois lados, a mensalidade entra depois.",
+    "cta": "Conversar sobre o plano",
+    "paymentNote": "A cobrança recorrente entra no ar em breve. Por enquanto, a adesão é combinada por conversa."
+  },
+  "retreats": {
+    "eyebrow": "Retiros e Hospedagem",
+    "title": "Poucos hóspedes, um grupo por vez",
+    "intro": "De 2 a 12 pessoas. A casa não recebe dois grupos ao mesmo tempo, então o terreno inteiro fica com quem está hospedado.",
+    "includedTitle": "O que está incluído na diária",
+    "included": [
+      "Café da manhã e jantar com alimentação viva",
+      "Sauna, banheira de gelo, jacuzzi e chuveirão",
+      "Aula de yoga em grupo",
+      "Eventos sazonais da casa",
+      "O terreno inteiro, sem divisão com outro grupo"
+    ],
+    "priceNote": "Diária de R$ 900 a R$ 1.350, conforme o formato e o número de pessoas.",
+    "extrasTitle": "Extras contratáveis",
+    "extras": [
+      "Churrasqueira",
+      "Aluguel do salão de prática",
+      "Trilhas com guias parceiros",
+      "Sessões individuais de massagem"
+    ],
+    "exitPlanTitle": "Plano de ação na saída",
+    "exitPlanBody": "Ninguém vai embora só com a sensação boa. Cada hóspede recebe uma sugestão prática de como levar aquilo para a rotina: o que manter, o que evitar e por onde continuar. É o que separa um fim de semana agradável de uma mudança que dura.",
+    "noAlcoholTitle": "Nos retiros guiados não há álcool nem música",
+    "noAlcoholBody": "É escolha de experiência, não regra de convento. O silêncio faz parte do desenho desses dias.",
+    "comingSoonTitle": "A hospedagem abre em breve",
+    "comingSoonBody": "As reservas ainda não estão abertas. Deixe seu contato e avisamos quando as primeiras datas entrarem.",
+    "cta": "Pedir uma reserva",
+    "waitlistCta": "Entrar na lista de espera"
+  },
+  "events": {
+    "eyebrow": "Cursos e Eventos",
+    "title": "O salão também recebe o trabalho de outras pessoas",
+    "intro": "Yoga, breathwork, meditação, rituais, cerimônias, cursos e formações. Para quem organiza, o salão de prática fica disponível para aluguel.",
+    "cards": [
+      {
+        "title": "Agenda da casa",
+        "body": "Aulas regulares, encontros sazonais e práticas abertas. A agenda é divulgada por e-mail antes de ir para as redes."
+      },
+      {
+        "title": "Aluguel do salão",
+        "body": "Para cursos, rituais, cerimônias e formações, com uso do jardim e do recovery combinado à parte."
+      },
+      {
+        "title": "Comunidade do entorno",
+        "body": "Yoga, breathwork e filosofia com vizinhos e com o colégio público da própria rua."
+      }
+    ],
+    "emptyTitle": "Ainda não há datas publicadas",
+    "emptyBody": "A primeira agenda sai junto com a abertura da casa. Quem está na lista recebe antes.",
+    "cta": "Receber a agenda"
+  },
+  "about": {
+    "eyebrow": "Sobre",
+    "title": "Duas casas viraram uma",
+    "body": [
+      "Renato Pires e Manuela Nogueira conduzem o trabalho. Antes disso vieram o Aloha Sabai Spa e a Mana House, duas casas do mesmo time, agora reunidas em endereço próprio — onde os dois também moram.",
+      "A palavra Aloha ficou. Vem das operações anteriores, tem ligação com o surf e com a filosofia havaiana que orienta o trabalho: cuidar de quem chega como se fosse da casa.",
+      "O método é simples de descrever e difícil de encontrar: leitura do corpo, massagem de padrão internacional, contraste de calor e frio, respiração e um plano para depois. Sem promessa de cura, sem discurso de autoajuda."
+    ],
+    "quote": "Cuidado de verdade, sem promessa milagrosa.",
+    "statsTitle": "A casa em números",
+    "stats": [
+      { "value": "1.250 m²", "label": "de terreno cercado de Mata Atlântica" },
+      { "value": "2 a 12", "label": "pessoas por grupo, um grupo por vez" },
+      { "value": "~30 min", "label": "da Zona Sul, sem voo e sem estrada" }
+    ]
+  },
+  "convenience": {
+    "title": "O retiro que cabe no meio da semana",
+    "body": "A maior parte das casas de retiro exige voo, traslado e dois dias só de deslocamento. Esta fica a cerca de 30 minutos da Zona Sul do Rio. Você almoça em casa, passa a tarde na mata e dorme na sua cama — ou fica, se quiser.",
+    "comparison": [
+      { "label": "Da Zona Sul até a casa", "value": "cerca de 30 minutos de carro" },
+      { "label": "Voo ou traslado", "value": "nenhum" },
+      { "label": "Estrada de serra", "value": "nenhuma" }
+    ]
+  },
+  "testimonials": {
+    "eyebrow": "Depoimentos",
+    "title": "Quem já passou pelas casas anteriores",
+    "note": "Depoimentos reais de clientes do Aloha Sabai Spa e da Mana House, usados com autorização.",
+    "items": [
+      {
+        "quote": "Saí de lá com o corpo diferente e, pela primeira vez, com uma lista do que fazer em casa. Isso mudou tudo.",
+        "author": "Cliente do plano mensal",
+        "detail": "Barra da Tijuca"
+      },
+      {
+        "quote": "Trabalho manual de outro nível. Já fiz massagem em spa de hotel cinco estrelas e não é a mesma coisa.",
+        "author": "Atleta em treino",
+        "detail": "São Conrado"
+      },
+      {
+        "quote": "O silêncio é o que mais me marcou. Trinta minutos de casa e parecia que eu tinha viajado.",
+        "author": "Hóspede de retiro",
+        "detail": "Zona Sul"
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "Perguntas frequentes",
+    "title": "O que costumam perguntar antes de vir",
+    "items": [
+      {
+        "q": "Onde exatamente fica a casa?",
+        "a": "Em São Conrado, ao pé da Pedra da Gávea, a cerca de 30 minutos da Zona Sul do Rio. O endereço completo é enviado na confirmação do agendamento."
+      },
+      {
+        "q": "Preciso ser membro para agendar uma massagem?",
+        "a": "Não. A sessão avulsa é aberta a qualquer pessoa e é por onde todo mundo começa. O plano mensal vem depois, se fizer sentido."
+      },
+      {
+        "q": "Como funciona o plano mensal?",
+        "a": "São 4h de massagem por mês com sauna e banheira de gelo liberadas o mês inteiro. Existe versão com a equipe e versão com o Renato, e há opções trimestral, semestral e anual com valor travado."
+      },
+      {
+        "q": "Qual é a política de cancelamento?",
+        "a": "Sessões e aulas podem ser canceladas até 24h antes, com devolução integral. Depois desse prazo não há reembolso. Reservas de hospedagem seguem prazo de 4 dias."
+      },
+      {
+        "q": "Posso levar meu cachorro?",
+        "a": "Sim, com regras: até determinado porte e apenas animais comprovadamente bem comportados. Combine antes, porque o silêncio da casa e o acordo com a vizinhança vêm primeiro."
+      },
+      {
+        "q": "Tem bebida e música nos retiros?",
+        "a": "Nos retiros guiados, não. É escolha de experiência, não proibição moral — e é o que permite o tipo de silêncio que a casa oferece."
+      },
+      {
+        "q": "A casa recebe grupos?",
+        "a": "Sim, de 2 a 12 pessoas, sempre um grupo por vez. Retiros privativos, cursos e formações usam o terreno inteiro."
+      },
+      {
+        "q": "Já posso reservar hospedagem?",
+        "a": "Ainda não. A casa está em preparação e as reservas abrem por etapas. Entre na lista e você recebe as primeiras datas antes de irem ao ar."
+      }
+    ]
+  },
+  "newsletter": {
+    "eyebrow": "Lista de avisos",
+    "title": "As datas saem por e-mail antes de ir para as redes",
+    "body": "Cursos, retiros, eventos sazonais e as primeiras vagas de hospedagem. Pouco volume, sem venda agressiva, descadastro em um clique.",
+    "emailLabel": "Seu e-mail",
+    "emailPlaceholder": "nome@email.com",
+    "nameLabel": "Seu nome",
+    "namePlaceholder": "Como podemos te chamar",
+    "submit": "Quero receber",
+    "submitting": "Enviando...",
+    "success": "Pronto. Você está na lista.",
+    "error": "Não foi possível enviar agora. Tente novamente ou fale com a gente no WhatsApp.",
+    "consent": "Ao enviar, você concorda em receber nossos avisos por e-mail. Pode sair quando quiser."
+  },
+  "contact": {
+    "eyebrow": "Contato",
+    "title": "Fale com a casa",
+    "body": "Conte o que você procura e a gente responde com os horários possíveis. Se preferir, chame no WhatsApp.",
+    "whatsappCta": "Chamar no WhatsApp",
+    "form": {
+      "name": "Nome",
+      "namePlaceholder": "Seu nome",
+      "email": "E-mail",
+      "emailPlaceholder": "nome@email.com",
+      "phone": "Telefone ou WhatsApp",
+      "phonePlaceholder": "(21) 90000-0000",
+      "interest": "O que você procura",
+      "interestOptions": [
+        "Sessão de massagem",
+        "Plano mensal",
+        "Recovery (sauna e gelo)",
+        "Aula ou curso",
+        "Hospedagem de retiro",
+        "Retiro privativo ou grupo",
+        "Aluguel do salão",
+        "Outro assunto"
+      ],
+      "people": "Quantas pessoas",
+      "peoplePlaceholder": "1",
+      "dates": "Datas de interesse",
+      "datesPlaceholder": "Opcional",
+      "source": "Como conheceu a casa",
+      "sourceOptions": [
+        "Indicação de alguém",
+        "Instagram",
+        "Busca no Google",
+        "Já fui cliente do Aloha Sabai ou da Mana House",
+        "Sou vizinho da região",
+        "Outro"
+      ],
+      "message": "Quer contar mais alguma coisa?",
+      "messagePlaceholder": "O que está buscando, o que o corpo está pedindo, qualquer coisa que ajude a gente a te receber bem.",
+      "submit": "Enviar mensagem",
+      "submitting": "Enviando...",
+      "success": "Mensagem recebida. A gente responde em breve.",
+      "error": "Não foi possível enviar agora. Tente novamente ou chame no WhatsApp.",
+      "required": "Preencha os campos obrigatórios.",
+      "privacy": "Seus dados são usados apenas para responder este contato."
+    },
+    "infoTitle": "Onde e quando",
+    "info": [
+      { "label": "Região", "value": "São Conrado, ao pé da Pedra da Gávea" },
+      { "label": "Atendimento", "value": "Com agendamento prévio, todos os dias" },
+      { "label": "E-mail", "value": "contato@alohamalie.com.br" }
+    ],
+    "addressNote": "O endereço completo é enviado na confirmação. É assim que a casa mantém a discrição com a vizinhança."
+  },
+  "footer": {
+    "about": "Casa de retiro e recovery em São Conrado, Rio de Janeiro. Massagem terapêutica, recovery, movimento e hospedagem, com poucas pessoas por vez.",
+    "navTitle": "Navegar",
+    "legalTitle": "Documentos",
+    "followTitle": "Acompanhar",
+    "privacy": "Política de Privacidade",
+    "terms": "Termos de Uso",
+    "cancellation": "Cancelamento e Reembolso",
+    "rights": "Todos os direitos reservados.",
+    "brandNote": "Nome e identidade visual em definição."
+  },
+  "legal": {
+    "backHome": "Voltar para a página inicial",
+    "updatedAt": "Atualizado em setembro de 2026",
+    "privacy": {
+      "title": "Política de Privacidade",
+      "intro": "Esta política explica quais dados a casa coleta pelo site, para que servem e como você pede a exclusão deles.",
+      "sections": [
+        {
+          "heading": "Quais dados coletamos",
+          "body": "Apenas o que você digita nos formulários: nome, e-mail, telefone, datas de interesse, número de pessoas, como conheceu a casa e a mensagem que escrever. Não usamos formulário para dado de saúde, e pedimos que você não escreva diagnóstico ou informação médica nos campos abertos."
+        },
+        {
+          "heading": "Para que usamos",
+          "body": "Para responder seu contato, organizar agendamentos e, se você pedir, enviar os avisos de agenda por e-mail. Não vendemos, alugamos nem compartilhamos sua lista com terceiros para publicidade."
+        },
+        {
+          "heading": "Avisos por e-mail",
+          "body": "A inscrição é voluntária e o descadastro é feito em um clique, no link presente em todo e-mail. Ao sair, seu endereço é removido da base de envio."
+        },
+        {
+          "heading": "Quanto tempo guardamos",
+          "body": "Contatos de atendimento ficam guardados enquanto houver relação ativa e, depois disso, pelo prazo necessário para obrigação legal e fiscal. Inscrições de e-mail ficam até o descadastro."
+        },
+        {
+          "heading": "Cookies e medição",
+          "body": "O site usa apenas o necessário para funcionar e uma medição simples de acesso, sem perfil publicitário e sem rastreamento entre sites."
+        },
+        {
+          "heading": "Seus direitos",
+          "body": "Você pode pedir acesso, correção ou exclusão dos seus dados, conforme a LGPD (Lei 13.709/2018), escrevendo para o e-mail de contato da casa. Respondemos em até 15 dias."
+        }
+      ]
+    },
+    "terms": {
+      "title": "Termos de Uso",
+      "intro": "Estas condições valem para o uso do site e para agendamentos, planos mensais e reservas feitos por ele.",
+      "sections": [
+        {
+          "heading": "O que a casa oferece",
+          "body": "Massagem terapêutica, recovery, práticas de movimento, cursos e hospedagem de retiro. Os serviços são de bem-estar e autocuidado. Não são tratamento médico, não substituem acompanhamento de saúde e não há promessa de cura."
+        },
+        {
+          "heading": "Antes da sessão",
+          "body": "Se você tem condição de saúde relevante, está gestante, em recuperação de cirurgia ou sob orientação médica restritiva, avise a equipe antes. Alguns recursos, como a banheira de gelo e a sauna, podem não ser indicados."
+        },
+        {
+          "heading": "Agendamento e pontualidade",
+          "body": "Todo atendimento é com agendamento prévio. Atrasos reduzem o tempo da sessão, porque a agenda é organizada para não sobrepor pessoas na casa."
+        },
+        {
+          "heading": "Seleção e convivência",
+          "body": "A casa recebe poucas pessoas por vez e a composição dos grupos é definida pela equipe. Silêncio, discrição e respeito à vizinhança são condição de permanência."
+        },
+        {
+          "heading": "Animais",
+          "body": "Pet friendly com regras: até determinado porte e apenas animais comprovadamente bem comportados, combinados com antecedência."
+        },
+        {
+          "heading": "Retiros guiados",
+          "body": "Nos retiros guiados não há consumo de álcool nem música ambiente. É parte do desenho da experiência."
+        },
+        {
+          "heading": "Preços",
+          "body": "Os valores publicados podem mudar. O valor válido é o confirmado por escrito no seu agendamento ou contrato de plano."
+        }
+      ]
+    },
+    "cancellation": {
+      "title": "Cancelamento e Reembolso",
+      "intro": "Prazos curtos e claros, para que a agenda de uma casa pequena funcione para todo mundo.",
+      "sections": [
+        {
+          "heading": "Sessões, aulas e recovery",
+          "body": "Cancelamento com no mínimo 24 horas de antecedência: devolução integral do valor pago. Menos de 24 horas ou não comparecimento: sem reembolso. O remarcamento dentro do prazo é livre e não gera custo."
+        },
+        {
+          "heading": "Hospedagem e retiros",
+          "body": "Cancelamento com no mínimo 4 dias de antecedência da data de entrada: devolução integral. Dentro dos 4 dias: sem reembolso, porque a casa recebe um grupo por vez e a data deixa de ser oferecida a outras pessoas."
+        },
+        {
+          "heading": "Plano mensal",
+          "body": "O plano pode ser encerrado a qualquer momento, com aviso antes da próxima cobrança. As horas não usadas no mês não acumulam para o mês seguinte. Nas versões trimestral, semestral e anual, o valor travado vale pelo período contratado."
+        },
+        {
+          "heading": "Quando a casa cancela",
+          "body": "Se precisarmos cancelar por motivo de força maior, você escolhe entre remarcar sem custo ou receber a devolução integral."
+        },
+        {
+          "heading": "Como pedir",
+          "body": "Pelo mesmo canal do agendamento: e-mail ou WhatsApp. O prazo conta a partir da nossa confirmação de recebimento."
+        }
+      ]
+    }
+  },
+  "common": {
+    "optional": "opcional",
+    "required": "obrigatório",
+    "soon": "em breve",
+    "languageLabel": "Idioma"
+  }
+}

@@ -1,0 +1,62 @@
+import NatureBackdrop from './NatureBackdrop';
+import { siteConfig } from '@/content/site.config';
+
+export default function Hero({ locale, dict }) {
+  return (
+    <section className="grain relative flex min-h-[100svh] flex-col justify-end overflow-hidden pb-16 pt-40 sm:pb-24">
+      <NatureBackdrop />
+
+      <div className="container-site relative">
+        <p
+          className="eyebrow animate-fade-rise text-agua-200/80"
+          style={{ animationDelay: '120ms' }}
+        >
+          {dict.hero.eyebrow}
+        </p>
+
+        <h1 className="mt-8 text-display-lg text-areia-100">
+          <span className="block animate-fade-rise" style={{ animationDelay: '240ms' }}>
+            {dict.hero.titleLine1}
+          </span>
+          <span
+            className="block animate-fade-rise pl-[0.08em] italic text-areia-200/90"
+            style={{ animationDelay: '400ms' }}
+          >
+            {dict.hero.titleLine2}
+          </span>
+        </h1>
+
+        <div className="mt-12 grid gap-10 lg:grid-cols-[1.1fr_auto] lg:items-end">
+          <p
+            className="max-w-prose animate-fade-rise text-lg leading-relaxed text-pretty text-areia-200/75"
+            style={{ animationDelay: '560ms' }}
+          >
+            {dict.hero.lead}
+          </p>
+
+          <div
+            className="flex animate-fade-rise flex-col gap-3 sm:flex-row lg:justify-end"
+            style={{ animationDelay: '700ms' }}
+          >
+            <a href="#contato" className="btn bg-areia-100 text-mata-900 hover:bg-areia-200">
+              {dict.hero.primaryCta}
+            </a>
+            <a href="#a-casa" className="btn-light">
+              {dict.hero.secondaryCta}
+            </a>
+          </div>
+        </div>
+
+        <div
+          className="mt-16 animate-fade-rise border-t border-areia-100/15 pt-6"
+          style={{ animationDelay: '840ms' }}
+        >
+          <div className="flex flex-col gap-2 text-sm text-areia-200/55 sm:flex-row sm:items-center sm:justify-between">
+            <p>{dict.hero.note}</p>
+            <p className="hidden sm:block">{siteConfig.location[locale]}</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}

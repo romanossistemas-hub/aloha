@@ -1,0 +1,472 @@
+{
+  "meta": {
+    "title": "Aloha Malie — retreat and recovery house in São Conrado, Rio de Janeiro",
+    "description": "Therapeutic massage, recovery, movement and retreat lodging at the foot of Pedra da Gávea. Few people at a time, about 30 minutes from Rio's South Zone.",
+    "keywords": "massage Rio de Janeiro, recovery São Conrado, sauna and ice bath, retreat Rio de Janeiro, Lomi Lomi, Thai massage, deep tissue, yoga Rio"
+  },
+  "nav": {
+    "house": "The House",
+    "experiences": "Experiences",
+    "plans": "Plans",
+    "retreats": "Retreats",
+    "events": "Courses & Events",
+    "about": "About",
+    "contact": "Contact",
+    "cta": "Book",
+    "menu": "Menu",
+    "close": "Close",
+    "skipToContent": "Skip to content"
+  },
+  "hero": {
+    "eyebrow": "São Conrado · Rio de Janeiro",
+    "titleLine1": "Breathe",
+    "titleLine2": "more slowly",
+    "lead": "A house at the foot of Pedra da Gávea, surrounded by Atlantic rainforest, with a creek alongside and the sound of a waterfall. Therapeutic massage, recovery, movement and few guests at a time.",
+    "primaryCta": "Book a session",
+    "secondaryCta": "See the house",
+    "note": "About 30 minutes from Rio's South Zone. No flight, no transfer, no mountain road."
+  },
+  "manifesto": {
+    "lines": [
+      "Leaving the noise behind shouldn't require a plane ticket.",
+      "Here the care is done by human hands, with time and silence.",
+      "You arrive in the noise and leave knowing what to do on Monday."
+    ],
+    "body": "The house works as a doorway and as a bridge: wellbeing, integrative therapies, community and lodging at one address. The axis is detox, self-care and self-knowledge. Real care, with no miracle promises."
+  },
+  "paths": {
+    "title": "Three ways in",
+    "intro": "Choose by the time you have.",
+    "items": [
+      {
+        "duration": "A few hours",
+        "title": "Care for the body",
+        "body": "Therapeutic massage, sauna, ice bath, jacuzzi and cold shower. In and out the same day.",
+        "cta": "See experiences",
+        "href": "#experiencias"
+      },
+      {
+        "duration": "A few days",
+        "title": "Stay at the house",
+        "body": "Retreat lodging with full board, living food morning and night, and the whole property to yourselves.",
+        "cta": "See retreats and lodging",
+        "href": "#retiros"
+      },
+      {
+        "duration": "A morning, an afternoon",
+        "title": "Join a course",
+        "body": "Yoga, breathwork, meditation, rituals and trainings in the practice room. One group at a time.",
+        "cta": "See the calendar",
+        "href": "#cursos"
+      }
+    ]
+  },
+  "house": {
+    "eyebrow": "The House",
+    "title": "1,250 m² of land, rainforest all around and a creek alongside",
+    "body": "Three functions at one address: recovery center, movement studio and retreat guesthouse. It is the continuation of two earlier houses run by the same team, now brought together in a place of their own — where the hosts also live.",
+    "features": [
+      { "title": "Sauna", "body": "Dry heat, guided or free sessions." },
+      { "title": "Ice bath", "body": "Cold immersion with breathing guidance." },
+      { "title": "Jacuzzi", "body": "Warm water outdoors, facing the forest." },
+      { "title": "Cold shower", "body": "Immediate contrast, in the garden." },
+      { "title": "Practice room", "body": "Space for yoga, breathwork, courses and ceremonies." },
+      { "title": "Garden and forest", "body": "The whole property surrounded by Atlantic rainforest, with the sound of a waterfall." }
+    ],
+    "quiet": {
+      "title": "Discretion comes first",
+      "body": "Few people at a time, by choice. No crowds, no loud music, no rush. Silence is part of what the house offers — and part of the agreement with the neighbourhood."
+    },
+    "galleryNote": "The photo shoot of the house is being produced. Final images will go here."
+  },
+  "experiences": {
+    "eyebrow": "Experiences",
+    "title": "Massage is the centre, not a menu item",
+    "intro": "International-standard bodywork, with a reading of the body before any touch.",
+    "items": [
+      {
+        "title": "Therapeutic massage",
+        "body": "Thai, deep tissue and Lomi Lomi, with complementary work using hot stones, cupping and other resources, according to what the body asks for that day.",
+        "meta": "1h session"
+      },
+      {
+        "title": "Recovery",
+        "body": "Sauna, ice bath, jacuzzi and cold shower in a contrast sequence. Useful for athletes and for anyone who sits all day.",
+        "meta": "Single visit or included in the plan"
+      },
+      {
+        "title": "Movement and yoga",
+        "body": "Yoga, breathwork, meditation and movement practices in the practice room. Small group or one to one.",
+        "meta": "Classes and sessions"
+      },
+      {
+        "title": "Living food",
+        "body": "Morning and night, for guests staying over. Real food, prepared in the house.",
+        "meta": "For guests"
+      },
+      {
+        "title": "Grounding and geobiology",
+        "body": "Grounding therapies with Pedra da Gávea as the anchor of the place.",
+        "meta": "By appointment"
+      },
+      {
+        "title": "Trails and culture",
+        "body": "The whole experience is curated, with trail guides and local partners from the region.",
+        "meta": "Add-on"
+      }
+    ],
+    "priceNote": "1h session at R$ 400 during the opening period (regular price R$ 500). Introductory package for neighbours: 3h for R$ 900.",
+    "cta": "Book a session"
+  },
+  "plans": {
+    "eyebrow": "Plans",
+    "title": "A routine, not a visit",
+    "intro": "Members get massage every month and unlimited recovery access. Instead of a discount, we open the door.",
+    "cards": [
+      {
+        "name": "Plan with the team",
+        "price": "R$ 1,200",
+        "period": "per month",
+        "highlight": false,
+        "includes": [
+          "4h of massage per month",
+          "Sauna and ice bath open all month",
+          "Group yoga class",
+          "Discount on special classes"
+        ]
+      },
+      {
+        "name": "Plan with Renato",
+        "price": "R$ 1,800",
+        "period": "per month",
+        "highlight": true,
+        "includes": [
+          "4h of massage per month with Renato",
+          "Sauna and ice bath open all month",
+          "Group yoga class",
+          "Priority scheduling"
+        ]
+      }
+    ],
+    "lockedTitle": "Locked price",
+    "lockedBody": "Quarterly, half-year and annual versions hold the same price for the contracted period. Symbolic joining fee of R$ 200 for the first members.",
+    "trialTitle": "It starts with a single session",
+    "trialBody": "The monthly plan isn't sold upfront. We ask you to come once, feel the work and talk to the team. If it makes sense for both sides, membership comes after.",
+    "cta": "Talk about the plan",
+    "paymentNote": "Recurring billing goes live soon. For now, membership is arranged in conversation."
+  },
+  "retreats": {
+    "eyebrow": "Retreats & Lodging",
+    "title": "Few guests, one group at a time",
+    "intro": "From 2 to 12 people. The house never hosts two groups at once, so the whole property belongs to whoever is staying.",
+    "includedTitle": "What the nightly rate includes",
+    "included": [
+      "Breakfast and dinner with living food",
+      "Sauna, ice bath, jacuzzi and cold shower",
+      "Group yoga class",
+      "Seasonal house events",
+      "The entire property, not shared with another group"
+    ],
+    "priceNote": "Nightly rate from R$ 900 to R$ 1,350, depending on format and number of guests.",
+    "extrasTitle": "Add-ons",
+    "extras": [
+      "Barbecue area",
+      "Practice room rental",
+      "Trails with partner guides",
+      "One-to-one massage sessions"
+    ],
+    "exitPlanTitle": "An action plan on the way out",
+    "exitPlanBody": "Nobody leaves with just a good feeling. Each guest gets a practical suggestion for carrying it into daily life: what to keep, what to avoid and where to go next. That is what separates a pleasant weekend from a change that lasts.",
+    "noAlcoholTitle": "No alcohol and no music on guided retreats",
+    "noAlcoholBody": "It is an experience choice, not a house rule handed down. Silence is part of how those days are designed.",
+    "comingSoonTitle": "Lodging opens soon",
+    "comingSoonBody": "Bookings aren't open yet. Leave your contact and we'll let you know when the first dates are released.",
+    "cta": "Request a booking",
+    "waitlistCta": "Join the waiting list"
+  },
+  "events": {
+    "eyebrow": "Courses & Events",
+    "title": "The practice room also hosts other people's work",
+    "intro": "Yoga, breathwork, meditation, rituals, ceremonies, courses and trainings. For organisers, the practice room is available to rent.",
+    "cards": [
+      {
+        "title": "House calendar",
+        "body": "Regular classes, seasonal gatherings and open practices. The calendar goes out by email before it reaches social media."
+      },
+      {
+        "title": "Practice room rental",
+        "body": "For courses, rituals, ceremonies and trainings, with garden and recovery access arranged separately."
+      },
+      {
+        "title": "Neighbourhood community",
+        "body": "Yoga, breathwork and philosophy with neighbours and with the public school on our own street."
+      }
+    ],
+    "emptyTitle": "No dates published yet",
+    "emptyBody": "The first calendar comes out with the opening of the house. People on the list hear first.",
+    "cta": "Get the calendar"
+  },
+  "about": {
+    "eyebrow": "About",
+    "title": "Two houses became one",
+    "body": [
+      "Renato Pires and Manuela Nogueira lead the work. Before this came Aloha Sabai Spa and Mana House, two houses run by the same team, now brought together in a place of their own — where they also live.",
+      "The word Aloha stayed. It comes from the earlier houses, it carries the link to surfing and to the Hawaiian philosophy that guides the work: caring for whoever arrives as if they were family.",
+      "The method is simple to describe and hard to find: reading the body, international-standard massage, contrast of heat and cold, breathing, and a plan for afterwards. No promise of cure, no self-help talk."
+    ],
+    "quote": "Real care, with no miracle promises.",
+    "statsTitle": "The house in numbers",
+    "stats": [
+      { "value": "1,250 m²", "label": "of land surrounded by Atlantic rainforest" },
+      { "value": "2 to 12", "label": "people per group, one group at a time" },
+      { "value": "~30 min", "label": "from the South Zone, no flight, no mountain road" }
+    ]
+  },
+  "convenience": {
+    "title": "A retreat that fits inside your week",
+    "body": "Most retreat houses require a flight, a transfer and two days just getting there. This one is about 30 minutes from Rio's South Zone. You can have lunch at home, spend the afternoon in the forest and sleep in your own bed — or stay, if you'd rather.",
+    "comparison": [
+      { "label": "From the South Zone to the house", "value": "about 30 minutes by car" },
+      { "label": "Flight or transfer", "value": "none" },
+      { "label": "Mountain road", "value": "none" }
+    ]
+  },
+  "testimonials": {
+    "eyebrow": "Testimonials",
+    "title": "From people who came to the earlier houses",
+    "note": "Real testimonials from Aloha Sabai Spa and Mana House clients, used with permission.",
+    "items": [
+      {
+        "quote": "I left with a different body and, for the first time, with a list of what to do at home. That changed everything.",
+        "author": "Monthly plan member",
+        "detail": "Barra da Tijuca"
+      },
+      {
+        "quote": "Hands-on work on another level. I've had massages in five-star hotel spas and it isn't the same thing.",
+        "author": "Athlete in training",
+        "detail": "São Conrado"
+      },
+      {
+        "quote": "The silence is what stayed with me. Thirty minutes from home and it felt like I had travelled.",
+        "author": "Retreat guest",
+        "detail": "South Zone"
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "Frequently asked",
+    "title": "What people ask before coming",
+    "items": [
+      {
+        "q": "Where exactly is the house?",
+        "a": "In São Conrado, at the foot of Pedra da Gávea, about 30 minutes from Rio's South Zone. The full address is sent when your booking is confirmed."
+      },
+      {
+        "q": "Do I need to be a member to book a massage?",
+        "a": "No. Single sessions are open to anyone and that is where everyone starts. The monthly plan comes later, if it makes sense."
+      },
+      {
+        "q": "How does the monthly plan work?",
+        "a": "It is 4h of massage per month with sauna and ice bath open all month. There is a version with the team and a version with Renato, plus quarterly, half-year and annual options with a locked price."
+      },
+      {
+        "q": "What is the cancellation policy?",
+        "a": "Sessions and classes can be cancelled up to 24 hours in advance with a full refund. Later than that, no refund. Lodging bookings follow a 4-day notice period."
+      },
+      {
+        "q": "Can I bring my dog?",
+        "a": "Yes, with conditions: up to a certain size and only animals that are demonstrably well behaved. Arrange it beforehand — the quiet of the house and the agreement with the neighbours come first."
+      },
+      {
+        "q": "Is there alcohol and music on retreats?",
+        "a": "Not on guided retreats. It is an experience choice rather than a moral rule, and it is what makes the kind of silence the house offers possible."
+      },
+      {
+        "q": "Does the house host groups?",
+        "a": "Yes, from 2 to 12 people, always one group at a time. Private retreats, courses and trainings use the whole property."
+      },
+      {
+        "q": "Can I book lodging already?",
+        "a": "Not yet. The house is being prepared and bookings open in stages. Join the list and you'll get the first dates before they go public."
+      }
+    ]
+  },
+  "newsletter": {
+    "eyebrow": "Mailing list",
+    "title": "Dates go out by email before they reach social media",
+    "body": "Courses, retreats, seasonal events and the first lodging openings. Low volume, no hard selling, one-click unsubscribe.",
+    "emailLabel": "Your email",
+    "emailPlaceholder": "name@email.com",
+    "nameLabel": "Your name",
+    "namePlaceholder": "What should we call you",
+    "submit": "Sign me up",
+    "submitting": "Sending...",
+    "success": "Done. You're on the list.",
+    "error": "We couldn't send it right now. Please try again or reach us on WhatsApp.",
+    "consent": "By submitting, you agree to receive our email updates. You can leave whenever you want."
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Talk to the house",
+    "body": "Tell us what you're looking for and we'll reply with the times available. If you prefer, message us on WhatsApp.",
+    "whatsappCta": "Message on WhatsApp",
+    "form": {
+      "name": "Name",
+      "namePlaceholder": "Your name",
+      "email": "Email",
+      "emailPlaceholder": "name@email.com",
+      "phone": "Phone or WhatsApp",
+      "phonePlaceholder": "+55 21 90000-0000",
+      "interest": "What you're looking for",
+      "interestOptions": [
+        "Massage session",
+        "Monthly plan",
+        "Recovery (sauna and ice)",
+        "Class or course",
+        "Retreat lodging",
+        "Private retreat or group",
+        "Practice room rental",
+        "Something else"
+      ],
+      "people": "How many people",
+      "peoplePlaceholder": "1",
+      "dates": "Dates you have in mind",
+      "datesPlaceholder": "Optional",
+      "source": "How you found the house",
+      "sourceOptions": [
+        "Someone recommended it",
+        "Instagram",
+        "Google search",
+        "I was a client at Aloha Sabai or Mana House",
+        "I live nearby",
+        "Other"
+      ],
+      "message": "Anything else you'd like to tell us?",
+      "messagePlaceholder": "What you're after, what your body is asking for, anything that helps us receive you well.",
+      "submit": "Send message",
+      "submitting": "Sending...",
+      "success": "Message received. We'll reply soon.",
+      "error": "We couldn't send it right now. Please try again or message us on WhatsApp.",
+      "required": "Please fill in the required fields.",
+      "privacy": "Your details are used only to reply to this message."
+    },
+    "infoTitle": "Where and when",
+    "info": [
+      { "label": "Area", "value": "São Conrado, at the foot of Pedra da Gávea" },
+      { "label": "Visits", "value": "By appointment, any day of the week" },
+      { "label": "Email", "value": "contato@alohamalie.com.br" }
+    ],
+    "addressNote": "The full address is sent with your confirmation. That is how the house keeps its agreement with the neighbourhood."
+  },
+  "footer": {
+    "about": "Retreat and recovery house in São Conrado, Rio de Janeiro. Therapeutic massage, recovery, movement and lodging, with few people at a time.",
+    "navTitle": "Navigate",
+    "legalTitle": "Documents",
+    "followTitle": "Follow",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Use",
+    "cancellation": "Cancellation & Refunds",
+    "rights": "All rights reserved.",
+    "brandNote": "Name and visual identity still being defined."
+  },
+  "legal": {
+    "backHome": "Back to the home page",
+    "updatedAt": "Updated September 2026",
+    "privacy": {
+      "title": "Privacy Policy",
+      "intro": "This policy explains which data the house collects through the website, what it is used for and how to ask for its deletion.",
+      "sections": [
+        {
+          "heading": "What we collect",
+          "body": "Only what you type into the forms: name, email, phone, dates of interest, number of people, how you found the house and the message you write. We don't use forms for health data, and we ask that you not write diagnoses or medical information in the open fields."
+        },
+        {
+          "heading": "What we use it for",
+          "body": "To reply to your message, organise bookings and, if you ask for it, send calendar updates by email. We don't sell, rent or share your details with third parties for advertising."
+        },
+        {
+          "heading": "Email updates",
+          "body": "Signing up is voluntary and unsubscribing takes one click, via the link in every email. Once you leave, your address is removed from the sending list."
+        },
+        {
+          "heading": "How long we keep it",
+          "body": "Booking contacts are kept while the relationship is active and, after that, for as long as legal and tax obligations require. Email sign-ups are kept until you unsubscribe."
+        },
+        {
+          "heading": "Cookies and measurement",
+          "body": "The site uses only what it needs to work, plus simple traffic measurement, with no advertising profile and no cross-site tracking."
+        },
+        {
+          "heading": "Your rights",
+          "body": "You can request access, correction or deletion of your data under Brazil's LGPD (Law 13.709/2018) by writing to the house's contact email. We reply within 15 days."
+        }
+      ]
+    },
+    "terms": {
+      "title": "Terms of Use",
+      "intro": "These conditions apply to the use of the website and to bookings, monthly plans and reservations made through it.",
+      "sections": [
+        {
+          "heading": "What the house offers",
+          "body": "Therapeutic massage, recovery, movement practices, courses and retreat lodging. These are wellbeing and self-care services. They are not medical treatment, they don't replace healthcare and no cure is promised."
+        },
+        {
+          "heading": "Before your session",
+          "body": "If you have a relevant health condition, are pregnant, recovering from surgery or under restrictive medical guidance, tell the team beforehand. Some resources, such as the ice bath and the sauna, may not be suitable."
+        },
+        {
+          "heading": "Booking and punctuality",
+          "body": "Every visit is by prior appointment. Late arrivals shorten the session, because the calendar is arranged so that people don't overlap in the house."
+        },
+        {
+          "heading": "Selection and conduct",
+          "body": "The house receives few people at a time and group composition is decided by the team. Quiet, discretion and respect for the neighbourhood are conditions for staying."
+        },
+        {
+          "heading": "Animals",
+          "body": "Pet friendly with conditions: up to a certain size and only animals that are demonstrably well behaved, arranged in advance."
+        },
+        {
+          "heading": "Guided retreats",
+          "body": "On guided retreats there is no alcohol and no background music. It is part of how the experience is designed."
+        },
+        {
+          "heading": "Prices",
+          "body": "Published prices may change. The valid price is the one confirmed in writing in your booking or plan agreement."
+        }
+      ]
+    },
+    "cancellation": {
+      "title": "Cancellation & Refunds",
+      "intro": "Short, clear notice periods, so that the calendar of a small house works for everyone.",
+      "sections": [
+        {
+          "heading": "Sessions, classes and recovery",
+          "body": "Cancellation at least 24 hours in advance: full refund of the amount paid. Less than 24 hours or no-show: no refund. Rescheduling within the notice period is free of charge."
+        },
+        {
+          "heading": "Lodging and retreats",
+          "body": "Cancellation at least 4 days before check-in: full refund. Within those 4 days: no refund, because the house hosts one group at a time and the date is no longer offered to anyone else."
+        },
+        {
+          "heading": "Monthly plan",
+          "body": "The plan can be ended at any time, with notice before the next charge. Unused hours don't roll over to the following month. On quarterly, half-year and annual versions, the locked price holds for the contracted period."
+        },
+        {
+          "heading": "When the house cancels",
+          "body": "If we have to cancel for reasons beyond our control, you choose between rescheduling at no cost or a full refund."
+        },
+        {
+          "heading": "How to request it",
+          "body": "Through the same channel as your booking: email or WhatsApp. The notice period counts from our confirmation of receipt."
+        }
+      ]
+    }
+  },
+  "common": {
+    "optional": "optional",
+    "required": "required",
+    "soon": "soon",
+    "languageLabel": "Language"
+  }
+}

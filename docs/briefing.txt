@@ -1,0 +1,224 @@
+﻿
+BRIEFING
+Criação de Site
+Este documento reúne as informações necessárias para o desenvolvimento do site, de modo que o projeto reflita a identidade, os objetivos e as necessidades do negócio.
+Cliente / Empresa:  Projeto de casa de retiro e recovery em São Conrado, Rio de Janeiro. Nome da marca em definição (ver item 1).
+Responsáveis:  Renato Pires e Manuela Nogueira
+Data:  27 / 08 / 2026
+Campos destacados em amarelo são os que ainda dependem de vocês. Todo o resto já está preenchido.
+1. Identidade da marca
+Nome da empresa / marca
+Ainda em definição. A palavra ALOHA é fixa: vem das operações anteriores, é fácil de falar e escrever para o brasileiro, tem ligação com o surf e com a filosofia havaiana que orienta o trabalho. A segunda palavra deve ter peso equivalente e sentido de calma, equilíbrio, prosperidade ou recomeço.
+Candidata principal: Aloha Malie
+A DEFINIR: escolha final do nome. A identidade visual e o domínio dependem dela.
+Nomenclatura   como o nome deve aparecer no site
+Duas palavras, ambas com inicial maiúscula, sempre com Aloha na frente.
+Sem abreviações e sem sigla.
+Slogan: a definir junto com o nome
+Descrição da empresa e do negócio
+Uma casa em São Conrado, ao pé da Pedra da Gávea, em terreno de 1.250 m² cercado de Mata Atlântica, com riacho ao lado e som de cachoeira. Três funções no mesmo endereço:
+Recovery center: sauna, banheira de gelo, jacuzzi e chuveirão.
+Estúdio de movimento: yoga, breathwork, meditação e práticas de movimento.
+Pousada de retiro: poucos hóspedes por vez, pensão completa, com alimentação viva pela manhã e pela noite.
+O carro-chefe é a massagem terapêutica: Thai, Deep Tissue e Lomi Lomi, com trabalho complementar de pedras quentes, ventosas e outros recursos. É a continuação de duas casas anteriores do mesmo time (Aloha Sabai Spa e Mana House), agora reunidas em endereço próprio, onde os responsáveis também moram.
+Principais diferenciais
+Massagem de padrão internacional como centro de tudo, não como item de menu de spa.
+Natureza, silêncio e Mata Atlântica a cerca de 30 minutos da Zona Sul, sem voo e sem estrada longa.
+Poucas pessoas por vez, por opção. Discrição e silêncio são premissa, não consequência.
+Recovery liberado para quem assina plano mensal, em vez de desconto financeiro.
+Plano de ação na saída: ninguém vai embora só com a sensação boa. Cada hóspede recebe uma sugestão prática de como levar aquilo para a rotina, com o que manter, o que evitar e por onde continuar. É o que separa um fim de semana agradável de uma mudança que dura.
+Curadoria da experiência inteira, com guias de trilha e parceiros locais.
+Geobiologia e terapias de aterramento, com a Pedra da Gávea como âncora do lugar.
+Missão, visão, valores ou posicionamento
+A casa como portal, novo eixo e ponte: um lugar que une bem-estar, saúde, terapias integrativas, comunidade e hospedagem com alimentação viva pela manhã e pela noite. O eixo do trabalho é detox, autocuidado e autoconhecimento, e a promessa é a saída do caos, da correria e do barulho. Cuidado de verdade, sem promessa milagrosa e sem linguagem de marketing.
+Público-alvo
+Moradores de São Conrado, da Barra da Tijuca e da Zona Sul que querem recovery no dia a dia e planos mensais de massagem. São os três eixos de onde vem a clientela recorrente, e todos ficam a distância curta da casa.
+Estrangeiros e visitantes de alto poder aquisitivo em busca da experiência completa de retiro.
+Atletas em treino e pessoas em recuperação física.
+Grupos de 2 a 12 pessoas, para retiros privativos, cursos e formações. A casa comporta grupos nesse tamanho, sempre um grupo por vez.
+Pessoas em processo de desintoxicação e recomposição de hábitos, por questão de substâncias ou por outro motivo, recebidas EXCLUSIVAMENTE por indicação ou encaminhamento de conselheiros parceiros. Esse trilho não é vendido no site e não tem página pública (ver seção 10).
+Comunidade do entorno, incluindo o colégio público da própria rua, com yoga, breathwork e filosofia.
+A seleção de hóspedes faz parte do modelo. No começo, preferência por indicação.
+2. Logo, cores e identidade visual
+Logo
+Ainda não existe. Será criada junto com a definição do nome.
+A DEFINIR: criação da logo. Informar se entra no escopo da agência ou se virá pronta.
+Paleta de cores
+Sem códigos definidos. Direção desejada: a paleta da própria casa, ou seja, verde profundo de Mata Atlântica, pedra, madeira e água, com neutros quentes. Elegante e sóbrio, sem o visual clínico e sem o azul claro genérico de spa.
+A DEFINIR: códigos HEX finais.
+Tipografia / fontes
+A DEFINIR: não há fontes de marca ainda.
+Manual de identidade visual
+Não existe. Há material de marca e marketing da operação anterior (Mana House) que pode servir de referência de tom, mas não de identidade a ser repetida.
+Referências visuais que representam a marca
+A ENVIAR: seleção de imagens de referência (a casa, natureza, retiros, materiais).
+3. Objetivo do site
+Qual é o principal objetivo do site?
+[X]  Apresentar a empresa
+[X]  Gerar contatos / leads
+[  ]  Vender produtos
+[X]  Divulgar serviços
+[X]  Agendar atendimentos
+[X]  Receber orçamentos
+[X]  Fortalecer a marca
+[X]  Outro: reservas diretas de hospedagem
+Três objetivos, nesta ordem de peso: vender massagem e planos mensais; gerar procura e solicitações sobre reservas de retiro e hospedagem, sem depender de plataforma com repasse de comissão; e firmar o posicionamento da marca para quem chega por indicação.
+O que se espera que o visitante faça ao acessar o site
+Agendar uma sessão de massagem e ficar sabendo sobre a possibilidade de mensalidade para virar membro com benefícios – instigar curiosidade.
+Pedir uma reserva de retiro, diária ou experiência, informando datas e número de pessoas.
+Entrar na lista de avisos de cursos, retiros e eventos sazonais.
+4. Estrutura e páginas
+Fases de entrega   importante: o site não nasce inteiro de uma vez
+A casa ainda não abriu, e mesmo assim queremos presença no ar o quanto antes. Por isso a entrega é faseada, e este briefing descreve o projeto completo, não só a primeira etapa.
+ETAPA 1, já aceita (proposta de 26/08, R$ 800): site institucional com Home, cadastro do cliente, Blog e Vídeos/Podcast, layout responsivo e SEO básico e versão em inglês.. É a presença no ar antes da casa abrir, apresentando marca, método, agendamento online de massagem e demais serviços, explicação sobre o plano mensal (que a pessoa tem que experimentar avulso primeiro para a gente sentir a energia da pessoa e ver se seria um bom candidato para ser membro ou se é uma pessoa pública odiada (como alguns políticos), nesse caso, a gente não faria o plano mensal, a gente colocaria alguma desculpa para não recebe-la mais; e captação de contato. Sem endereço certo publicado só a altura aproximada de são conrado que ele ficará.
+Etapa 2, quando a casa abrir, a orçar: A Casa, Retiros e Hospedagem, agendamento online, cobrança dos planos, galeria com o ensaio fotográfico e ficha no Google. 
+Etapa 3, a orçar: sistema de notas fiscais atrelado ao site. Compras de produtos e serviços diretamente pelo site, área do cliente
+Leitura importante deste documento: tudo o que está marcado nas seções seguintes é o escopo do projeto COMPLETO, e não uma expectativa sobre a Etapa 1. O que não estiver na Etapa 1 deve apenas ser previsto na arquitetura desde já, para entrar depois sem refazer estrutura, e ser orçado separadamente quando chegar a hora.
+[X]  Página Inicial / Home
+[X]  Sobre a empresa
+[X]  Serviços
+[  ]  Produtos
+[  ]  Portfólio / Projetos
+[X]  Depoimentos
+[  ]  Blog / Notícias
+[X]  FAQ / Perguntas frequentes
+[X]  Contato
+[  ]  Orçamento
+[X]  Agendamento
+[X]  Política de Privacidade
+[X]  Termos de Uso
+[X]  Outras: A Casa, Retiros e Hospedagem, Planos, Cursos e Eventos
+Estrutura e ordem desejadas
+Home — a queda de ritmo já na primeira tela, com os três caminhos além do log in da área do membro: cuidar do corpo utilizando os serviços; ficar alguns dias; participar de um curso ou workshop.
+A Casa — o lugar, a natureza, a estrutura: sauna, banheira de gelo, jacuzzi, chuveirão, salão de prática, jardim.
+Experiências — massagem, recovery, movimento e yoga, alimentação, cultura.
+Retiros e Hospedagem — formatos, tamanhos de grupo (2 a 12 pessoas), o que está incluído, o plano de ação da saída e como reservar.
+Planos — assinatura mensal de massagem com recovery liberado.
+Cursos e Eventos — agenda, aluguel do salão para cursos, rituais e cerimônias.
+Sobre — quem são, o método e a história das casas anteriores.
+Depoimentos, FAQ e Contato / Agendamento.
+5. Conteúdo
+Textos
+Os textos são escritos e revisados por nós, os três envolvidos no projeto. Não delegamos a redação: a voz da casa é parte do produto. O que pedimos da agência é a adaptação para web (tamanho, hierarquia, títulos e chamadas), não a criação do conteúdo. Textos autorais e humanos, sem fórmula pronta de marketing.
+Imagens / fotos
+Existem cerca de 180 fotos da casa, mas são registros técnicos de vistoria, não material editorial. Vamos garimpar as melhores para sustentar a Etapa 1 e faremos um ensaio fotográfico de verdade após a primeira fase de melhorias. Também serão produzidas novas fotos do Renato para as páginas de método e sobre. Banco de imagens só como solução de transição, e com parcimônia.
+A CONFIRMAR: data do ensaio fotográfico e se a produção fotográfica entra no escopo de alguma etapa.
+Vídeos, apresentações ou outros materiais
+A produzir junto com o ensaio fotográfico. Prioridade para vídeo curto do lugar e do silêncio, mais do que institucional falado.
+Depoimentos
+Temos depoimentos reais de clientes disponíveis e autorizados para uso. Serão enviados junto com o material.
+Base de contatos
+Temos cerca de 40 contatos iniciais para importar na newsletter e na lista de espera. Base pequena e qualificada, de clientes reais, então a ferramenta escolhida precisa permitir importação simples e descadastro fácil.
+Produtos / serviços: nomes, descrições e valores
+Valores de referência, para a agência dimensionar as páginas. O que aparece publicamente no site ainda será decidido.
+Massagem: sessão de 1h a R$ 400 no lançamento (valor cheio de R$ 500, com desconto temporário de lançamento). Pacote de apresentação para vizinhos: 3h por R$ 900.
+Planos mensais: 4h por mês, com sauna e banheira de gelo liberadas o mês inteiro. Faixa de R$ 1.200 (com terapeutas da equipe) a R$ 1.800 (com o Renato). Versões travadas sem reajuste: trimestral, semestral e anual. Taxa de adesão simbólica de R$ 200 para os primeiros membros.
+A CONFIRMAR: o valor exato do plano padrão de 4h (nas anotações aparece R$ 1.600 e também a faixa de R$ 1.200 a R$ 1.800).
+Hospedagem: diária de R$ 900 a R$ 1.350, incluindo café da manhã e jantar, sauna, banheira de gelo, jacuzzi, chuveirão, aula de yoga em grupo, eventos sazonais e o terreno inteiro.
+Extras contratáveis: churrasqueira, aluguel do salão de prática para cursos, eventos, rituais e cerimônias, e trilhas com guias parceiros.
+6. Funcionalidades necessárias
+Escopo do projeto completo. Da lista abaixo, a Etapa 1 contratada cobre o formulário de contato, o botão de WhatsApp, o blog e o SEO básico. O restante é para orçamento das etapas seguintes.
+[X]  Formulário de contato
+[X]  Botão WhatsApp
+[X]  Integração com Instagram
+[X]  Google Maps
+[X]  Agendamento online
+[  ]  Área do cliente
+[  ]  E-commerce / loja virtual
+[X]  Pagamento online
+[X]  Newsletter
+[  ]  Chat
+[  ]  Integração com CRM
+[  ]  Site bilíngue PT/EN — fase 2, não agora
+[X]  Blog / CMS
+[X]  Outra: formulário de reserva com triagem
+Descrição das funcionalidades e integrações
+Agendamento online conectado à agenda real, com bloqueio de horários e confirmação automática.
+Formulário de reserva de hospedagem com triagem: datas, número de pessoas, o que procura e como conheceu a casa. A seleção de quem entra faz parte do modelo, então o formulário precisa coletar isso com naturalidade, sem parecer interrogatório. - quando tiver perto dessa etapa, nos avise que a gente já providencia um template para se basear nele.
+Pagamento recorrente para os planos mensais, que é o item de pagamento mais importante, por ser repetitivo e inviável de controlar na mão. A reserva de hospedagem pode continuar passando por conversa antes do pagamento, já que a seleção de quem entra faz parte do modelo.
+Site bilíngue português e inglês: Sim nesta primeira etapa. O inglês entra logo, porque parte relevante do público é estrangeira e no começo tem pouco conteúdo no site para ser traduzido, então acaba já adiantando o trabalho futuro. O que pedimos agora é que a estrutura já seja construída preparada para receber o segundo idioma, sem retrabalho de rotas, menus ou banco de conteúdo.
+Newsletter para agenda de retiros, cursos e datas sazonais. Na fase 1 ela vira também a lista de espera da casa.
+Ficha completa no Google (Perfil da Empresa e Maps): sim, queremos aparecer na busca local com endereço, mapa aproximado e avaliações. A ficha só é criada quando o endereço estiver confirmado, portanto entra na fase 1.
+Entrega técnica e manutenção: podemos fazer a manutenção com vocês no começo, mas sempre em linguagem e endereço autônomo para ter a liberdade de futuramente aderir um futuncionario próprio CLT one uma das suas atribuições será essa. Por isso pedimos plataforma comum e documentada (nada proprietário e fechado), painel de administração simples, todos os acessos entregues em nosso nome (domínio, hospedagem, painel, analytics) e uma documentação curta de como publicar e alterar conteúdo.
+Blog ou área de conteúdo – post texto: frequente e curto. Vídeo: menos frequente podendo ser bem robusto ou leve e curto, mais para sustentar busca orgânica do que para publicação frequente.
+7. Referências e inspiração
+Sites de referência
+A ENVIAR: links dos sites que vocês gostam, com uma linha sobre o que aproveitar de cada um.
+Direção sugerida para a busca: sites de retiros e casas de bem-estar internacionais, hotelaria pequena de alto padrão e projetos de arquitetura em meio à natureza.
+O que se deseja evitar
+Estética de clínica ou de consultório.
+Promessa milagrosa, linguagem de autoajuda e fórmulas prontas do tipo "eleve sua experiência" ou "você sabia que".
+Excesso de banco de imagens, principalmente foto de pedra empilhada, pétala e toalha enrolada.
+Qualquer coisa que sugira movimento intenso, festa ou barulho. A discrição com a vizinhança é premissa do negócio.
+8. Domínio, hospedagem e canais
+Domínio
+Ainda não registrado, porque depende da definição do nome. Registrar assim que o nome fechar, nas versões .com.br e .com.
+[  ]  Já possuo domínio
+[X]  Preciso registrar domínio
+[  ]  Já possuo hospedagem
+[X]  Preciso contratar hospedagem
+Perfil da Empresa no Google e Maps
+Queremos a ficha completa, com endereço, mapa e avaliações, para ganhar busca local. Ciente de que isso torna o endereço público, o que é aceitável a partir do momento em que a casa estiver operando. Criar na fase 2.
+Redes sociais e canais oficiais
+O Instagram já existe: é o perfil do Aloha Sabai Spa, que será renomeado e reaproveitado para a nova marca, e não substituído por um perfil novo. Importante preservar histórico, publicações e seguidores. A troca de @ precisa ser combinada com a virada do site, para que os links não quebrem.
+A INFORMAR: @ atual e @ novo do Instagram, e demais perfis que devem aparecer no site.
+E-mails que devem receber as mensagens do site
+A INFORMAR: e-mail (ou e-mails) de destino dos formulários.
+9. Estilo e experiência desejada
+[X]  Moderno
+[X]  Minimalista
+[X]  Elegante / sofisticado
+[  ]  Corporativo
+[  ]  Criativo
+[  ]  Descontraído
+[  ]  Luxuoso
+[  ]  Tecnológico
+[  ]  Institucional
+[X]  Outro: natural, orgânico e silencioso
+Sensação que o site deve transmitir
+Queda de ritmo. A pessoa abre o site e respira mais devagar. Calma, silêncio, paz, cuidado e natureza próxima, com sofisticação que vem do bom gosto e não da ostentação. Muito espaço sem informação, imagem grande, texto curto e nenhuma pressa. A palavra que resume é acolhimento, não luxo.
+Sites, marcas ou concorrentes a considerar
+Retiros brasileiros e internacionais que disputam o mesmo público: Comuna do Ibitipoca, Rituaali (Penedo), Montanha Encantada, Monte Kurama, ashrams e casas de retiro do Sudeste, além de referências de Bali e Europa.
+Um ponto que o site deve explorar, porque nenhum deles tem: a conveniência. Cerca de 30 minutos da Zona Sul do Rio, sem voo, sem traslado e sem estrada. Vale comparar porta a porta com os concorrentes.
+10. Informações adicionais
+Urgência: queremos a fase 1 no ar o quanto antes, mesmo antes de a casa abrir. Não vamos esperar o imóvel para existir na internet.
+O nome é o único bloqueio real. A logo, a paleta e o domínio dependem dele. Enquanto não fechar, nada de identidade avança, e por isso ele é o primeiro item do cronograma.
+A Etapa 1 já está contratada e o valor está fechado. Este briefing é maior que ela de propósito, para que a Etapa 1 seja construída sabendo para onde o site vai crescer. Nada aqui deve ser tratado como incluído no valor da Etapa 1 sem estar escrito na proposta. Se algo for necessário e não couber, pedimos que seja apontado na hora, com o custo separado.
+Endereço definitivo a confirmar antes da publicação. A região é São Conrado, ao pé da Pedra da Gávea.
+A seção de hospedagem deve nascer pronta, mas ativável. Ela entra no ar conforme o licenciamento avançar, e isso não pode gerar retrabalho de estrutura ou de navegação.
+O acolhimento por encaminhamento NÃO entra no site. Existe um protocolo próprio para receber pessoas em processo de desintoxicação, sempre por indicação ou por conselheiros parceiros, nunca por procura espontânea. Isso não deve virar página, seção, texto, imagem nem palavra-chave. A agência precisa saber que existe apenas para não descrever a casa de um jeito que sugira tratamento, clínica ou promessa de cura. A comunicação pública fala de descanso, cuidado e reeducação de hábitos, e nada além disso.
+Nos retiros guiados não há álcool nem música. A comunicação precisa deixar isso claro sem soar punitiva: é escolha de experiência, não regra de convento.
+Política de cancelamento e reembolso: serviços 24h de antecedência integral, depois disso não mais. Hospedagem o período será de 4 dias. Precisa ser publicada no site, tanto para o plano mensal quanto para a reserva de hospedagem.
+Pet friendly com regras: até determinado porte e apenas animais comprovadamente bem comportados.
+Escopo em duas fases quanto ao idioma: fase 1 em português com o inglês.
+Acessibilidade e desempenho: o site precisa carregar rápido no celular, inclusive em conexão ruim, porque parte do público acessa em deslocamento.
+Pontos a confirmar na proposta antes do início
+Prazo: a proposta traz 20 dias no título da Etapa 1 e 7 dias na seção de prazos. Qual dos dois vale?
+A proposta cita "Sistema de Gestão", "plataforma completa", "automação de processos internos" e "sistema completo em até 30 dias", mas a Etapa 1 descrita e precificada é só o site institucional. Confirmar o que exatamente entra agora e o que é etapa futura, para não haver expectativa errada dos dois lados.
+Propriedade e portabilidade: o site fica em plataforma própria de vocês ou em ambiente proprietário? Se amanhã a manutenção passar para outra pessoa, o site vai junto? Esse ponto é decisivo para nós.
+Domínio, hospedagem, certificado SSL e e-mail profissional entram no valor ou são custos à parte? Em nome de quem ficam registrados?
+Quantas rodadas de ajuste estão incluídas antes da entrega, e o que conta como ajuste e o que conta como serviço adicional?
+O plano de R$ 97 por mês é obrigatório para o site seguir no ar, ou é opcional de verdade?
+Ordem de prioridade, se algo tiver que ficar para depois
+1. Página no ar com marca, método e planos, e um jeito de a pessoa entrar em contato em ambas as versões de idioma.
+2. Captação de lista de espera e newsletter.
+3. Cobrança recorrente dos planos mensais.
+4. Agendamento online conectado à agenda.
+5. Retiros e hospedagem, com formulário de reserva e triagem.
+6. Blog, depoimentos e ficha do Google.
+11. Checklist de materiais para envio
+[  ]  Logo em alta qualidade — pendente
+[  ]  Manual de identidade visual — não existe
+[  ]  Paleta de cores — pendente
+[  ]  Fontes da marca — pendente
+[X]  Fotos da casa — 180 de vistoria, a garimpar
+[  ]  Fotos de serviços — ensaio a fazer
+[X]  Textos — escritos e revisados por nós
+[X]  Lista de serviços e valores — neste briefing
+[X]  Instagram — existe, será renomeado
+[  ]  Sites de referência — pendente
+[  ]  Vídeos / materiais adicionais — a produzir
+[  ]  Dados de contato — pendente
+Observações finais
+Os quatro itens que destravam o resto, em ordem: fechar o nome, criar a logo e a paleta, marcar o ensaio fotográfico e registrar o domínio. Enquanto isso não acontece, é possível avançar em arquitetura de informação, estrutura de páginas e redação, que já estão definidas neste documento.
+
