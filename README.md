@@ -2,7 +2,7 @@
 
 Etapa 1 do site descrito no briefing de 27/08/2026: presença no ar antes da casa abrir, com marca, método, serviços, planos, captação de contato e lista de avisos, em português e inglês.
 
-Stack: **Next.js 14 (App Router) + React 18 + Tailwind CSS**, em JavaScript. Todas as páginas são geradas estaticamente.
+Stack: **Next.js 14 (App Router) + React 18 + Tailwind CSS**, em JavaScript. O site é exportado como HTML estático e publicado no **Cloudflare Pages**; os dois formulários rodam como **Pages Functions**.
 
 ---
 
@@ -10,10 +10,13 @@ Stack: **Next.js 14 (App Router) + React 18 + Tailwind CSS**, em JavaScript. Tod
 
 ```bash
 npm install
-npm run dev     # http://localhost:3000
-npm run build   # build de produção
-npm start       # serve o build
+npm run dev      # http://localhost:3000 — desenvolvimento do Next
+npm run build    # gera o site estático em out/
+npm run preview  # http://localhost:8788 — roda no runtime do Cloudflare
+npm run deploy   # publica no Cloudflare Pages
 ```
+
+Use `npm run dev` no dia a dia. Use `npm run preview` sempre que mexer nos formulários, porque só ele executa as Pages Functions.
 
 A raiz `/` redireciona para `/pt` ou `/en` conforme o idioma do navegador.
 
@@ -29,7 +32,9 @@ A raiz `/` redireciona para `/pt` ou `/en` conforme o idioma do navegador.
 | Todo o texto em inglês | `src/i18n/dictionaries/en.json` |
 | Cores, tipografia e espaçamentos | `tailwind.config.js` |
 | Estilos base e componentes de CSS | `src/app/globals.css` |
-| Destino dos formulários | `src/lib/leads.js` + variáveis de ambiente |
+| Destino dos formulários | `shared/leads.js` + variáveis de ambiente |
+| Rotas dos formulários | `functions/api/` |
+| Redirecionamento de idioma na raiz | `functions/index.js` |
 
 Nenhum texto está escrito dentro de componente. Trocar uma frase é editar o JSON do idioma, sem tocar em código.
 
@@ -67,15 +72,17 @@ As URLs das páginas legais usam slug em português nos dois idiomas. Se quiser 
 
 ## Formulários
 
-Duas rotas de API: `POST /api/contato` e `POST /api/newsletter`. Ambas validam os dados, têm campo isca contra robô e entregam pela mesma função em `src/lib/leads.js`.
+Duas Pages Functions: `POST /api/contato` e `POST /api/newsletter`. Ambas validam os dados, têm campo isca contra robô e entregam pela mesma função em `shared/leads.js`.
 
-Sem variáveis de ambiente configuradas, a mensagem fica no log do servidor e o visitante recebe a confirmação normalmente — útil em desenvolvimento. Para enviar e-mail de verdade, copie `.env.example` para `.env.local` e preencha:
+Sem variáveis de ambiente configuradas, a mensagem fica no log do Worker e o visitante recebe a confirmação normalmente — útil em desenvolvimento. Para enviar e-mail de verdade, defina as três variáveis no painel do Cloudflare (**Settings → Variables and Secrets**), com os mesmos nomes do `.env.example`:
 
 ```
 RESEND_API_KEY=...
 LEADS_TO_EMAIL=destino@dominio.com.br
 LEADS_FROM_EMAIL=site@dominio.com.br
 ```
+
+Marque `RESEND_API_KEY` como *Secret*. Localmente, o `npm run preview` lê essas variáveis de um arquivo `.dev.vars` na raiz (mesmo formato, não versionado).
 
 Trocar de provedor (SMTP, Mailchimp, Brevo) é reescrever só a função `deliverLead`.
 
@@ -110,6 +117,33 @@ Estes pontos estão marcados como "a definir" no briefing e ficaram com valor pr
 
 ---
 
-## Publicação
+## Publicação no Cloudflare Pages
 
-O projeto é Next.js padrão, sem nada proprietário: roda em Vercel, Netlify, Railway, Docker ou qualquer VPS com Node 18+. O código é portátil e os acessos ficam em nome do cliente, como pedido no briefing.
+O deploy é automático a partir do GitHub: cada `push` na branch `main` gera uma nova versão.
+
+**Configuração inicial**, uma vez só, no painel do Cloudflare em *Workers & Pages → Create → Pages → Connect to Git*:
+
+| Campo | Valor |
+| --- | --- |
+| Repositório | `romanossistemas-hub/aloha` |
+| Branch de produção | `main` |
+| Framework preset | None |
+| Build command | `npm run build` |
+| Build output directory | `out` |
+
+Depois de conectar, defina as variáveis dos formulários em *Settings → Variables and Secrets* e refaça o deploy para que elas passem a valer.
+
+O site fica disponível em `aloha.pages.dev`. Para usar domínio próprio, vá em *Custom domains → Set up a domain*: se o domínio já estiver no Cloudflare, o DNS é configurado sozinho; se estiver em outro registrador, o painel mostra o `CNAME` a apontar. O certificado SSL é emitido automaticamente.
+
+Também dá para publicar direto da máquina com `npm run deploy`, sem passar pelo GitHub — útil para testar antes de commitar.
+
+### Por que estático em vez do Next.js como servidor
+
+O Cloudflare descontinuou o `next-on-pages`; o substituto (`vinext`) exige Next.js 16 e o adaptador OpenNext deixou de suportar o Next.js 14. Como este site é quase todo conteúdo fixo, exportá-lo como HTML sai mais rápido e mais barato do que emular o Next inteiro num Worker: as páginas vêm da CDN e só os formulários executam código.
+
+Duas peças do Next foram substituídas por equivalentes do Cloudflare, sem perda de comportamento:
+
+- o middleware de idioma virou `functions/index.js`, que lê o `Accept-Language` e redireciona a raiz;
+- as rotas de API viraram Pages Functions em `functions/api/`.
+
+O código continua portátil: nada aqui é proprietário e o mesmo repositório roda em Vercel ou Netlify se um dia for preciso, bastando reverter essas duas peças.

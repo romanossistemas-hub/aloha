@@ -1,10 +1,13 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  // Export estatico: o site inteiro vira HTML no diretorio `out`, servido
+  // pela CDN do Cloudflare Pages. Os formularios rodam em Pages Functions
+  // (diretorio `functions`), fora do Next.
+  output: 'export',
   reactStrictMode: true,
   poweredByHeader: false,
-  compress: true,
   images: {
-    formats: ['image/avif', 'image/webp'],
+    unoptimized: true,
   },
 };
 

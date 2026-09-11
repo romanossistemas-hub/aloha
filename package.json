@@ -6,8 +6,9 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "start": "next start",
-    "lint": "next lint"
+    "lint": "next lint",
+    "preview": "next build && wrangler pages dev",
+    "deploy": "next build && wrangler pages deploy"
   },
   "dependencies": {
     "next": "14.2.15",
@@ -17,6 +18,7 @@
   "devDependencies": {
     "autoprefixer": "10.4.20",
     "postcss": "8.4.47",
-    "tailwindcss": "3.4.14"
+    "tailwindcss": "3.4.14",
+    "wrangler": "^4.0.0"
   }
 }

@@ -1,31 +1,32 @@
-import { NextResponse } from 'next/server';
-import { clean, deliverLead, isValidEmail, looksLikeBot } from '@/lib/leads';
+import { clean, deliverLead, isValidEmail, json, looksLikeBot } from '../../shared/leads.js';
 
-export const runtime = 'nodejs';
+/** Sem este handler, um GET cairia no 404 de arquivo estatico. */
+export const onRequest = () => json({ error: 'method-not-allowed' }, 405);
 
-export async function POST(request) {
+export async function onRequestPost({ request, env }) {
   let payload;
 
   try {
     payload = await request.json();
   } catch {
-    return NextResponse.json({ error: 'invalid-json' }, { status: 400 });
+    return json({ error: 'invalid-json' }, 400);
   }
 
   // Responde 200 para o robo nao perceber o filtro, sem encaminhar nada.
   if (looksLikeBot(payload)) {
-    return NextResponse.json({ ok: true });
+    return json({ ok: true });
   }
 
   const name = clean(payload.name, 120);
   const email = clean(payload.email, 160);
 
   if (!name || !isValidEmail(email)) {
-    return NextResponse.json({ error: 'missing-fields' }, { status: 422 });
+    return json({ error: 'missing-fields' }, 422);
   }
 
   try {
     await deliverLead({
+      env,
       subject: `Contato pelo site — ${clean(payload.interest, 80) || 'assunto não informado'}`,
       fields: {
         Nome: name,
@@ -40,9 +41,9 @@ export async function POST(request) {
       },
     });
 
-    return NextResponse.json({ ok: true });
+    return json({ ok: true });
   } catch (error) {
     console.error('[contato] falha ao entregar mensagem', error);
-    return NextResponse.json({ error: 'delivery-failed' }, { status: 502 });
+    return json({ error: 'delivery-failed' }, 502);
   }
 }

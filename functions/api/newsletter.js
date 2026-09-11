@@ -1,29 +1,30 @@
-import { NextResponse } from 'next/server';
-import { clean, deliverLead, isValidEmail, looksLikeBot } from '@/lib/leads';
+import { clean, deliverLead, isValidEmail, json, looksLikeBot } from '../../shared/leads.js';
 
-export const runtime = 'nodejs';
+/** Sem este handler, um GET cairia no 404 de arquivo estatico. */
+export const onRequest = () => json({ error: 'method-not-allowed' }, 405);
 
-export async function POST(request) {
+export async function onRequestPost({ request, env }) {
   let payload;
 
   try {
     payload = await request.json();
   } catch {
-    return NextResponse.json({ error: 'invalid-json' }, { status: 400 });
+    return json({ error: 'invalid-json' }, 400);
   }
 
   if (looksLikeBot(payload)) {
-    return NextResponse.json({ ok: true });
+    return json({ ok: true });
   }
 
   const email = clean(payload.email, 160);
 
   if (!isValidEmail(email)) {
-    return NextResponse.json({ error: 'invalid-email' }, { status: 422 });
+    return json({ error: 'invalid-email' }, 422);
   }
 
   try {
     await deliverLead({
+      env,
       subject: 'Nova inscrição na lista de avisos',
       fields: {
         Nome: clean(payload.name, 120),
@@ -32,9 +33,9 @@ export async function POST(request) {
       },
     });
 
-    return NextResponse.json({ ok: true });
+    return json({ ok: true });
   } catch (error) {
     console.error('[newsletter] falha ao registrar inscrição', error);
-    return NextResponse.json({ error: 'delivery-failed' }, { status: 502 });
+    return json({ error: 'delivery-failed' }, 502);
   }
 }

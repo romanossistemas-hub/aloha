@@ -2,9 +2,11 @@ node_modules
 .next
 out
 build
+.wrangler
 .env
 .env.local
 .env*.local
+.dev.vars
 npm-debug.log*
 yarn-error.log*
 .DS_Store

@@ -51,6 +51,7 @@ export async function generateMetadata({ params }) {
       description: dict.meta.description,
     },
     robots: { index: true, follow: true },
+    icons: { icon: '/favicon.svg' },
     other: { 'format-detection': 'telephone=no' },
   };
 }
