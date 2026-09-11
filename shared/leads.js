@@ -1,5 +1,5 @@
 /**
- * Entrega dos formularios, compartilhada pelas Pages Functions.
+ * Entrega dos formularios, usada pelo Worker em worker.js.
  *
  * Sem provedor configurado, a mensagem apenas fica no log do Worker e o
  * visitante recebe confirmacao. Definindo RESEND_API_KEY, LEADS_TO_EMAIL e
@@ -58,4 +58,87 @@ export async function deliverLead({ subject, fields, env }) {
   }
 
   return { delivered: true };
+}
+
+const parsePayload = async (request) => {
+  try {
+    return { payload: await request.json() };
+  } catch {
+    return { error: json({ error: 'invalid-json' }, 400) };
+  }
+};
+
+export async function handleContact(request, env) {
+  const parsed = await parsePayload(request);
+  if (parsed.error) return parsed.error;
+
+  const payload = parsed.payload;
+
+  if (looksLikeBot(payload)) {
+    return json({ ok: true });
+  }
+
+  const name = clean(payload.name, 120);
+  const email = clean(payload.email, 160);
+
+  if (!name || !isValidEmail(email)) {
+    return json({ error: 'missing-fields' }, 422);
+  }
+
+  try {
+    await deliverLead({
+      env,
+      subject: `Contato pelo site — ${clean(payload.interest, 80) || 'assunto não informado'}`,
+      fields: {
+        Nome: name,
+        'E-mail': email,
+        Telefone: clean(payload.phone, 40),
+        Interesse: clean(payload.interest, 80),
+        Pessoas: clean(payload.people, 10),
+        Datas: clean(payload.dates, 120),
+        'Como conheceu': clean(payload.source, 120),
+        Mensagem: clean(payload.message, 4000),
+        Idioma: clean(payload.locale, 5),
+      },
+    });
+
+    return json({ ok: true });
+  } catch (error) {
+    console.error('[contato] falha ao entregar mensagem', error);
+    return json({ error: 'delivery-failed' }, 502);
+  }
+}
+
+export async function handleNewsletter(request, env) {
+  const parsed = await parsePayload(request);
+  if (parsed.error) return parsed.error;
+
+  const payload = parsed.payload;
+
+  if (looksLikeBot(payload)) {
+    return json({ ok: true });
+  }
+
+  const email = clean(payload.email, 160);
+
+  if (!isValidEmail(email)) {
+    return json({ error: 'invalid-email' }, 422);
+  }
+
+  try {
+    await deliverLead({
+      env,
+      subject: 'Nova inscrição na lista de avisos',
+      fields: {
+        Nome: clean(payload.name, 120),
+        'E-mail': email,
+        Idioma: clean(payload.locale, 5),
+      },
+    });
+
+    return json({ ok: true });
+  } catch (error) {
+    console.error('[newsletter] falha ao registrar inscrição', error);
+    return json({ error: 'delivery-failed' }, 502);
+  }
 }

@@ -1,3 +1,16 @@
 name = "aloha"
-pages_build_output_dir = "out"
-compatibility_date = "2026-09-01"
+main = "worker.js"
+compatibility_date = "2025-09-23"
+
+# O painel do Cloudflare roda `npx wrangler deploy`. Sem este comando,
+# o HTML em `out/` nao existe e o Wrangler reclama de ponto de entrada.
+[build]
+command = "npm run build"
+
+[assets]
+directory = "./out"
+binding = "ASSETS"
+html_handling = "auto-trailing-slash"
+not_found_handling = "404-page"
+# So a raiz e as APIs passam pelo Worker. O restante vem da CDN.
+run_worker_first = ["/", "/api/*"]

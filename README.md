@@ -2,7 +2,7 @@
 
 Etapa 1 do site descrito no briefing de 27/08/2026: presença no ar antes da casa abrir, com marca, método, serviços, planos, captação de contato e lista de avisos, em português e inglês.
 
-Stack: **Next.js 14 (App Router) + React 18 + Tailwind CSS**, em JavaScript. O site é exportado como HTML estático e publicado no **Cloudflare Pages**; os dois formulários rodam como **Pages Functions**.
+Stack: **Next.js 14 (App Router) + React 18 + Tailwind CSS**, em JavaScript. O site é exportado como HTML estático e publicado no **Cloudflare Workers** (assets + um Worker só para idioma e formulários).
 
 ---
 
@@ -13,10 +13,10 @@ npm install
 npm run dev      # http://localhost:3000 — desenvolvimento do Next
 npm run build    # gera o site estático em out/
 npm run preview  # http://localhost:8788 — roda no runtime do Cloudflare
-npm run deploy   # publica no Cloudflare Pages
+npm run deploy   # publica no Cloudflare
 ```
 
-Use `npm run dev` no dia a dia. Use `npm run preview` sempre que mexer nos formulários, porque só ele executa as Pages Functions.
+Use `npm run dev` no dia a dia. Use `npm run preview` sempre que mexer nos formulários, porque só ele executa o Worker.
 
 A raiz `/` redireciona para `/pt` ou `/en` conforme o idioma do navegador.
 
@@ -33,8 +33,7 @@ A raiz `/` redireciona para `/pt` ou `/en` conforme o idioma do navegador.
 | Cores, tipografia e espaçamentos | `tailwind.config.js` |
 | Estilos base e componentes de CSS | `src/app/globals.css` |
 | Destino dos formulários | `shared/leads.js` + variáveis de ambiente |
-| Rotas dos formulários | `functions/api/` |
-| Redirecionamento de idioma na raiz | `functions/index.js` |
+| Rotas dos formulários e redirecionamento de idioma | `worker.js` |
 
 Nenhum texto está escrito dentro de componente. Trocar uma frase é editar o JSON do idioma, sem tocar em código.
 
@@ -72,7 +71,7 @@ As URLs das páginas legais usam slug em português nos dois idiomas. Se quiser 
 
 ## Formulários
 
-Duas Pages Functions: `POST /api/contato` e `POST /api/newsletter`. Ambas validam os dados, têm campo isca contra robô e entregam pela mesma função em `shared/leads.js`.
+Duas rotas no Worker: `POST /api/contato` e `POST /api/newsletter`. Ambas validam os dados, têm campo isca contra robô e entregam pela mesma função em `shared/leads.js`.
 
 Sem variáveis de ambiente configuradas, a mensagem fica no log do Worker e o visitante recebe a confirmação normalmente — útil em desenvolvimento. Para enviar e-mail de verdade, defina as três variáveis no painel do Cloudflare (**Settings → Variables and Secrets**), com os mesmos nomes do `.env.example`:
 
@@ -117,33 +116,23 @@ Estes pontos estão marcados como "a definir" no briefing e ficaram com valor pr
 
 ---
 
-## Publicação no Cloudflare Pages
+## Publicação no Cloudflare
 
-O deploy é automático a partir do GitHub: cada `push` na branch `main` gera uma nova versão.
+O painel está conectado ao GitHub e dispara `npx wrangler deploy` a cada `push` na `main`. O `wrangler.toml` já manda o Wrangler rodar `npm run build` antes de publicar, gera o HTML em `out/` e sobe o Worker junto com os arquivos estáticos.
 
-**Configuração inicial**, uma vez só, no painel do Cloudflare em *Workers & Pages → Create → Pages → Connect to Git*:
+Não mude o comando de implantação para `wrangler pages deploy`: este projeto é um Worker com assets, que é o formato que o painel está usando.
 
-| Campo | Valor |
-| --- | --- |
-| Repositório | `romanossistemas-hub/aloha` |
-| Branch de produção | `main` |
-| Framework preset | None |
-| Build command | `npm run build` |
-| Build output directory | `out` |
+Variáveis dos formulários: *Settings → Variables and Secrets*, com os nomes do `.env.example`. Depois, refaça o deploy.
 
-Depois de conectar, defina as variáveis dos formulários em *Settings → Variables and Secrets* e refaça o deploy para que elas passem a valer.
-
-O site fica disponível em `aloha.pages.dev`. Para usar domínio próprio, vá em *Custom domains → Set up a domain*: se o domínio já estiver no Cloudflare, o DNS é configurado sozinho; se estiver em outro registrador, o painel mostra o `CNAME` a apontar. O certificado SSL é emitido automaticamente.
-
-Também dá para publicar direto da máquina com `npm run deploy`, sem passar pelo GitHub — útil para testar antes de commitar.
+O site fica em `aloha.<sua-conta>.workers.dev` (ou no domínio customizado em *Settings → Domains & Routes*). Se o domínio já estiver no Cloudflare, o DNS é configurado sozinho.
 
 ### Por que estático em vez do Next.js como servidor
 
-O Cloudflare descontinuou o `next-on-pages`; o substituto (`vinext`) exige Next.js 16 e o adaptador OpenNext deixou de suportar o Next.js 14. Como este site é quase todo conteúdo fixo, exportá-lo como HTML sai mais rápido e mais barato do que emular o Next inteiro num Worker: as páginas vêm da CDN e só os formulários executam código.
+O Cloudflare descontinuou o `next-on-pages`; o substituto (`vinext`) exige Next.js 16 e o adaptador OpenNext deixou de suportar o Next.js 14. Como este site é quase todo conteúdo fixo, exportá-lo como HTML sai mais rápido e mais barato do que emular o Next inteiro: as páginas vêm da CDN e só a raiz e os formulários executam código.
 
-Duas peças do Next foram substituídas por equivalentes do Cloudflare, sem perda de comportamento:
+Duas peças do Next foram substituídas pelo Worker em `worker.js`, sem perda de comportamento:
 
-- o middleware de idioma virou `functions/index.js`, que lê o `Accept-Language` e redireciona a raiz;
-- as rotas de API viraram Pages Functions em `functions/api/`.
+- o middleware de idioma, que lê o `Accept-Language` e redireciona a raiz;
+- as rotas de API `/api/contato` e `/api/newsletter`.
 
-O código continua portátil: nada aqui é proprietário e o mesmo repositório roda em Vercel ou Netlify se um dia for preciso, bastando reverter essas duas peças.
+O código continua portátil: nada aqui é proprietário e o mesmo repositório roda em Vercel ou Netlify se um dia for preciso, bastando reverter o Worker.
