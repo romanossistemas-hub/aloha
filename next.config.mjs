@@ -4,6 +4,7 @@ const nextConfig = {
   // pela CDN do Cloudflare Pages. Os formularios rodam em Pages Functions
   // (diretorio `functions`), fora do Next.
   output: 'export',
+  trailingSlash: true,
   reactStrictMode: true,
   poweredByHeader: false,
   images: {

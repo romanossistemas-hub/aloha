@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import Logo from './Logo';
 import { siteConfig } from '@/content/site.config';
 
 export default function Footer({ locale, dict }) {
@@ -26,11 +27,8 @@ export default function Footer({ locale, dict }) {
       <div className="container-site">
         <div className="grid gap-12 lg:grid-cols-[1.4fr_1fr_1fr_1fr]">
           <div>
-            <p className="font-serif text-2xl leading-none tracking-[0.06em] text-areia-100">
-              <span className="font-medium">{siteConfig.brandNameParts[0]}</span>{' '}
-              <span className="font-light italic">{siteConfig.brandNameParts[1]}</span>
-            </p>
-            <p className="mt-5 max-w-measure text-sm text-pretty">{dict.footer.about}</p>
+            <Logo variant="stacked" tone="light" className="w-44" />
+            <p className="mt-8 max-w-measure text-sm text-pretty">{dict.footer.about}</p>
             <p className="mt-5 text-sm text-areia-200/50">{siteConfig.location[locale]}</p>
           </div>
 

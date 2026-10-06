@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import Logo from './Logo';
 import { siteConfig } from '@/content/site.config';
 
 export default function LegalPage({ locale, dict, doc }) {
@@ -6,12 +7,8 @@ export default function LegalPage({ locale, dict, doc }) {
     <>
       <header className="border-b border-mata-900/10 bg-areia-100">
         <div className="container-site flex items-center justify-between gap-6 py-6">
-          <Link
-            href={`/${locale}`}
-            className="font-serif text-xl leading-none tracking-[0.06em] text-mata-900"
-          >
-            <span className="font-medium">{siteConfig.brandNameParts[0]}</span>{' '}
-            <span className="font-light italic">{siteConfig.brandNameParts[1]}</span>
+          <Link href={`/${locale}`} className="shrink-0">
+            <Logo tone="dark" />
           </Link>
           <Link href={`/${locale}`} className="text-sm text-pedra-700 hover:text-mata-900">
             {dict.legal.backHome}

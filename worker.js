@@ -13,7 +13,7 @@ const redirectByLocale = (request) => {
     .find((tag) => locales.includes(tag));
 
   const url = new URL(request.url);
-  url.pathname = `/${wanted || defaultLocale}`;
+  url.pathname = `/${wanted || defaultLocale}/`;
 
   return Response.redirect(url.toString(), 302);
 };

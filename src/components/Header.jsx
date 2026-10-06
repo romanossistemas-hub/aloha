@@ -3,6 +3,7 @@
 import { useEffect, useState } from 'react';
 import Link from 'next/link';
 import LocaleSwitcher from './LocaleSwitcher';
+import Logo from './Logo';
 import { siteConfig } from '@/content/site.config';
 
 export default function Header({ locale, dict }) {
@@ -58,14 +59,19 @@ export default function Header({ locale, dict }) {
         }`}
       >
         <div className="container-site flex items-center justify-between gap-6">
-          <Link
-            href={`/${locale}`}
-            className={`font-serif text-xl leading-none tracking-[0.06em] transition-colors duration-500 ${
-              light ? 'text-areia-100' : 'text-mata-900'
-            }`}
-          >
-            <span className="font-medium">{siteConfig.brandNameParts[0]}</span>{' '}
-            <span className="font-light italic">{siteConfig.brandNameParts[1]}</span>
+          <Link href={`/${locale}`} className="relative block shrink-0">
+            <Logo
+              tone="light"
+              priority
+              className={`transition-opacity duration-500 ${light ? 'opacity-100' : 'opacity-0'}`}
+            />
+            <Logo
+              tone="dark"
+              priority
+              className={`absolute inset-0 transition-opacity duration-500 ${
+                light ? 'opacity-0' : 'opacity-100'
+              }`}
+            />
           </Link>
 
           <nav className="hidden items-center gap-8 lg:flex" aria-label={dict.nav.menu}>

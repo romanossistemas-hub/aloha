@@ -1,22 +1,7 @@
-import { Cormorant_Garamond, Work_Sans } from 'next/font/google';
-import '../globals.css';
 import { locales, defaultLocale, isLocale } from '@/i18n/config';
 import { getDictionary } from '@/i18n/getDictionary';
 import { siteConfig } from '@/content/site.config';
-
-const serif = Cormorant_Garamond({
-  subsets: ['latin'],
-  weight: ['300', '400', '500'],
-  display: 'swap',
-  variable: '--font-serif',
-});
-
-const sans = Work_Sans({
-  subsets: ['latin'],
-  weight: ['300', '400', '500'],
-  display: 'swap',
-  variable: '--font-sans',
-});
+import DocumentLang from '@/components/DocumentLang';
 
 export const generateStaticParams = () => locales.map((locale) => ({ locale }));
 
@@ -56,18 +41,13 @@ export async function generateMetadata({ params }) {
   };
 }
 
-export const viewport = {
-  themeColor: '#0F1E17',
-  width: 'device-width',
-  initialScale: 1,
-};
-
 export default function LocaleLayout({ children, params }) {
   const locale = isLocale(params.locale) ? params.locale : defaultLocale;
 
   return (
-    <html lang={locale === 'pt' ? 'pt-BR' : 'en'} className={`${serif.variable} ${sans.variable}`}>
-      <body>{children}</body>
-    </html>
+    <>
+      <DocumentLang locale={locale} />
+      {children}
+    </>
   );
 }
