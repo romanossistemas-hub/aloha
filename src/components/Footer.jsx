@@ -1,19 +1,19 @@
 import Link from 'next/link';
 import Logo from './Logo';
 import { siteConfig } from '@/content/site.config';
+import { pageHref, routes } from '@/lib/routes';
 
 export default function Footer({ locale, dict }) {
   const year = new Date().getFullYear();
 
   const nav = [
-    { href: '#a-casa', label: dict.nav.house },
-    { href: '#experiencias', label: dict.nav.experiences },
-    { href: '#planos', label: dict.nav.plans },
-    { href: '#retiros', label: dict.nav.retreats },
-    { href: '#cursos', label: dict.nav.events },
-    { href: '#sobre', label: dict.nav.about },
-    { href: '#faq', label: 'FAQ' },
-    { href: '#contato', label: dict.nav.contact },
+    { href: pageHref(locale), label: dict.nav.home },
+    { href: pageHref(locale, routes.therapists), label: dict.nav.therapists },
+    { href: pageHref(locale, routes.booking), label: dict.nav.cta },
+    { href: pageHref(locale, routes.events), label: dict.nav.events },
+    { href: pageHref(locale, routes.about), label: dict.nav.about },
+    { href: `${pageHref(locale, routes.about)}#faq`, label: 'FAQ' },
+    { href: pageHref(locale, routes.contact), label: dict.nav.contact },
   ];
 
   const legal = [
@@ -37,9 +37,9 @@ export default function Footer({ locale, dict }) {
             <ul className="mt-5 space-y-2.5">
               {nav.map((item) => (
                 <li key={item.href}>
-                  <a href={item.href} className="text-sm transition-colors hover:text-areia-100">
+                  <Link href={item.href} className="text-sm transition-colors hover:text-areia-100">
                     {item.label}
-                  </a>
+                  </Link>
                 </li>
               ))}
             </ul>

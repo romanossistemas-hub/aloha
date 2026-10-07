@@ -1,15 +1,15 @@
 import Reveal from './Reveal';
 import SectionHeading from './SectionHeading';
 
-export default function About({ dict }) {
+export default function About({ dict, showHeading = true }) {
   return (
     <section id="sobre" className="section bg-areia-100">
       <div className="container-site">
         <div className="grid gap-14 lg:grid-cols-[1fr_0.8fr] lg:gap-20">
           <div>
-            <SectionHeading eyebrow={dict.about.eyebrow} title={dict.about.title} />
+            {showHeading ? <SectionHeading eyebrow={dict.about.eyebrow} title={dict.about.title} /> : null}
 
-            <div className="mt-8 space-y-6">
+            <div className={`space-y-6 ${showHeading ? 'mt-8' : ''}`}>
               {dict.about.body.map((paragraph, index) => (
                 <Reveal
                   key={paragraph.slice(0, 24)}

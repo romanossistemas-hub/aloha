@@ -1,4 +1,6 @@
 import { handleContact, handleNewsletter, json } from './shared/leads.js';
+import { handleBooking, handleSlots } from './shared/booking.js';
+import { expireHolds, hasSupabase } from './shared/supabase.js';
 
 const locales = ['pt', 'en'];
 const defaultLocale = 'pt';
@@ -36,6 +38,21 @@ export default {
       return handleNewsletter(request, env);
     }
 
+    if (pathname === '/api/horarios') {
+      if (request.method !== 'GET') return json({ error: 'method-not-allowed' }, 405);
+      return handleSlots(request, env);
+    }
+
+    if (pathname === '/api/agendamento') {
+      if (request.method !== 'POST') return json({ error: 'method-not-allowed' }, 405);
+      return handleBooking(request, env);
+    }
+
     return env.ASSETS.fetch(request);
+  },
+
+  // Cron do wrangler.toml: libera reservas que venceram sem o sinal.
+  async scheduled(event, env, ctx) {
+    if (hasSupabase(env)) ctx.waitUntil(expireHolds(env));
   },
 };

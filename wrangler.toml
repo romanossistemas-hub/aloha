@@ -14,3 +14,6 @@ html_handling = "auto-trailing-slash"
 not_found_handling = "404-page"
 # Sem isto, `/` casa com o index.html da 404 do Next e o Worker nunca roda.
 run_worker_first = true
+
+[triggers]
+crons = ["*/15 * * * *"]

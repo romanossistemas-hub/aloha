@@ -33,13 +33,22 @@ export const siteConfig = {
     instagramHandle: '@alohasabaispa',
   },
 
+  booking: {
+    // Link padrao de pagamento do sinal, usado quando o terapeuta nao tem um proprio.
+    depositUrl: '',
+  },
+
+  reviews: {
+    rotateMs: 5000,
+  },
+
   phases: {
     // Etapa 1 contratada: formulario de contato, WhatsApp, newsletter, SEO basico.
     contactForm: true,
     whatsapp: true,
     newsletter: true,
+    onlineBooking: true,
     // Etapa 2: nascem prontas na estrutura, ativaveis sem retrabalho.
-    onlineBooking: false,
     lodgingBooking: false,
     recurringPayment: false,
     googleMaps: false,

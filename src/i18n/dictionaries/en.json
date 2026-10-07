@@ -1,14 +1,34 @@
 {
   "meta": {
-    "title": "Aloha Malie — retreat and recovery house in São Conrado, Rio de Janeiro",
-    "description": "Therapeutic massage, recovery, movement and retreat lodging at the foot of Pedra da Gávea. Few people at a time, about 30 minutes from Rio's South Zone.",
+    "title": "Aloha Malie — therapeutic massage and recovery in São Conrado, Rio de Janeiro",
+    "description": "Therapeutic massage with Renato Pires and Myrian Lemos at the foot of Pedra da Gávea. Book online, pick an open time and confirm with a deposit.",
     "keywords": "massage Rio de Janeiro, recovery São Conrado, sauna and ice bath, retreat Rio de Janeiro, Lomi Lomi, Thai massage, deep tissue, yoga Rio"
   },
+  "pages": {
+    "therapists": {
+      "title": "Therapists",
+      "description": "Meet Renato Pires and Myrian Lemos: bio, techniques and reviews. Book a therapeutic massage in São Conrado, Rio de Janeiro."
+    },
+    "booking": {
+      "title": "Book a massage",
+      "description": "See the next open times, choose your therapist and confirm with a deposit. Therapeutic massage in São Conrado, Rio de Janeiro."
+    },
+    "events": {
+      "title": "Courses & Events",
+      "description": "Yoga, breathwork, meditation, rituals and trainings in São Conrado. House calendar and practice room rental."
+    },
+    "about": {
+      "title": "About",
+      "description": "The story of the house, where the name Aloha comes from, how we work and answers about booking, deposits and cancellation."
+    },
+    "contact": {
+      "title": "Contact",
+      "description": "Reach the house through the form or on WhatsApp. São Conrado, at the foot of Pedra da Gávea."
+    }
+  },
   "nav": {
-    "house": "The House",
-    "experiences": "Experiences",
-    "plans": "Plans",
-    "retreats": "Retreats",
+    "home": "Home",
+    "therapists": "Therapists",
     "events": "Courses & Events",
     "about": "About",
     "contact": "Contact",
@@ -23,7 +43,7 @@
     "titleLine2": "more slowly",
     "lead": "A house at the foot of Pedra da Gávea, surrounded by Atlantic rainforest, with a creek alongside and the sound of a waterfall. Therapeutic massage, recovery, movement and few guests at a time.",
     "primaryCta": "Book a session",
-    "secondaryCta": "See the house",
+    "secondaryCta": "Meet the therapists",
     "note": "About 30 minutes from Rio's South Zone. No flight, no transfer, no mountain road."
   },
   "manifesto": {
@@ -34,155 +54,82 @@
     ],
     "body": "The house works as a doorway and as a bridge: wellbeing, integrative therapies, community and lodging at one address. The axis is detox, self-care and self-knowledge. Real care, with no miracle promises."
   },
-  "paths": {
-    "title": "Three ways in",
-    "intro": "Choose by the time you have.",
-    "items": [
-      {
-        "duration": "A few hours",
-        "title": "Care for the body",
-        "body": "Therapeutic massage, sauna, ice bath, jacuzzi and cold shower. In and out the same day.",
-        "cta": "See experiences",
-        "href": "#experiencias"
-      },
-      {
-        "duration": "A few days",
-        "title": "Stay at the house",
-        "body": "Retreat lodging with full board, living food morning and night, and the whole property to yourselves.",
-        "cta": "See retreats and lodging",
-        "href": "#retiros"
-      },
-      {
-        "duration": "A morning, an afternoon",
-        "title": "Join a course",
-        "body": "Yoga, breathwork, meditation, rituals and trainings in the practice room. One group at a time.",
-        "cta": "See the calendar",
-        "href": "#cursos"
-      }
-    ]
+  "therapists": {
+    "eyebrow": "Therapists",
+    "title": "Who takes care of you",
+    "intro": "Every session starts with a reading of the body, and only then comes the touch. Meet the people who work at the house and choose who you want to book with.",
+    "techniquesTitle": "Techniques",
+    "workPhotoAlt": "{name} during a massage session",
+    "bookWith": "Book with",
+    "viewProfile": "Meet {name}",
+    "allTherapists": "See all therapists",
+    "backToTeam": "All therapists",
+    "bioTitle": "About"
   },
-  "house": {
-    "eyebrow": "The House",
-    "title": "1,250 m² of land, rainforest all around and a creek alongside",
-    "body": "Three functions at one address: recovery center, movement studio and retreat guesthouse. It is the continuation of two earlier houses run by the same team, now brought together in a place of their own — where the hosts also live.",
-    "features": [
-      { "title": "Sauna", "body": "Dry heat, guided or free sessions." },
-      { "title": "Ice bath", "body": "Cold immersion with breathing guidance." },
-      { "title": "Jacuzzi", "body": "Warm water outdoors, facing the forest." },
-      { "title": "Cold shower", "body": "Immediate contrast, in the garden." },
-      { "title": "Practice room", "body": "Space for yoga, breathwork, courses and ceremonies." },
-      { "title": "Garden and forest", "body": "The whole property surrounded by Atlantic rainforest, with the sound of a waterfall." }
-    ],
-    "quiet": {
-      "title": "Discretion comes first",
-      "body": "Few people at a time, by choice. No crowds, no loud music, no rush. Silence is part of what the house offers — and part of the agreement with the neighbourhood."
+  "testimonials": {
+    "eyebrow": "Reviews",
+    "title": "From people who have been here",
+    "ratingOn": "on Google · {n} reviews",
+    "seeAll": "See all reviews on Google Maps",
+    "carousel": {
+      "region": "Client reviews",
+      "previous": "Previous review",
+      "next": "Next review",
+      "goTo": "Go to review {n}",
+      "stars": "{n} out of 5 stars",
+      "paused": "Paused — use the arrows"
     },
-    "galleryNote": "The photo shoot of the house is being produced. Final images will go here."
+    "aboutTherapist": "What people say about {name}"
   },
-  "experiences": {
-    "eyebrow": "Experiences",
-    "title": "Massage is the centre, not a menu item",
-    "intro": "International-standard bodywork, with a reading of the body before any touch.",
-    "items": [
-      {
-        "title": "Therapeutic massage",
-        "body": "Thai, deep tissue and Lomi Lomi, with complementary work using hot stones, cupping and other resources, according to what the body asks for that day.",
-        "meta": "1h session"
-      },
-      {
-        "title": "Recovery",
-        "body": "Sauna, ice bath, jacuzzi and cold shower in a contrast sequence. Useful for athletes and for anyone who sits all day.",
-        "meta": "Single visit or included in the plan"
-      },
-      {
-        "title": "Movement and yoga",
-        "body": "Yoga, breathwork, meditation and movement practices in the practice room. Small group or one to one.",
-        "meta": "Classes and sessions"
-      },
-      {
-        "title": "Living food",
-        "body": "Morning and night, for guests staying over. Real food, prepared in the house.",
-        "meta": "For guests"
-      },
-      {
-        "title": "Grounding and geobiology",
-        "body": "Grounding therapies with Pedra da Gávea as the anchor of the place.",
-        "meta": "By appointment"
-      },
-      {
-        "title": "Trails and culture",
-        "body": "The whole experience is curated, with trail guides and local partners from the region.",
-        "meta": "Add-on"
-      }
+  "booking": {
+    "eyebrow": "Booking",
+    "title": "Pick a time",
+    "intro": "We show the next open times in each therapist's calendar. Pick one, leave your details and confirm with a deposit.",
+    "howTitle": "How it works",
+    "steps": [
+      "Choose the therapist and one of the open times in the calendar.",
+      "Pay the deposit through the payment link to confirm your time.",
+      "The deposit is deducted from the massage price. The rest is paid at the end of the session."
     ],
-    "priceNote": "1h session at R$ 400 during the opening period (regular price R$ 500). Introductory package for neighbours: 3h for R$ 900.",
-    "cta": "Book a session"
-  },
-  "plans": {
-    "eyebrow": "Plans",
-    "title": "A routine, not a visit",
-    "intro": "Members get massage every month and unlimited recovery access. Instead of a discount, we open the door.",
-    "cards": [
-      {
-        "name": "Plan with the team",
-        "price": "R$ 1,200",
-        "period": "per month",
-        "highlight": false,
-        "includes": [
-          "4h of massage per month",
-          "Sauna and ice bath open all month",
-          "Group yoga class",
-          "Discount on special classes"
-        ]
-      },
-      {
-        "name": "Plan with Renato",
-        "price": "R$ 1,800",
-        "period": "per month",
-        "highlight": true,
-        "includes": [
-          "4h of massage per month with Renato",
-          "Sauna and ice bath open all month",
-          "Group yoga class",
-          "Priority scheduling"
-        ]
-      }
-    ],
-    "lockedTitle": "Locked price",
-    "lockedBody": "Quarterly, half-year and annual versions hold the same price for the contracted period. Symbolic joining fee of R$ 200 for the first members.",
-    "trialTitle": "It starts with a single session",
-    "trialBody": "The monthly plan isn't sold upfront. We ask you to come once, feel the work and talk to the team. If it makes sense for both sides, membership comes after.",
-    "cta": "Talk about the plan",
-    "paymentNote": "Recurring billing goes live soon. For now, membership is arranged in conversation."
-  },
-  "retreats": {
-    "eyebrow": "Retreats & Lodging",
-    "title": "Few guests, one group at a time",
-    "intro": "From 2 to 12 people. The house never hosts two groups at once, so the whole property belongs to whoever is staying.",
-    "includedTitle": "What the nightly rate includes",
-    "included": [
-      "Breakfast and dinner with living food",
-      "Sauna, ice bath, jacuzzi and cold shower",
-      "Group yoga class",
-      "Seasonal house events",
-      "The entire property, not shared with another group"
-    ],
-    "priceNote": "Nightly rate from R$ 900 to R$ 1,350, depending on format and number of guests.",
-    "extrasTitle": "Add-ons",
-    "extras": [
-      "Barbecue area",
-      "Practice room rental",
-      "Trails with partner guides",
-      "One-to-one massage sessions"
-    ],
-    "exitPlanTitle": "An action plan on the way out",
-    "exitPlanBody": "Nobody leaves with just a good feeling. Each guest gets a practical suggestion for carrying it into daily life: what to keep, what to avoid and where to go next. That is what separates a pleasant weekend from a change that lasts.",
-    "noAlcoholTitle": "No alcohol and no music on guided retreats",
-    "noAlcoholBody": "It is an experience choice, not a house rule handed down. Silence is part of how those days are designed.",
-    "comingSoonTitle": "Lodging opens soon",
-    "comingSoonBody": "Bookings aren't open yet. Leave your contact and we'll let you know when the first dates are released.",
-    "cta": "Request a booking",
-    "waitlistCta": "Join the waiting list"
+    "cancellation": "Cancelling at least 24 hours ahead gets the deposit back in full.",
+    "cancellationLink": "See the cancellation policy",
+    "planTitle": "Monthly plan",
+    "planBody": "Becoming a member with a monthly plan is possible. Prices and conditions are discussed with the team, not here: if it makes sense, you can upgrade at the end of your session, directly with Renato or with the therapist who saw you.",
+    "therapistLabel": "With whom",
+    "slotsLabel": "Next available times",
+    "loading": "Reading the calendar...",
+    "noSlots": "No open times in the coming days. Request a time below.",
+    "demoNote": "Demo times: the real calendar shows up once the site is connected.",
+    "otherTime": "None of these work? Request another time",
+    "backToSlots": "See available times",
+    "requestTitle": "Request another time",
+    "requestBody": "Tell us the day and time you'd prefer. The team checks the calendar and, if possible, opens the slot and sends you the deposit link.",
+    "notConfigured": "The online calendar is being connected. Tell us the day and time you'd prefer and the team will confirm with you.",
+    "date": "Preferred day",
+    "period": "Preferred time",
+    "periodPlaceholder": "E.g. late afternoon, after 6pm",
+    "name": "Name",
+    "phone": "WhatsApp",
+    "phonePlaceholder": "+55 21 90000-0000",
+    "email": "Email",
+    "message": "Anything we should know?",
+    "messagePlaceholder": "Optional. No need to write medical information.",
+    "submitSlot": "Book this time",
+    "submitRequest": "Send request",
+    "submitting": "Sending...",
+    "selectSlot": "Choose one of the times above.",
+    "taken": "That time was just taken. We refreshed the list, please pick another.",
+    "error": "We couldn't send it right now. Please try again or message us on WhatsApp.",
+    "successSlotTitle": "Time reserved",
+    "successSlotBody": "{therapist} · {when}. To confirm the time, pay the deposit.",
+    "depositNote": "The deposit is deducted from the massage price. The rest is paid at the end of the session.",
+    "payDeposit": "Pay the deposit",
+    "depositPending": "The team will send you the deposit payment link on WhatsApp shortly.",
+    "successRequestTitle": "Request sent",
+    "successRequestBody": "The team checks the calendar and will reply soon. If the time is approved, you'll get the confirmation and the deposit link.",
+    "newBooking": "Make another booking",
+    "privacy": "Your details are used only for the booking.",
+    "ctaButton": "See available times"
   },
   "events": {
     "eyebrow": "Courses & Events",
@@ -217,39 +164,17 @@
     "quote": "Real care, with no miracle promises.",
     "statsTitle": "The house in numbers",
     "stats": [
-      { "value": "1,250 m²", "label": "of land surrounded by Atlantic rainforest" },
-      { "value": "2 to 12", "label": "people per group, one group at a time" },
-      { "value": "~30 min", "label": "from the South Zone, no flight, no mountain road" }
-    ]
-  },
-  "convenience": {
-    "title": "A retreat that fits inside your week",
-    "body": "Most retreat houses require a flight, a transfer and two days just getting there. This one is about 30 minutes from Rio's South Zone. You can have lunch at home, spend the afternoon in the forest and sleep in your own bed — or stay, if you'd rather.",
-    "comparison": [
-      { "label": "From the South Zone to the house", "value": "about 30 minutes by car" },
-      { "label": "Flight or transfer", "value": "none" },
-      { "label": "Mountain road", "value": "none" }
-    ]
-  },
-  "testimonials": {
-    "eyebrow": "Testimonials",
-    "title": "From people who came to the earlier houses",
-    "note": "Real testimonials from Aloha Sabai Spa and Mana House clients, used with permission.",
-    "items": [
       {
-        "quote": "I left with a different body and, for the first time, with a list of what to do at home. That changed everything.",
-        "author": "Monthly plan member",
-        "detail": "Barra da Tijuca"
+        "value": "1,250 m²",
+        "label": "of land surrounded by Atlantic rainforest"
       },
       {
-        "quote": "Hands-on work on another level. I've had massages in five-star hotel spas and it isn't the same thing.",
-        "author": "Athlete in training",
-        "detail": "São Conrado"
+        "value": "2 to 12",
+        "label": "people per group, one group at a time"
       },
       {
-        "quote": "The silence is what stayed with me. Thirty minutes from home and it felt like I had travelled.",
-        "author": "Retreat guest",
-        "detail": "South Zone"
+        "value": "~30 min",
+        "label": "from the South Zone, no flight, no mountain road"
       }
     ]
   },
@@ -262,32 +187,24 @@
         "a": "In São Conrado, at the foot of Pedra da Gávea, about 30 minutes from Rio's South Zone. The full address is sent when your booking is confirmed."
       },
       {
-        "q": "Do I need to be a member to book a massage?",
-        "a": "No. Single sessions are open to anyone and that is where everyone starts. The monthly plan comes later, if it makes sense."
+        "q": "How does booking work?",
+        "a": "You choose the therapist and one of the open times shown from the calendar. To confirm, you pay a deposit through the payment link. The deposit is deducted from the massage price and the rest is paid at the end of the session."
       },
       {
-        "q": "How does the monthly plan work?",
-        "a": "It is 4h of massage per month with sauna and ice bath open all month. There is a version with the team and a version with Renato, plus quarterly, half-year and annual options with a locked price."
+        "q": "What if none of the available times work for me?",
+        "a": "Use \"Request another time\" and tell us the day and time you prefer. The team checks the calendar and, if possible, opens the slot and sends you the deposit link."
+      },
+      {
+        "q": "Is there a monthly plan?",
+        "a": "Yes. The monthly plan isn't sold on the website: prices and conditions are discussed with the team. If you'd like, you can upgrade at the end of your session, directly with Renato or with the therapist who saw you."
       },
       {
         "q": "What is the cancellation policy?",
-        "a": "Sessions and classes can be cancelled up to 24 hours in advance with a full refund. Later than that, no refund. Lodging bookings follow a 4-day notice period."
+        "a": "Sessions can be cancelled up to 24 hours in advance with a full refund of the deposit. After that, or in case of a no-show, the deposit is not refunded. Rescheduling within the notice period is free."
       },
       {
         "q": "Can I bring my dog?",
         "a": "Yes, with conditions: up to a certain size and only animals that are demonstrably well behaved. Arrange it beforehand — the quiet of the house and the agreement with the neighbours come first."
-      },
-      {
-        "q": "Is there alcohol and music on retreats?",
-        "a": "Not on guided retreats. It is an experience choice rather than a moral rule, and it is what makes the kind of silence the house offers possible."
-      },
-      {
-        "q": "Does the house host groups?",
-        "a": "Yes, from 2 to 12 people, always one group at a time. Private retreats, courses and trainings use the whole property."
-      },
-      {
-        "q": "Can I book lodging already?",
-        "a": "Not yet. The house is being prepared and bookings open in stages. Join the list and you'll get the first dates before they go public."
       }
     ]
   },
@@ -352,9 +269,18 @@
     },
     "infoTitle": "Where and when",
     "info": [
-      { "label": "Area", "value": "São Conrado, at the foot of Pedra da Gávea" },
-      { "label": "Visits", "value": "By appointment, any day of the week" },
-      { "label": "Email", "value": "contato@alohamalie.com.br" }
+      {
+        "label": "Area",
+        "value": "São Conrado, at the foot of Pedra da Gávea"
+      },
+      {
+        "label": "Visits",
+        "value": "By appointment, any day of the week"
+      },
+      {
+        "label": "Email",
+        "value": "contato@alohamalie.com.br"
+      }
     ],
     "addressNote": "The full address is sent with your confirmation. That is how the house keeps its agreement with the neighbourhood."
   },
@@ -442,7 +368,7 @@
       "sections": [
         {
           "heading": "Sessions, classes and recovery",
-          "body": "Cancellation at least 24 hours in advance: full refund of the amount paid. Less than 24 hours or no-show: no refund. Rescheduling within the notice period is free of charge."
+          "body": "Your time is confirmed by paying a deposit, which is deducted from the session price. Cancellation at least 24 hours in advance: full refund of the deposit. Less than 24 hours or no-show: the deposit is not refunded. Rescheduling within the notice period is free of charge."
         },
         {
           "heading": "Lodging and retreats",

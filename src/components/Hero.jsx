@@ -1,5 +1,7 @@
+import Link from 'next/link';
 import NatureBackdrop from './NatureBackdrop';
 import { siteConfig } from '@/content/site.config';
+import { pageHref, routes } from '@/lib/routes';
 
 export default function Hero({ locale, dict }) {
   return (
@@ -38,12 +40,15 @@ export default function Hero({ locale, dict }) {
             className="flex animate-fade-rise flex-col gap-3 sm:flex-row lg:justify-end"
             style={{ animationDelay: '700ms' }}
           >
-            <a href="#contato" className="btn bg-areia-100 text-mata-900 hover:bg-areia-200">
+            <Link
+              href={pageHref(locale, routes.booking)}
+              className="btn bg-areia-100 text-mata-900 hover:bg-areia-200"
+            >
               {dict.hero.primaryCta}
-            </a>
-            <a href="#a-casa" className="btn-light">
+            </Link>
+            <Link href={pageHref(locale, routes.therapists)} className="btn-light">
               {dict.hero.secondaryCta}
-            </a>
+            </Link>
           </div>
         </div>
 

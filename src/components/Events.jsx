@@ -1,17 +1,19 @@
 import Reveal from './Reveal';
 import SectionHeading from './SectionHeading';
 
-export default function Events({ dict }) {
+export default function Events({ dict, showHeading = true }) {
   return (
     <section id="cursos" className="section bg-areia-50">
       <div className="container-site">
-        <SectionHeading
-          eyebrow={dict.events.eyebrow}
-          title={dict.events.title}
-          intro={dict.events.intro}
-        />
+        {showHeading ? (
+          <SectionHeading
+            eyebrow={dict.events.eyebrow}
+            title={dict.events.title}
+            intro={dict.events.intro}
+          />
+        ) : null}
 
-        <div className="mt-16 grid gap-6 md:grid-cols-3">
+        <div className={`grid gap-6 md:grid-cols-3 ${showHeading ? 'mt-16' : ''}`}>
           {dict.events.cards.map((card, index) => (
             <Reveal
               key={card.title}

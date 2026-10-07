@@ -89,6 +89,47 @@ O formulário de contato faz a triagem pedida no briefing — data, número de p
 
 ---
 
+## Painel de agendamentos (`/admin`)
+
+Painel da equipe com banco Postgres no Supabase:
+
+- **Visão geral**: pedidos para aprovar, reservas aguardando sinal, atendimentos de hoje e dos próximos 7 dias.
+- **Agendamentos**: aprovar pedido de horário, marcar sinal recebido, remarcar, marcar como realizado ou falta, cancelar, criar agendamento manual e abrir o WhatsApp do cliente com a mensagem pronta (com o link do sinal).
+- **Clientes**: busca, ficha, plano avulso/mensal, histórico de atendimentos.
+- **Terapeutas**: perfil do site (bio, técnicas, fotos, Instagram), horários por dia da semana, duração da sessão, agenda do Google e sinal.
+- **Equipe**: libera o acesso de quem foi convidado.
+
+Quem é **administrador** vê e edita tudo. Quem é **terapeuta** vê e atualiza só os próprios agendamentos e os clientes que agendaram com ela/ele.
+
+### Como o agendamento do site usa o banco
+
+- Os horários oferecidos no site respeitam o expediente cadastrado no painel e descontam os agendamentos ativos (e a agenda do Google, se houver).
+- Horário escolhido no site vira **Aguardando sinal** e fica reservado por 12 horas (`holdHours` em `shared/booking.js`). Sem o sinal, um cron do Worker (a cada 15 minutos) marca como **Expirado** e o horário volta a aparecer. Quando a equipe mexe no agendamento pelo painel, o prazo deixa de valer.
+- Pedido de outro horário vira **Aguardando aprovação**. A equipe define data e hora no painel e aprova.
+- O banco recusa dois agendamentos ativos no mesmo horário do mesmo terapeuta, mesmo que dois clientes cliquem ao mesmo tempo.
+- O e-mail de aviso continua saindo como antes.
+
+### Configuração (uma vez)
+
+1. Crie o projeto em [supabase.com](https://supabase.com) (região São Paulo).
+2. Em **SQL Editor**, rode `supabase/migrations/0001_painel.sql`. Ele cria as tabelas, as regras de acesso, o bucket de fotos e os cadastros de Renato e Myrian.
+3. Em **Authentication → URL Configuration**, ponha o domínio do site em *Site URL* e acrescente `https://SEU-DOMINIO/admin/login/` (e `http://localhost:3000/admin/login/`) em *Redirect URLs*.
+4. Em **Authentication → Users → Add user**, crie o seu usuário e, no SQL Editor, promova a administrador:
+   ```sql
+   update public.profiles set role = 'admin' where email = 'seu@email.com';
+   ```
+   Os demais entram por **Invite user** e são liberados na tela **Equipe**.
+5. Em **Project Settings → API**, copie a URL e as chaves:
+   - Variáveis de **build** (Cloudflare → *Settings → Build → Variables* e `.env.local`): `NEXT_PUBLIC_SUPABASE_URL` e `NEXT_PUBLIC_SUPABASE_ANON_KEY`.
+   - **Secrets** do Worker (Cloudflare → *Settings → Variables and Secrets* e `.dev.vars`): `SUPABASE_URL` e `SUPABASE_SERVICE_ROLE_KEY`. A service role ignora as regras de acesso. Nunca a coloque com prefixo `NEXT_PUBLIC_`.
+6. Refaça o deploy.
+
+Sem essas variáveis, o site continua funcionando como antes: os terapeutas vêm de `src/content/therapists.js` e o `/admin` mostra um aviso de configuração.
+
+O perfil público dos terapeutas é lido do banco **no build**. Ao editar a bio ou as fotos, refaça o deploy para o site mostrar a mudança. Horários, duração e sinal valem na hora, porque o Worker lê do banco a cada consulta.
+
+---
+
 ## Decisões que vieram do briefing
 
 - **Sem endereço publicado.** O site fala em "São Conrado, ao pé da Pedra da Gávea" e informa que o endereço completo vai na confirmação. O mapa e a ficha do Google entram na fase 2.

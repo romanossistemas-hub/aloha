@@ -91,6 +91,35 @@
     @apply h-px w-full bg-mata-900/10;
   }
 
+  /* Painel administrativo: mais denso que o site */
+  .adm-card {
+    @apply rounded-2xl border border-mata-900/10 bg-white shadow-sm;
+  }
+
+  .adm-label {
+    @apply mb-1 block text-xs font-medium text-pedra-700;
+  }
+
+  .adm-input {
+    @apply w-full rounded-lg border border-mata-900/15 bg-white px-3 py-2 text-sm text-mata-900 placeholder:text-pedra-500/70 hover:border-mata-900/30 focus:border-mata-600 focus:outline-none focus:ring-1 focus:ring-mata-600 disabled:cursor-not-allowed disabled:bg-areia-100 disabled:text-pedra-700;
+  }
+
+  .adm-btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg px-3.5 py-2 text-sm font-medium transition-colors disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .adm-btn-primary {
+    @apply adm-btn bg-mata-800 text-areia-100 hover:bg-mata-700;
+  }
+
+  .adm-btn-ghost {
+    @apply adm-btn border border-mata-900/15 bg-white text-mata-900 hover:bg-areia-100;
+  }
+
+  .adm-btn-danger {
+    @apply adm-btn border border-rose-300 bg-white text-rose-800 hover:bg-rose-50;
+  }
+
   /* Textura sutil de papel/pedra, sem peso de imagem */
   .grain::after {
     content: '';

@@ -2,22 +2,38 @@
 
 import { useEffect, useState } from 'react';
 import Link from 'next/link';
+import { usePathname } from 'next/navigation';
 import LocaleSwitcher from './LocaleSwitcher';
 import Logo from './Logo';
 import { siteConfig } from '@/content/site.config';
+import { pageHref, routes } from '@/lib/routes';
 
 export default function Header({ locale, dict }) {
   const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
+  const pathname = usePathname() || '';
 
   const links = [
-    { href: '#a-casa', label: dict.nav.house },
-    { href: '#experiencias', label: dict.nav.experiences },
-    { href: '#planos', label: dict.nav.plans },
-    { href: '#retiros', label: dict.nav.retreats },
-    { href: '#cursos', label: dict.nav.events },
-    { href: '#sobre', label: dict.nav.about },
+    { href: pageHref(locale, routes.therapists), label: dict.nav.therapists },
+    { href: pageHref(locale, routes.events), label: dict.nav.events },
+    { href: pageHref(locale, routes.about), label: dict.nav.about },
   ];
+
+  const mobileLinks = [
+    { href: pageHref(locale), label: dict.nav.home },
+    ...links,
+    { href: pageHref(locale, routes.booking), label: dict.nav.cta },
+    { href: pageHref(locale, routes.contact), label: dict.nav.contact },
+  ];
+
+  const isActive = (href) => {
+    const target = href.replace(/\/$/, '');
+    return target !== `/${locale}` && pathname.replace(/\/$/, '').startsWith(target);
+  };
+
+  useEffect(() => {
+    setOpen(false);
+  }, [pathname]);
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 24);
@@ -59,7 +75,7 @@ export default function Header({ locale, dict }) {
         }`}
       >
         <div className="container-site flex items-center justify-between gap-6">
-          <Link href={`/${locale}`} className="relative block shrink-0">
+          <Link href={pageHref(locale)} className="relative block shrink-0">
             <Logo
               tone="light"
               priority
@@ -75,19 +91,25 @@ export default function Header({ locale, dict }) {
           </Link>
 
           <nav className="hidden items-center gap-8 lg:flex" aria-label={dict.nav.menu}>
-            {links.map((link) => (
-              <a
-                key={link.href}
-                href={link.href}
-                className={`text-[0.82rem] tracking-wide transition-colors duration-300 ${
-                  light
-                    ? 'text-areia-100/75 hover:text-areia-100'
-                    : 'text-mata-900/65 hover:text-mata-900'
-                }`}
-              >
-                {link.label}
-              </a>
-            ))}
+            {links.map((link) => {
+              const active = isActive(link.href);
+              return (
+                <Link
+                  key={link.href}
+                  href={link.href}
+                  aria-current={active ? 'page' : undefined}
+                  className={`relative text-[0.82rem] tracking-wide transition-colors duration-300 after:absolute after:-bottom-1.5 after:left-0 after:h-px after:bg-current after:transition-all after:duration-500 ${
+                    active ? 'after:w-full' : 'after:w-0'
+                  } ${
+                    light
+                      ? `${active ? 'text-areia-100' : 'text-areia-100/75'} hover:text-areia-100`
+                      : `${active ? 'text-mata-900' : 'text-mata-900/65'} hover:text-mata-900`
+                  }`}
+                >
+                  {link.label}
+                </Link>
+              );
+            })}
           </nav>
 
           <div className="flex items-center gap-4">
@@ -97,8 +119,8 @@ export default function Header({ locale, dict }) {
               tone={light ? 'light' : 'dark'}
             />
 
-            <a
-              href="#contato"
+            <Link
+              href={pageHref(locale, routes.booking)}
               className={`hidden rounded-full px-5 py-2.5 text-[0.8rem] font-medium tracking-wide transition-all duration-500 sm:inline-flex ${
                 light
                   ? 'border border-areia-100/40 text-areia-100 hover:bg-areia-100 hover:text-mata-900'
@@ -106,7 +128,7 @@ export default function Header({ locale, dict }) {
               }`}
             >
               {dict.nav.cta}
-            </a>
+            </Link>
 
             <button
               type="button"
@@ -141,16 +163,20 @@ export default function Header({ locale, dict }) {
         className="fixed inset-0 z-40 bg-areia-50 px-6 pb-10 pt-28 lg:hidden"
       >
         <nav className="flex flex-col" aria-label={dict.nav.menu}>
-          {[...links, { href: '#contato', label: dict.nav.contact }].map((link, index) => (
-            <a
+          {mobileLinks.map((link) => (
+            <Link
               key={link.href}
               href={link.href}
               onClick={() => setOpen(false)}
-              className="border-b border-mata-900/10 py-5 font-serif text-3xl font-light text-mata-900"
-              style={{ animationDelay: `${index * 45}ms` }}
+              aria-current={
+                pathname.replace(/\/$/, '') === link.href.replace(/\/$/, '') || isActive(link.href)
+                  ? 'page'
+                  : undefined
+              }
+              className="border-b border-mata-900/10 py-5 font-serif text-3xl font-light text-mata-900 aria-[current=page]:text-madeira-500"
             >
               {link.label}
-            </a>
+            </Link>
           ))}
         </nav>
 

@@ -5,7 +5,7 @@ import Reveal from './Reveal';
 import SectionHeading from './SectionHeading';
 import { siteConfig, whatsappUrl } from '@/content/site.config';
 
-export default function Contact({ locale, dict }) {
+export default function Contact({ locale, dict, showHeading = true }) {
   const form = dict.contact.form;
   const [status, setStatus] = useState('idle');
   const [interest, setInterest] = useState(form.interestOptions[0]);
@@ -45,13 +45,15 @@ export default function Contact({ locale, dict }) {
       <div className="container-site">
         <div className="grid gap-14 lg:grid-cols-[0.8fr_1fr] lg:gap-20">
           <div>
-            <SectionHeading
-              eyebrow={dict.contact.eyebrow}
-              title={dict.contact.title}
-              intro={dict.contact.body}
-            />
+            {showHeading ? (
+              <SectionHeading
+                eyebrow={dict.contact.eyebrow}
+                title={dict.contact.title}
+                intro={dict.contact.body}
+              />
+            ) : null}
 
-            <Reveal delay={240} className="mt-10">
+            <Reveal delay={240} className={showHeading ? 'mt-10' : 'lg:pt-4'}>
               <a
                 href={whatsappUrl(locale)}
                 target="_blank"
