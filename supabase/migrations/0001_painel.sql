@@ -236,22 +236,27 @@ create policy "admin apaga fotos" on storage.objects
 -- Terapeutas atuais
 -- ---------------------------------------------------------------------------
 insert into public.therapists
-  (slug, name, aliases, role_pt, role_en, bio_pt, bio_en, techniques_pt, techniques_en, photo_url, work_photo_url, sort_order)
+  (slug, name, aliases, role_pt, role_en, bio_pt, bio_en, techniques_pt, techniques_en, photo_url, work_photo_url, instagram_url, instagram_handle, sort_order)
 values
   (
     'renato', 'Renato Pires', array['Renato'],
     'Massoterapeuta e fundador', 'Massage therapist and founder',
     array[
-      'Conduz o trabalho de massagem desde o Aloha Sabai Spa e a Mana House, as duas casas que deram origem a este endereço.',
-      'O atendimento começa pela leitura do corpo e só depois vem o toque. A técnica é escolhida conforme o que o corpo pede no dia.'
+      'Sou carioca, tenho 37 anos e sou massoterapeuta em Ipanema.',
+      'Criei meu próprio método de massagem unindo Lomi Lomi, Deep Tissue e Thai Massage. Depois, passei a ensinar esse método em cursos.',
+      'Fiz diversas formações internacionais em massagem na Tailândia. Também participei de competições internacionais de massagem e subi ao pódio duas vezes.',
+      'Mesmo depois de mais de 10 mil horas de prática, todas as minhas sessões começam da mesma forma: escutando você.'
     ],
     array[
-      'He has led the massage work since Aloha Sabai Spa and Mana House, the two houses that led to this address.',
-      'Each session starts with a reading of the body and only then comes the touch. The technique is chosen according to what the body asks for that day.'
+      'I am from Rio, I am 37, and I work as a massage therapist in Ipanema.',
+      'I created my own massage method combining Lomi Lomi, deep tissue and Thai massage. Later, I began teaching that method in courses.',
+      'I trained internationally in Thailand and competed in international massage competitions, reaching the podium twice.',
+      'Even after more than 10,000 hours of practice, every session still starts the same way: by listening to you.'
     ],
-    array['Thai', 'Deep Tissue', 'Lomi Lomi', 'Pedras quentes', 'Ventosas'],
-    array['Thai', 'Deep tissue', 'Lomi Lomi', 'Hot stones', 'Cupping'],
-    '/images/terapeutas/renato.jpg', '/images/terapeutas/renato-atendimento.jpg', 1
+    array['Lomi Malie Reset', 'Aloha Sabai Experience', 'Therapeutic Power Flow', 'Deep Tissue', 'Thai Massage'],
+    array['Lomi Malie Reset', 'Aloha Sabai Experience', 'Therapeutic Power Flow', 'Deep tissue', 'Thai massage'],
+    '/images/terapeutas/renato.jpg', '/images/terapeutas/renato-atendimento.jpg',
+    'https://instagram.com/renatomassagem', '@renatomassagem', 1
   ),
   (
     'myrian', 'Myrian Lemos', array['Myrian', 'Miriam', 'Myriam', 'Mirian'],
@@ -272,7 +277,8 @@ values
     ],
     array['Shiatsu', 'Deep Tissue', 'Thai Massage'],
     array['Shiatsu', 'Deep tissue', 'Thai massage'],
-    '/images/terapeutas/myrian.jpg', '/images/terapeutas/myrian-atendimento.jpg', 2
+    '/images/terapeutas/myrian.jpg', '/images/terapeutas/myrian-atendimento.jpg',
+    null, null, 2
   );
 
 -- Depois de criar o seu usuario em Authentication > Users, libere o acesso de admin:

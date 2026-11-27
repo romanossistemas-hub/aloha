@@ -24,10 +24,10 @@ export const siteConfig = {
   contact: {
     // Substituir pelos dados definitivos (pendentes no briefing).
     email: 'contato@alohamalie.com.br',
-    whatsappNumber: '5521000000000',
+    whatsappNumber: '5511999376677',
     whatsappMessage: {
-      pt: 'Olá! Vim pelo site e gostaria de saber mais sobre a casa.',
-      en: 'Hi! I found you through the website and would like to know more about the house.',
+      pt: 'Vim do website, quero conhecer mais.',
+      en: 'I came from the website and want to learn more.',
     },
     instagram: 'https://instagram.com/alohasabaispa',
     instagramHandle: '@alohasabaispa',

@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Aloha Malie — massagem terapêutica e recovery em São Conrado, Rio de Janeiro",
-    "description": "Massagem terapêutica com Renato Pires e Myrian Lemos ao pé da Pedra da Gávea. Agende online, escolha um horário livre e confirme com o sinal.",
+    "description": "Massagem terapêutica com Renato Pires e Myrian Lemos ao pé da Pedra da Gávea. Fale com a casa pelo WhatsApp e conheça mais.",
     "keywords": "massagem terapêutica Rio de Janeiro, recovery São Conrado, sauna e banheira de gelo, retiro Rio de Janeiro, Lomi Lomi, Thai, Deep Tissue, yoga São Conrado"
   },
   "pages": {
@@ -10,8 +10,8 @@
       "description": "Conheça Renato Pires e Myrian Lemos: bio, técnicas e depoimentos. Agende uma massagem terapêutica em São Conrado, Rio de Janeiro."
     },
     "booking": {
-      "title": "Agendar massagem",
-      "description": "Veja os próximos horários livres, escolha o terapeuta e confirme com o sinal. Massagem terapêutica em São Conrado, Rio de Janeiro."
+      "title": "Entrar em contato",
+      "description": "Deixe nome e telefone e fale com a casa pelo WhatsApp. Massagem terapêutica em São Conrado, Rio de Janeiro."
     },
     "events": {
       "title": "Cursos e Eventos",
@@ -32,7 +32,7 @@
     "events": "Cursos e Eventos",
     "about": "Sobre",
     "contact": "Contato",
-    "cta": "Agendar",
+    "cta": "Contato",
     "menu": "Menu",
     "close": "Fechar",
     "skipToContent": "Ir para o conteúdo"
@@ -42,7 +42,7 @@
     "titleLine1": "Respire",
     "titleLine2": "mais devagar",
     "lead": "Uma casa ao pé da Pedra da Gávea, cercada de Mata Atlântica, com riacho ao lado e som de cachoeira. Massagem terapêutica, recovery, movimento e poucos hóspedes por vez.",
-    "primaryCta": "Agendar uma sessão",
+    "primaryCta": "Entrar em contato",
     "secondaryCta": "Conhecer os terapeutas",
     "note": "A cerca de 30 minutos da Zona Sul. Sem voo, sem traslado, sem estrada."
   },
@@ -57,14 +57,31 @@
   "therapists": {
     "eyebrow": "Terapeutas",
     "title": "Quem cuida de você",
-    "intro": "Cada sessão começa pela leitura do corpo, e só depois vem o toque. Conheça quem atende na casa e escolha com quem quer agendar.",
+    "intro": "Cada sessão começa pela leitura do corpo, e só depois vem o toque. Conheça quem atende na casa e escolha com quem quer falar.",
     "techniquesTitle": "Técnicas",
     "workPhotoAlt": "{name} durante uma sessão de massagem",
-    "bookWith": "Agendar com",
+    "bookWith": "Falar com",
     "viewProfile": "Conhecer {name}",
     "allTherapists": "Ver todos os terapeutas",
     "backToTeam": "Todos os terapeutas",
-    "bioTitle": "Sobre"
+    "bioTitle": "Sobre mim",
+    "methodEyebrow": "O método",
+    "methodTitle": "Três caminhos de toque",
+    "methodIntro": "Escolha a aba para conhecer cada massagem. O detalhe completo abre no modal, como no material do Renato.",
+    "openService": "Ver detalhes",
+    "bookThis": "Entrar em contato",
+    "closeModal": "Fechar",
+    "closeOverlay": "Fechar detalhes",
+    "bookService": "Agendar esta sessão",
+    "planColumn": "Plano",
+    "hoursPerMonth": "Horas/mês",
+    "monthlyFee": "Mensalidade",
+    "hourlyRate": "Valor/hora",
+    "joiningFee": "Taxa única de adesão",
+    "howPlansWork": "Como funciona",
+    "teamRatesIntro": "Valores das sessões avulsas com a equipe Aloha Sabai.",
+    "teamRatesHint": "Toque no nome do serviço para abrir o detalhe no modal, quando houver.",
+    "plansHumanNote": "O upgrade para o plano mensal também pode ser combinado no fim da sessão, comigo ou com outro terapeuta da casa."
   },
   "testimonials": {
     "eyebrow": "Depoimentos",
@@ -82,54 +99,24 @@
     "aboutTherapist": "O que dizem sobre {name}"
   },
   "booking": {
-    "eyebrow": "Agendamento",
-    "title": "Escolha um horário",
-    "intro": "Mostramos os próximos horários livres na agenda de cada terapeuta. Escolha um, deixe seu contato e confirme com o sinal.",
+    "eyebrow": "Contato",
+    "title": "Fale com a casa",
+    "intro": "Deixe seu nome e telefone. A gente abre o WhatsApp com a mensagem pronta para continuar a conversa.",
     "howTitle": "Como funciona",
     "steps": [
-      "Escolha o terapeuta e um dos horários livres da agenda.",
-      "Pague o sinal pelo link de pagamento para confirmar o horário.",
-      "O sinal é abatido do valor da massagem. O restante é pago no final da sessão."
+      "Escolha com quem quer falar, se quiser.",
+      "Informe nome e telefone.",
+      "Toque em Entrar em contato: o WhatsApp abre com a mensagem pronta."
     ],
-    "cancellation": "Cancelamento com 24h de antecedência devolve o sinal integralmente.",
-    "cancellationLink": "Ver política de cancelamento",
     "planTitle": "Plano mensal",
-    "planBody": "Existe a possibilidade de virar membro com o plano mensal. Valores e condições são conversados com a equipe, não por aqui: se fizer sentido, o upgrade pode ser feito no final do atendimento, direto com o Renato ou com o terapeuta que te atendeu.",
+    "planBody": "Existe a possibilidade de virar membro com o plano mensal. Na página do Renato estão os valores de referência; o fechamento e o upgrade também podem ser combinados no final do atendimento, direto com o Renato ou com o terapeuta que te atendeu.",
     "therapistLabel": "Com quem",
-    "slotsLabel": "Próximos horários disponíveis",
-    "loading": "Lendo a agenda...",
-    "noSlots": "Não há horários livres nos próximos dias. Solicite um horário abaixo.",
-    "demoNote": "Horários de demonstração: a agenda real aparece quando o site estiver conectado.",
-    "otherTime": "Nenhum desses horários serve? Solicitar outro horário",
-    "backToSlots": "Ver horários disponíveis",
-    "requestTitle": "Solicitar outro horário",
-    "requestBody": "Diga o dia e o horário que prefere. A equipe confere a agenda e, se for possível, libera o horário e envia o link do sinal.",
-    "notConfigured": "A agenda online está sendo conectada. Diga o dia e o horário que prefere e a equipe confirma com você.",
-    "date": "Dia de preferência",
-    "period": "Horário de preferência",
-    "periodPlaceholder": "Ex.: fim da tarde, depois das 18h",
     "name": "Nome",
-    "phone": "WhatsApp",
+    "phone": "Telefone / WhatsApp",
     "phonePlaceholder": "(21) 90000-0000",
-    "email": "E-mail",
-    "message": "Algo que a gente deva saber?",
-    "messagePlaceholder": "Opcional. Não é preciso escrever informação médica.",
-    "submitSlot": "Reservar este horário",
-    "submitRequest": "Enviar pedido",
-    "submitting": "Enviando...",
-    "selectSlot": "Escolha um dos horários acima.",
-    "taken": "Esse horário acabou de ser ocupado. Atualizamos a lista, escolha outro.",
-    "error": "Não foi possível enviar agora. Tente de novo ou chame no WhatsApp.",
-    "successSlotTitle": "Pré-reserva feita",
-    "successSlotBody": "{therapist} · {when}. Para confirmar o horário, pague o sinal.",
-    "depositNote": "O valor do sinal é abatido do total da massagem. O restante é pago no final da sessão.",
-    "payDeposit": "Pagar o sinal",
-    "depositPending": "A equipe envia o link de pagamento do sinal pelo WhatsApp em seguida.",
-    "successRequestTitle": "Pedido enviado",
-    "successRequestBody": "A equipe confere a agenda e responde em breve. Se o horário for aprovado, você recebe a confirmação e o link do sinal.",
-    "newBooking": "Fazer outro agendamento",
-    "privacy": "Seus dados são usados apenas para o agendamento.",
-    "ctaButton": "Ver horários disponíveis"
+    "submitContact": "Entrar em contato",
+    "privacy": "Seus dados são usados apenas para este contato.",
+    "ctaButton": "Entrar em contato"
   },
   "events": {
     "eyebrow": "Cursos e Eventos",
@@ -187,16 +174,16 @@
         "a": "Em São Conrado, ao pé da Pedra da Gávea, a cerca de 30 minutos da Zona Sul do Rio. O endereço completo é enviado na confirmação do agendamento."
       },
       {
-        "q": "Como funciona o agendamento?",
-        "a": "Você escolhe o terapeuta e um dos horários livres que aparecem na agenda. Para confirmar, paga o sinal pelo link de pagamento. O sinal é abatido do valor da massagem e o restante é pago no final da sessão."
+        "q": "Como funciona o contato?",
+        "a": "Na página de contato você deixa nome e telefone e toca em Entrar em contato. O WhatsApp abre com a mensagem pronta; a gente combina o horário e o restante por lá."
       },
       {
-        "q": "E se nenhum horário disponível servir?",
-        "a": "Use a opção \"Solicitar outro horário\" e diga o dia e o horário que prefere. A equipe confere a agenda e, se for possível, libera o horário e envia o link do sinal."
+        "q": "Prefiro falar direto no WhatsApp?",
+        "a": "Sim. Use o botão flutuante ou o formulário de contato: a mensagem já vai pronta em português ou inglês, conforme o idioma da página."
       },
       {
         "q": "Existe plano mensal?",
-        "a": "Sim. O plano mensal não é vendido pelo site: valores e condições são conversados com a equipe. Quem quiser pode fazer o upgrade no final do atendimento, direto com o Renato ou com o terapeuta que atendeu."
+        "a": "Sim. Na página do Renato você encontra os planos e valores de referência. O fechamento e o upgrade também podem ser combinados no final do atendimento, direto com o Renato ou com o terapeuta que atendeu."
       },
       {
         "q": "Qual é a política de cancelamento?",
@@ -225,7 +212,7 @@
   "contact": {
     "eyebrow": "Contato",
     "title": "Fale com a casa",
-    "body": "Conte o que você procura e a gente responde com os horários possíveis. Se preferir, chame no WhatsApp.",
+    "body": "Conte o que você procura e a gente responde pelo WhatsApp. Se preferir, chame direto pelo botão.",
     "whatsappCta": "Chamar no WhatsApp",
     "form": {
       "name": "Nome",

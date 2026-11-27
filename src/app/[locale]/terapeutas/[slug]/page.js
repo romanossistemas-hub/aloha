@@ -3,6 +3,7 @@ import { notFound } from 'next/navigation';
 import SiteShell from '@/components/SiteShell';
 import PageHero from '@/components/PageHero';
 import TherapistProfile from '@/components/TherapistProfile';
+import TherapistOfferings from '@/components/TherapistOfferings';
 import Testimonials from '@/components/Testimonials';
 import Booking from '@/components/Booking';
 import { PersonJsonLd } from '@/components/JsonLd';
@@ -28,7 +29,7 @@ export async function generateMetadata({ params }) {
     dict,
     path: `${routes.therapists}/${therapist.id}`,
     title: `${therapist.name} — ${therapist.role[locale]}`,
-    description: `${therapist.bio[locale][0] || ''} ${therapist.techniques[locale].join(', ')}.`.trim(),
+    description: `${therapist.bioIntro?.[locale] || therapist.bio[locale][0] || ''} ${therapist.techniques[locale].join(', ')}.`.trim(),
   });
 }
 
@@ -52,6 +53,7 @@ export default async function TherapistPage({ params }) {
       </PageHero>
       <TherapistProfile locale={locale} dict={dict} therapist={therapist} />
       <Testimonials locale={locale} dict={dict} therapistId={therapist.id} />
+      <TherapistOfferings locale={locale} dict={dict} therapist={therapist} />
       <Booking locale={locale} dict={dict} therapists={therapists} initialTherapist={therapist.id} />
     </SiteShell>
   );

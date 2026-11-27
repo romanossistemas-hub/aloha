@@ -27,22 +27,49 @@ const columns = [
   'deposit_url',
 ].join(',');
 
-const fromRow = (row) => ({
-  id: row.slug,
-  name: row.name,
-  aliases: row.aliases?.length ? row.aliases : [row.name.split(' ')[0]],
-  photo: row.photo_url || null,
-  workPhoto: row.work_photo_url || null,
-  instagram: row.instagram_url || '',
-  instagramHandle: row.instagram_handle || '',
-  depositUrl: row.deposit_url || '',
-  role: { pt: row.role_pt, en: row.role_en || row.role_pt },
-  bio: { pt: row.bio_pt || [], en: row.bio_en?.length ? row.bio_en : row.bio_pt || [] },
-  techniques: {
-    pt: row.techniques_pt || [],
-    en: row.techniques_en?.length ? row.techniques_en : row.techniques_pt || [],
-  },
-});
+const localById = Object.fromEntries(localTherapists.map((therapist) => [therapist.id, therapist]));
+
+// Bio, servicos, valores e planos ricos ficam no arquivo local ate o painel
+// passar a editar esses campos. O banco ainda manda foto, Instagram e sinal.
+const mergeLocal = (therapist) => {
+  const local = localById[therapist.id];
+  if (!local) return therapist;
+  return {
+    ...therapist,
+    bio: local.bio,
+    bioIntro: local.bioIntro,
+    bioWorkTitle: local.bioWorkTitle,
+    role: local.role,
+    techniques: local.techniques,
+    instagram: local.instagram || therapist.instagram,
+    instagramHandle: local.instagramHandle || therapist.instagramHandle,
+    photo: therapist.photo || local.photo,
+    workPhoto: therapist.workPhoto || local.workPhoto,
+    services: local.services,
+    sessionRates: local.sessionRates,
+    monthlyPlans: local.monthlyPlans,
+    teamSessionRates: local.teamSessionRates,
+    teamMonthlyPlans: local.teamMonthlyPlans,
+  };
+};
+
+const fromRow = (row) =>
+  mergeLocal({
+    id: row.slug,
+    name: row.name,
+    aliases: row.aliases?.length ? row.aliases : [row.name.split(' ')[0]],
+    photo: row.photo_url || null,
+    workPhoto: row.work_photo_url || null,
+    instagram: row.instagram_url || '',
+    instagramHandle: row.instagram_handle || '',
+    depositUrl: row.deposit_url || '',
+    role: { pt: row.role_pt, en: row.role_en || row.role_pt },
+    bio: { pt: row.bio_pt || [], en: row.bio_en?.length ? row.bio_en : row.bio_pt || [] },
+    techniques: {
+      pt: row.techniques_pt || [],
+      en: row.techniques_en?.length ? row.techniques_en : row.techniques_pt || [],
+    },
+  });
 
 let cached;
 

@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Aloha Malie — therapeutic massage and recovery in São Conrado, Rio de Janeiro",
-    "description": "Therapeutic massage with Renato Pires and Myrian Lemos at the foot of Pedra da Gávea. Book online, pick an open time and confirm with a deposit.",
+    "description": "Therapeutic massage with Renato Pires and Myrian Lemos at the foot of Pedra da Gávea. Reach the house on WhatsApp and learn more.",
     "keywords": "massage Rio de Janeiro, recovery São Conrado, sauna and ice bath, retreat Rio de Janeiro, Lomi Lomi, Thai massage, deep tissue, yoga Rio"
   },
   "pages": {
@@ -10,8 +10,8 @@
       "description": "Meet Renato Pires and Myrian Lemos: bio, techniques and reviews. Book a therapeutic massage in São Conrado, Rio de Janeiro."
     },
     "booking": {
-      "title": "Book a massage",
-      "description": "See the next open times, choose your therapist and confirm with a deposit. Therapeutic massage in São Conrado, Rio de Janeiro."
+      "title": "Get in touch",
+      "description": "Leave your name and phone number and talk to the house on WhatsApp. Therapeutic massage in São Conrado, Rio de Janeiro."
     },
     "events": {
       "title": "Courses & Events",
@@ -32,7 +32,7 @@
     "events": "Courses & Events",
     "about": "About",
     "contact": "Contact",
-    "cta": "Book",
+    "cta": "Contact",
     "menu": "Menu",
     "close": "Close",
     "skipToContent": "Skip to content"
@@ -42,7 +42,7 @@
     "titleLine1": "Breathe",
     "titleLine2": "more slowly",
     "lead": "A house at the foot of Pedra da Gávea, surrounded by Atlantic rainforest, with a creek alongside and the sound of a waterfall. Therapeutic massage, recovery, movement and few guests at a time.",
-    "primaryCta": "Book a session",
+    "primaryCta": "Get in touch",
     "secondaryCta": "Meet the therapists",
     "note": "About 30 minutes from Rio's South Zone. No flight, no transfer, no mountain road."
   },
@@ -57,14 +57,31 @@
   "therapists": {
     "eyebrow": "Therapists",
     "title": "Who takes care of you",
-    "intro": "Every session starts with a reading of the body, and only then comes the touch. Meet the people who work at the house and choose who you want to book with.",
+    "intro": "Every session starts with a reading of the body, and only then comes the touch. Meet the people who work at the house and choose who you want to talk to.",
     "techniquesTitle": "Techniques",
     "workPhotoAlt": "{name} during a massage session",
-    "bookWith": "Book with",
+    "bookWith": "Talk to",
     "viewProfile": "Meet {name}",
     "allTherapists": "See all therapists",
     "backToTeam": "All therapists",
-    "bioTitle": "About"
+    "bioTitle": "About me",
+    "methodEyebrow": "The method",
+    "methodTitle": "Three ways of touch",
+    "methodIntro": "Use the tabs to explore each massage. The full detail opens in a modal, as in Renato’s material.",
+    "openService": "See details",
+    "bookThis": "Get in touch",
+    "closeModal": "Close",
+    "closeOverlay": "Close details",
+    "bookService": "Book this session",
+    "planColumn": "Plan",
+    "hoursPerMonth": "Hours/month",
+    "monthlyFee": "Monthly fee",
+    "hourlyRate": "Hourly rate",
+    "joiningFee": "One-time joining fee",
+    "howPlansWork": "How it works",
+    "teamRatesIntro": "Individual session rates with the Aloha Sabai Team.",
+    "teamRatesHint": "Tap a service name to open the full detail in the modal, when available.",
+    "plansHumanNote": "You can also upgrade to a monthly plan at the end of a session, with me or another therapist at the house."
   },
   "testimonials": {
     "eyebrow": "Reviews",
@@ -82,54 +99,24 @@
     "aboutTherapist": "What people say about {name}"
   },
   "booking": {
-    "eyebrow": "Booking",
-    "title": "Pick a time",
-    "intro": "We show the next open times in each therapist's calendar. Pick one, leave your details and confirm with a deposit.",
+    "eyebrow": "Contact",
+    "title": "Talk to the house",
+    "intro": "Leave your name and phone number. WhatsApp opens with a ready message so we can continue from there.",
     "howTitle": "How it works",
     "steps": [
-      "Choose the therapist and one of the open times in the calendar.",
-      "Pay the deposit through the payment link to confirm your time.",
-      "The deposit is deducted from the massage price. The rest is paid at the end of the session."
+      "Choose who you’d like to talk to, if you want.",
+      "Enter your name and phone number.",
+      "Tap Get in touch: WhatsApp opens with the message ready."
     ],
-    "cancellation": "Cancelling at least 24 hours ahead gets the deposit back in full.",
-    "cancellationLink": "See the cancellation policy",
     "planTitle": "Monthly plan",
-    "planBody": "Becoming a member with a monthly plan is possible. Prices and conditions are discussed with the team, not here: if it makes sense, you can upgrade at the end of your session, directly with Renato or with the therapist who saw you.",
+    "planBody": "Becoming a member with a monthly plan is possible. Renato’s page shows the reference rates; you can also arrange the plan or upgrade at the end of your session, directly with Renato or with the therapist who saw you.",
     "therapistLabel": "With whom",
-    "slotsLabel": "Next available times",
-    "loading": "Reading the calendar...",
-    "noSlots": "No open times in the coming days. Request a time below.",
-    "demoNote": "Demo times: the real calendar shows up once the site is connected.",
-    "otherTime": "None of these work? Request another time",
-    "backToSlots": "See available times",
-    "requestTitle": "Request another time",
-    "requestBody": "Tell us the day and time you'd prefer. The team checks the calendar and, if possible, opens the slot and sends you the deposit link.",
-    "notConfigured": "The online calendar is being connected. Tell us the day and time you'd prefer and the team will confirm with you.",
-    "date": "Preferred day",
-    "period": "Preferred time",
-    "periodPlaceholder": "E.g. late afternoon, after 6pm",
     "name": "Name",
-    "phone": "WhatsApp",
-    "phonePlaceholder": "+55 21 90000-0000",
-    "email": "Email",
-    "message": "Anything we should know?",
-    "messagePlaceholder": "Optional. No need to write medical information.",
-    "submitSlot": "Book this time",
-    "submitRequest": "Send request",
-    "submitting": "Sending...",
-    "selectSlot": "Choose one of the times above.",
-    "taken": "That time was just taken. We refreshed the list, please pick another.",
-    "error": "We couldn't send it right now. Please try again or message us on WhatsApp.",
-    "successSlotTitle": "Time reserved",
-    "successSlotBody": "{therapist} · {when}. To confirm the time, pay the deposit.",
-    "depositNote": "The deposit is deducted from the massage price. The rest is paid at the end of the session.",
-    "payDeposit": "Pay the deposit",
-    "depositPending": "The team will send you the deposit payment link on WhatsApp shortly.",
-    "successRequestTitle": "Request sent",
-    "successRequestBody": "The team checks the calendar and will reply soon. If the time is approved, you'll get the confirmation and the deposit link.",
-    "newBooking": "Make another booking",
-    "privacy": "Your details are used only for the booking.",
-    "ctaButton": "See available times"
+    "phone": "Phone / WhatsApp",
+    "phonePlaceholder": "+1 415 555 0100",
+    "submitContact": "Get in touch",
+    "privacy": "Your details are used only for this contact.",
+    "ctaButton": "Get in touch"
   },
   "events": {
     "eyebrow": "Courses & Events",
@@ -187,16 +174,16 @@
         "a": "In São Conrado, at the foot of Pedra da Gávea, about 30 minutes from Rio's South Zone. The full address is sent when your booking is confirmed."
       },
       {
-        "q": "How does booking work?",
-        "a": "You choose the therapist and one of the open times shown from the calendar. To confirm, you pay a deposit through the payment link. The deposit is deducted from the massage price and the rest is paid at the end of the session."
+        "q": "How does contact work?",
+        "a": "On the contact page you leave your name and phone number and tap Get in touch. WhatsApp opens with a ready message; we arrange the time and the rest from there."
       },
       {
-        "q": "What if none of the available times work for me?",
-        "a": "Use \"Request another time\" and tell us the day and time you prefer. The team checks the calendar and, if possible, opens the slot and sends you the deposit link."
+        "q": "Can I message on WhatsApp directly?",
+        "a": "Yes. Use the floating button or the contact form: the message is ready in Portuguese or English, matching the language of the page."
       },
       {
         "q": "Is there a monthly plan?",
-        "a": "Yes. The monthly plan isn't sold on the website: prices and conditions are discussed with the team. If you'd like, you can upgrade at the end of your session, directly with Renato or with the therapist who saw you."
+        "a": "Yes. Renato’s page shows the reference plans and rates. You can also arrange the plan or upgrade at the end of your session, directly with Renato or with the therapist who saw you."
       },
       {
         "q": "What is the cancellation policy?",
@@ -225,7 +212,7 @@
   "contact": {
     "eyebrow": "Contact",
     "title": "Talk to the house",
-    "body": "Tell us what you're looking for and we'll reply with the times available. If you prefer, message us on WhatsApp.",
+    "body": "Tell us what you're looking for and we'll reply on WhatsApp. If you prefer, message us directly with the button.",
     "whatsappCta": "Message on WhatsApp",
     "form": {
       "name": "Name",
