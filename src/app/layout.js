@@ -18,7 +18,7 @@ const sans = Work_Sans({
 
 const display = Oswald({
   subsets: ['latin'],
-  weight: ['500', '600', '700'],
+  weight: ['500', '700'],
   display: 'swap',
   variable: '--font-display',
 });
