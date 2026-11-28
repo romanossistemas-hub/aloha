@@ -1,3 +1,4 @@
+import FadeLetters from './FadeLetters';
 import Reveal from './Reveal';
 
 export default function SectionHeading({ eyebrow, title, intro, tone = 'dark', align = 'left' }) {
@@ -11,13 +12,12 @@ export default function SectionHeading({ eyebrow, title, intro, tone = 'dark', a
         </Reveal>
       ) : null}
 
-      <Reveal
+      <FadeLetters
         as="h2"
+        text={title}
         delay={80}
         className={`mt-5 text-display-sm ${isLight ? 'text-areia-100' : 'text-mata-900'}`}
-      >
-        {title}
-      </Reveal>
+      />
 
       {intro ? (
         <Reveal

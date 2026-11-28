@@ -2,7 +2,7 @@
   "name": "aloha-malie-site",
   "version": "0.1.0",
   "private": true,
-  "description": "Site institucional - casa de retiro e recovery em Sao Conrado, Rio de Janeiro (Etapa 1)",
+  "description": "Estudio de massagem em Ipanema — terapeutica, desportiva e relaxante",
   "scripts": {
     "dev": "next dev",
     "build": "next build",

@@ -1,4 +1,4 @@
-import { Cormorant_Garamond, Work_Sans } from 'next/font/google';
+import { Cormorant_Garamond, Oswald, Work_Sans } from 'next/font/google';
 import './globals.css';
 import { siteConfig } from '@/content/site.config';
 
@@ -16,6 +16,13 @@ const sans = Work_Sans({
   variable: '--font-sans',
 });
 
+const display = Oswald({
+  subsets: ['latin'],
+  weight: ['500', '600', '700'],
+  display: 'swap',
+  variable: '--font-display',
+});
+
 export const metadata = {
   metadataBase: new URL(siteConfig.url),
   title: siteConfig.brandName,
@@ -30,7 +37,7 @@ export const viewport = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="pt-BR" className={`${serif.variable} ${sans.variable}`}>
+    <html lang="pt-BR" className={`${serif.variable} ${sans.variable} ${display.variable}`}>
       <body>{children}</body>
     </html>
   );

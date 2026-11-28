@@ -22,7 +22,7 @@ export const therapists = [
     // Flyer "Sobre mim": primeiro bloco + "Meu trabalho".
     bioIntro: {
       pt: 'Sou carioca, tenho 37 anos e sou massoterapeuta em Ipanema.',
-      en: 'I am from Rio, I am 37 years old and I am a massage therapist in Ipanema.',
+      en: 'I’m 37, born in Rio, and a massage therapist in Ipanema.',
     },
     bioWorkTitle: {
       pt: 'Meu trabalho',
@@ -42,21 +42,49 @@ export const therapists = [
     },
     techniques: {
       pt: [
+        'Therapeutic Power Flow',
         'Lomi Malie Reset',
         'Aloha Sabai Experience',
-        'Therapeutic Power Flow',
         'Deep Tissue Massage',
         'Thai Massage Traditional',
       ],
       en: [
+        'Therapeutic Power Flow',
         'Lomi Malie Reset',
         'Aloha Sabai Experience',
-        'Therapeutic Power Flow',
         'Deep Tissue Massage',
         'Traditional Thai Massage',
       ],
     },
     services: [
+      {
+        id: 'therapeutic-power-flow',
+        name: { pt: 'Therapeutic Power Flow', en: 'Therapeutic Power Flow' },
+        subtitle: {
+          pt: 'Força • Fluidez • Vitalidade',
+          en: 'Strength • Flow • Vitality',
+        },
+        hook: {
+          pt: 'Meu mix terapêutico e desportivo',
+          en: 'My blend of therapeutic and sports massage',
+        },
+        pressure: {
+          pt: 'Pressão de média a superforte',
+          en: 'Medium to very firm pressure',
+        },
+        body: {
+          pt: [
+            'Combino Lomi Lomi, Deep Tissue e Thai Massage para trabalhar tensões, nós e contraturas. No esporte, adapto a sessão à sua fase de treino, da preparação pré-competição à recuperação depois da prova.',
+            'A minha massagem não é tortura. A musculatura precisa continuar relaxada. Contraiu, eu alivio na hora.',
+            'Se eu avaliar que mais pressão é adequada pra você naquele dia, eu aumento se você quiser e fizer sentido pra você.',
+          ],
+          en: [
+            'I combine Lomi Lomi, deep tissue and Thai massage to work on tension, knots and persistent muscle tightness. For athletes, I tailor the session to your training, from pre-event preparation to recovery after competition.',
+            'My massage should never feel like torture. Your muscles should stay relaxed. If they tense up, I ease off straight away.',
+            'If I feel more pressure is right for you that day, I’ll only increase it if you want it and it feels right to you.',
+          ],
+        },
+      },
       {
         id: 'lomi-malie-reset',
         name: { pt: 'Lomi Malie Reset', en: 'Lomi Malie Reset' },
@@ -106,34 +134,6 @@ export const therapists = [
           en: [
             'I combine the long strokes of Lomi Lomi, the slow, firm touch of deep tissue and the stretches of Thai massage. I can spend time working precisely where you feel tension, then return to broad, flowing strokes.',
             'I adjust the pressure in each area to suit your preferences and how your body responds. If your muscles tense up, I ease off straight away.',
-          ],
-        },
-      },
-      {
-        id: 'therapeutic-power-flow',
-        name: { pt: 'Therapeutic Power Flow', en: 'Therapeutic Power Flow' },
-        subtitle: {
-          pt: 'Força • Fluidez • Vitalidade',
-          en: 'Strength • Flow • Vitality',
-        },
-        hook: {
-          pt: 'Meu mix terapêutico e desportivo',
-          en: 'My blend of therapeutic and sports massage',
-        },
-        pressure: {
-          pt: 'Pressão de média a superforte',
-          en: 'Medium to very firm pressure',
-        },
-        body: {
-          pt: [
-            'Combino Lomi Lomi, Deep Tissue e Thai Massage para trabalhar tensões, nós e contraturas. No esporte, adapto a sessão à sua fase de treino, da preparação pré-competição à recuperação depois da prova.',
-            'A minha massagem não é tortura. A musculatura precisa continuar relaxada. Contraiu, eu alivio na hora.',
-            'Se eu avaliar que mais pressão é adequada pra você naquele dia, eu aumento se você quiser e fizer sentido pra você.',
-          ],
-          en: [
-            'I combine Lomi Lomi, deep tissue and Thai massage to work on tension, knots and persistent muscle tightness. For athletes, I tailor the session to your training, from pre-event preparation to recovery after competition.',
-            'My massage should never feel like torture. Your muscles should stay relaxed. If they tense up, I ease off straight away.',
-            'If I feel more pressure is right for you that day, I’ll only increase it if you want it and it feels right to you.',
           ],
         },
       },
@@ -218,6 +218,11 @@ export const therapists = [
       },
       rows: [
         {
+          name: { pt: 'Therapeutic Power Flow', en: 'Therapeutic Power Flow' },
+          serviceId: 'therapeutic-power-flow',
+          prices: [300, 400, 500],
+        },
+        {
           name: { pt: 'Lomi Malie Reset', en: 'Lomi Malie Reset' },
           serviceId: 'lomi-malie-reset',
           prices: [275, 375, 475],
@@ -225,11 +230,6 @@ export const therapists = [
         {
           name: { pt: 'Aloha Sabai Experience', en: 'Aloha Sabai Experience' },
           serviceId: 'aloha-sabai-experience',
-          prices: [300, 400, 500],
-        },
-        {
-          name: { pt: 'Therapeutic Power Flow', en: 'Therapeutic Power Flow' },
-          serviceId: 'therapeutic-power-flow',
           prices: [300, 400, 500],
         },
         {

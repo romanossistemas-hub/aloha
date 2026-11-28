@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import FadeLetters from './FadeLetters';
 import Logo from './Logo';
 import { siteConfig } from '@/content/site.config';
 
@@ -18,9 +19,14 @@ export default function LegalPage({ locale, dict, doc }) {
 
       <main className="bg-areia-50 py-20 sm:py-28">
         <article className="container-site max-w-[46rem]">
-          <p className="eyebrow text-madeira-500">{dict.legal.updatedAt}</p>
-          <h1 className="mt-5 text-display-sm text-mata-900">{doc.title}</h1>
-          <p className="mt-6 text-lg leading-relaxed text-pretty text-pedra-700">{doc.intro}</p>
+          <p className="eyebrow animate-fade-rise text-madeira-500">{dict.legal.updatedAt}</p>
+          <FadeLetters as="h1" text={doc.title} delay={120} className="mt-5 text-display-sm text-mata-900" />
+          <p
+            className="mt-6 animate-fade-rise text-lg leading-relaxed text-pretty text-pedra-700"
+            style={{ animationDelay: '280ms' }}
+          >
+            {doc.intro}
+          </p>
 
           <div className="mt-14 space-y-10">
             {doc.sections.map((section) => (

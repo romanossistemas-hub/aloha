@@ -1,28 +1,23 @@
 /**
  * Configuracao central do site.
  *
- * As flags de `phases` existem porque o site nasce faseado: a Etapa 1 vai ao ar
- * antes da casa abrir. Ligar uma flag publica a secao correspondente sem
- * mexer em rotas, menu ou componentes.
+ * As flags de `phases` ligam secoes sem mexer em rotas ou componentes.
  */
 
 export const siteConfig = {
-  // Nome ainda em definicao no briefing. Trocar aqui reflete em todo o site.
-  brandName: 'Aloha Malie',
-  brandNameParts: ['Aloha', 'Malie'],
+  brandName: 'Aloha Sabai',
+  brandNameParts: ['Aloha', 'Sabai'],
   tagline: {
-    pt: 'Casa de retiro e recovery em São Conrado',
-    en: 'Retreat and recovery house in São Conrado',
+    pt: 'Estúdio de massagem em Ipanema',
+    en: 'Massage studio in Ipanema',
   },
-  // Endereco exato so entra quando a casa abrir e o licenciamento avancar.
   location: {
-    pt: 'São Conrado, ao pé da Pedra da Gávea — Rio de Janeiro',
-    en: 'São Conrado, at the foot of Pedra da Gávea — Rio de Janeiro, Brazil',
+    pt: 'Ipanema, Rio de Janeiro — metrô Praça General Osório',
+    en: 'Ipanema, Rio de Janeiro — General Osório metro',
   },
   url: 'https://alohamalie.com.br',
 
   contact: {
-    // Substituir pelos dados definitivos (pendentes no briefing).
     email: 'contato@alohamalie.com.br',
     whatsappNumber: '5511999376677',
     whatsappMessage: {
@@ -34,7 +29,6 @@ export const siteConfig = {
   },
 
   booking: {
-    // Link padrao de pagamento do sinal, usado quando o terapeuta nao tem um proprio.
     depositUrl: '',
   },
 
@@ -43,12 +37,10 @@ export const siteConfig = {
   },
 
   phases: {
-    // Etapa 1 contratada: formulario de contato, WhatsApp, newsletter, SEO basico.
     contactForm: true,
     whatsapp: true,
     newsletter: true,
     onlineBooking: true,
-    // Etapa 2: nascem prontas na estrutura, ativaveis sem retrabalho.
     lodgingBooking: false,
     recurringPayment: false,
     googleMaps: false,

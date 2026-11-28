@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import FadeLetters from './FadeLetters';
 import NatureBackdrop from './NatureBackdrop';
 import { siteConfig } from '@/content/site.config';
 import { pageHref, routes } from '@/lib/routes';
@@ -17,15 +18,14 @@ export default function Hero({ locale, dict }) {
         </p>
 
         <h1 className="mt-8 text-display-lg text-areia-100">
-          <span className="block animate-fade-rise" style={{ animationDelay: '240ms' }}>
-            {dict.hero.titleLine1}
-          </span>
-          <span
-            className="block animate-fade-rise pl-[0.08em] italic text-areia-200/90"
-            style={{ animationDelay: '400ms' }}
-          >
-            {dict.hero.titleLine2}
-          </span>
+          <FadeLetters text={dict.hero.titleLine1} delay={280} step={130} duration={3.2} className="block" />
+          <FadeLetters
+            text={dict.hero.titleLine2}
+            delay={280 + [...(dict.hero.titleLine1 || '')].length * 130 + 280}
+            step={130}
+            duration={3.2}
+            className="block pl-[0.08em] italic text-areia-200/90"
+          />
         </h1>
 
         <div className="mt-12 grid gap-10 lg:grid-cols-[1.1fr_auto] lg:items-end">

@@ -43,6 +43,7 @@ module.exports = {
       fontFamily: {
         serif: ['var(--font-serif)', 'Georgia', 'Cambria', 'serif'],
         sans: ['var(--font-sans)', 'system-ui', '-apple-system', 'Segoe UI', 'sans-serif'],
+        display: ['var(--font-display)', 'Impact', 'Arial Narrow', 'sans-serif'],
       },
       fontSize: {
         // Escala com respiro: titulos grandes, texto curto
@@ -69,10 +70,20 @@ module.exports = {
           '0%, 100%': { transform: 'scale(1)', opacity: '0.5' },
           '50%': { transform: 'scale(1.06)', opacity: '0.75' },
         },
+        'line-draw': {
+          '0%': { transform: 'scaleX(0)', opacity: '0' },
+          '100%': { transform: 'scaleX(1)', opacity: '1' },
+        },
+        'sun-rise': {
+          '0%': { opacity: '0.35', transform: 'translate(-50%, -46%) scale(0.86)' },
+          '100%': { opacity: '1', transform: 'translate(-50%, -50%) scale(1)' },
+        },
       },
       animation: {
         'fade-rise': 'fade-rise 1.1s cubic-bezier(0.22, 0.61, 0.36, 1) both',
         'slow-breath': 'slow-breath 11s ease-in-out infinite',
+        'line-draw': 'line-draw 0.9s cubic-bezier(0.22, 0.61, 0.36, 1) both',
+        'sun-rise': 'sun-rise 1.4s cubic-bezier(0.22, 0.61, 0.36, 1) both',
       },
     },
   },

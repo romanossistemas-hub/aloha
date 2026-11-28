@@ -1,35 +1,35 @@
 {
   "meta": {
-    "title": "Aloha Malie — massagem terapêutica e recovery em São Conrado, Rio de Janeiro",
-    "description": "Massagem terapêutica com Renato Pires e Myrian Lemos ao pé da Pedra da Gávea. Fale com a casa pelo WhatsApp e conheça mais.",
-    "keywords": "massagem terapêutica Rio de Janeiro, recovery São Conrado, sauna e banheira de gelo, retiro Rio de Janeiro, Lomi Lomi, Thai, Deep Tissue, yoga São Conrado"
+    "title": "Aloha Sabai — massagem terapêutica, desportiva e relaxante em Ipanema",
+    "description": "Estúdio de massagem em Ipanema com Renato Pires e Myrian Lemos. Escolha entre massagem terapêutica, desportiva ou relaxante. Metrô Praça General Osório.",
+    "keywords": "massagem Ipanema, massagem terapêutica Rio de Janeiro, massagem desportiva, massagem relaxante, Lomi Lomi, Thai, Deep Tissue, Praça General Osório"
   },
   "pages": {
     "therapists": {
       "title": "Terapeutas",
-      "description": "Conheça Renato Pires e Myrian Lemos: bio, técnicas e depoimentos. Agende uma massagem terapêutica em São Conrado, Rio de Janeiro."
+      "description": "Conheça Renato Pires e Myrian Lemos: bio, técnicas e depoimentos. Agende uma massagem no estúdio de Ipanema."
     },
     "booking": {
       "title": "Entrar em contato",
-      "description": "Deixe nome e telefone e fale com a casa pelo WhatsApp. Massagem terapêutica em São Conrado, Rio de Janeiro."
+      "description": "Deixe nome e telefone e fale com o estúdio pelo WhatsApp. Massagem em Ipanema, Rio de Janeiro."
     },
     "events": {
-      "title": "Cursos e Eventos",
-      "description": "Yoga, breathwork, meditação, rituais e formações em São Conrado. Agenda da casa e aluguel do salão de prática."
+      "title": "Três caminhos de massagem",
+      "description": "Massagem terapêutica, desportiva ou relaxante em Ipanema. Escolha o que o corpo pede."
     },
     "about": {
       "title": "Sobre",
-      "description": "A história da casa, de onde vem o nome Aloha, o método de trabalho e as perguntas frequentes sobre agendamento, sinal e cancelamento."
+      "description": "O Aloha Sabai é um estúdio de massagem em Ipanema. Método, terapeutas e perguntas sobre agendamento."
     },
     "contact": {
       "title": "Contato",
-      "description": "Fale com a casa pelo formulário ou pelo WhatsApp. São Conrado, ao pé da Pedra da Gávea."
+      "description": "Fale com o estúdio pelo formulário ou pelo WhatsApp. Ipanema, metrô Praça General Osório."
     }
   },
   "nav": {
     "home": "Início",
     "therapists": "Terapeutas",
-    "events": "Cursos e Eventos",
+    "events": "Massagens",
     "about": "Sobre",
     "contact": "Contato",
     "cta": "Contato",
@@ -38,26 +38,26 @@
     "skipToContent": "Ir para o conteúdo"
   },
   "hero": {
-    "eyebrow": "São Conrado · Rio de Janeiro",
+    "eyebrow": "Ipanema · Rio de Janeiro",
     "titleLine1": "Respire",
     "titleLine2": "mais devagar",
-    "lead": "Uma casa ao pé da Pedra da Gávea, cercada de Mata Atlântica, com riacho ao lado e som de cachoeira. Massagem terapêutica, recovery, movimento e poucos hóspedes por vez.",
+    "lead": "O Aloha Sabai é um estúdio de massagem em Ipanema. Você escolhe entre massagem terapêutica, desportiva ou relaxante, de acordo com o que busca para o bem-estar e a qualidade de vida.",
     "primaryCta": "Entrar em contato",
     "secondaryCta": "Conhecer os terapeutas",
-    "note": "A cerca de 30 minutos da Zona Sul. Sem voo, sem traslado, sem estrada."
+    "note": "Perto da praia. Metrô Praça General Osório."
   },
   "manifesto": {
     "lines": [
-      "A saída do caos não precisa de passagem aérea.",
-      "Aqui o cuidado é feito por mão humana, com tempo e silêncio.",
-      "Você chega no barulho e vai embora sabendo o que fazer na segunda-feira."
+      "Três caminhos. Um mesmo cuidado.",
+      "Terapêutica, desportiva ou relaxante — o corpo escolhe o ritmo.",
+      "Você chega no barulho de Ipanema e sai mais presente no próprio dia."
     ],
-    "body": "A casa funciona como portal e como ponte: bem-estar, terapias integrativas, comunidade e hospedagem no mesmo endereço. O eixo é detox, autocuidado e autoconhecimento. Cuidado de verdade, sem promessa milagrosa."
+    "body": "O estúdio existe para o toque. Só massagem, com tempo e atenção, para quem quer se sentir melhor no dia a dia."
   },
   "therapists": {
     "eyebrow": "Terapeutas",
     "title": "Quem cuida de você",
-    "intro": "Cada sessão começa pela leitura do corpo, e só depois vem o toque. Conheça quem atende na casa e escolha com quem quer falar.",
+    "intro": "Cada sessão começa pela leitura do corpo, e só depois vem o toque. Conheça quem atende no estúdio e escolha com quem quer falar.",
     "techniquesTitle": "Técnicas",
     "workPhotoAlt": "{name} durante uma sessão de massagem",
     "bookWith": "Falar com",
@@ -67,7 +67,7 @@
     "bioTitle": "Sobre mim",
     "methodEyebrow": "O método",
     "methodTitle": "Três caminhos de toque",
-    "methodIntro": "Escolha a aba para conhecer cada massagem. O detalhe completo abre no modal, como no material do Renato.",
+    "methodIntro": "Três caminhos: terapêutica, desportiva e relaxante. Escolha a aba para conhecer cada massagem.",
     "openService": "Ver detalhes",
     "bookThis": "Entrar em contato",
     "closeModal": "Fechar",
@@ -81,7 +81,7 @@
     "howPlansWork": "Como funciona",
     "teamRatesIntro": "Valores das sessões avulsas com a equipe Aloha Sabai.",
     "teamRatesHint": "Toque no nome do serviço para abrir o detalhe no modal, quando houver.",
-    "plansHumanNote": "O upgrade para o plano mensal também pode ser combinado no fim da sessão, comigo ou com outro terapeuta da casa."
+    "plansHumanNote": "O upgrade para o plano mensal também pode ser combinado no fim da sessão, comigo ou com outro terapeuta do estúdio."
   },
   "testimonials": {
     "eyebrow": "Depoimentos",
@@ -100,7 +100,7 @@
   },
   "booking": {
     "eyebrow": "Contato",
-    "title": "Fale com a casa",
+    "title": "Fale com o estúdio",
     "intro": "Deixe seu nome e telefone. A gente abre o WhatsApp com a mensagem pronta para continuar a conversa.",
     "howTitle": "Como funciona",
     "steps": [
@@ -109,7 +109,7 @@
       "Toque em Entrar em contato: o WhatsApp abre com a mensagem pronta."
     ],
     "planTitle": "Plano mensal",
-    "planBody": "Existe a possibilidade de virar membro com o plano mensal. Na página do Renato estão os valores de referência; o fechamento e o upgrade também podem ser combinados no final do atendimento, direto com o Renato ou com o terapeuta que te atendeu.",
+    "planBody": "Existe a possibilidade de virar membro com o plano mensal. O fechamento e o upgrade combinam-se no final do atendimento, direto com o Renato ou com o terapeuta que te atendeu.",
     "therapistLabel": "Com quem",
     "name": "Nome",
     "phone": "Telefone / WhatsApp",
@@ -119,49 +119,49 @@
     "ctaButton": "Entrar em contato"
   },
   "events": {
-    "eyebrow": "Cursos e Eventos",
-    "title": "O salão também recebe o trabalho de outras pessoas",
-    "intro": "Yoga, breathwork, meditação, rituais, cerimônias, cursos e formações. Para quem organiza, o salão de prática fica disponível para aluguel.",
+    "eyebrow": "Massagens",
+    "title": "Três caminhos, um estúdio",
+    "intro": "Massagem terapêutica, desportiva ou relaxante. Você escolhe o que busca para o bem-estar e a qualidade de vida.",
     "cards": [
       {
-        "title": "Agenda da casa",
-        "body": "Aulas regulares, encontros sazonais e práticas abertas. A agenda é divulgada por e-mail antes de ir para as redes."
+        "title": "Terapêutica",
+        "body": "Para tensões, nós e o que o corpo pede com mais precisão. O toque acompanha a resposta muscular."
       },
       {
-        "title": "Aluguel do salão",
-        "body": "Para cursos, rituais, cerimônias e formações, com uso do jardim e do recovery combinado à parte."
+        "title": "Desportiva",
+        "body": "Para treino, prova e recuperação. A sessão se adapta à fase em que você está."
       },
       {
-        "title": "Comunidade do entorno",
-        "body": "Yoga, breathwork e filosofia com vizinhos e com o colégio público da própria rua."
+        "title": "Relaxante",
+        "body": "Para desacelerar. Quando o dia já acabou, mas a mente ainda não."
       }
     ],
-    "emptyTitle": "Ainda não há datas publicadas",
-    "emptyBody": "A primeira agenda sai junto com a abertura da casa. Quem está na lista recebe antes.",
-    "cta": "Receber a agenda"
+    "emptyTitle": "Agende pelo WhatsApp",
+    "emptyBody": "Horários saem combinados com o terapeuta. Quem está na lista recebe avisos de agenda.",
+    "cta": "Receber avisos"
   },
   "about": {
     "eyebrow": "Sobre",
-    "title": "Duas casas viraram uma",
+    "title": "Um estúdio de massagem em Ipanema",
     "body": [
-      "Renato Pires e Manuela Nogueira conduzem o trabalho. Antes disso vieram o Aloha Sabai Spa e a Mana House, duas casas do mesmo time, agora reunidas em endereço próprio — onde os dois também moram.",
-      "A palavra Aloha ficou. Vem das operações anteriores, tem ligação com o surf e com a filosofia havaiana que orienta o trabalho: cuidar de quem chega como se fosse da casa.",
-      "O método é simples de descrever e difícil de encontrar: leitura do corpo, massagem de padrão internacional, contraste de calor e frio, respiração e um plano para depois. Sem promessa de cura, sem discurso de autoajuda."
+      "O Aloha Sabai funciona como um estúdio de massagem em Ipanema. A ideia é simples: a pessoa escolhe entre massagem terapêutica, desportiva e relaxante, de acordo com o que busca para o bem-estar e a qualidade de vida.",
+      "Renato Pires e a equipe atendem com leitura do corpo primeiro, e só depois o toque. O trabalho une Lomi Lomi, Deep Tissue e Thai Massage, sem promessa de cura e sem discurso de autoajuda.",
+      "Para situar o estúdio: Ipanema, perto da praia, com o metrô Praça General Osório como referência."
     ],
     "quote": "Cuidado de verdade, sem promessa milagrosa.",
-    "statsTitle": "A casa em números",
+    "statsTitle": "Como chegar",
     "stats": [
       {
-        "value": "1.250 m²",
-        "label": "de terreno cercado de Mata Atlântica"
+        "value": "Ipanema",
+        "label": "estúdio de massagem na Zona Sul do Rio"
       },
       {
-        "value": "2 a 12",
-        "label": "pessoas por grupo, um grupo por vez"
+        "value": "Praia",
+        "label": "referência de bairro e de ritmo"
       },
       {
-        "value": "~30 min",
-        "label": "da Zona Sul, sem voo e sem estrada"
+        "value": "Osório",
+        "label": "metrô Praça General Osório"
       }
     ]
   },
@@ -170,35 +170,35 @@
     "title": "O que costumam perguntar antes de vir",
     "items": [
       {
-        "q": "Onde exatamente fica a casa?",
-        "a": "Em São Conrado, ao pé da Pedra da Gávea, a cerca de 30 minutos da Zona Sul do Rio. O endereço completo é enviado na confirmação do agendamento."
+        "q": "Onde fica o estúdio?",
+        "a": "Em Ipanema, Rio de Janeiro. A referência é a praia e o metrô Praça General Osório. O endereço completo segue na confirmação do agendamento."
+      },
+      {
+        "q": "Que tipo de massagem vocês fazem?",
+        "a": "Massagem terapêutica, desportiva e relaxante. Você escolhe de acordo com o que o corpo pede naquele momento."
       },
       {
         "q": "Como funciona o contato?",
-        "a": "Na página de contato você deixa nome e telefone e toca em Entrar em contato. O WhatsApp abre com a mensagem pronta; a gente combina o horário e o restante por lá."
+        "a": "Na página de contato você deixa nome e telefone e toca em Entrar em contato. O WhatsApp abre com a mensagem pronta; a gente combina o horário por lá."
       },
       {
         "q": "Prefiro falar direto no WhatsApp?",
-        "a": "Sim. Use o botão flutuante ou o formulário de contato: a mensagem já vai pronta em português ou inglês, conforme o idioma da página."
+        "a": "Sim. Use o botão flutuante ou o formulário: a mensagem já vai pronta em português ou inglês, conforme o idioma da página."
       },
       {
         "q": "Existe plano mensal?",
-        "a": "Sim. Na página do Renato você encontra os planos e valores de referência. O fechamento e o upgrade também podem ser combinados no final do atendimento, direto com o Renato ou com o terapeuta que atendeu."
+        "a": "Sim. O fechamento e o upgrade combinam-se no final do atendimento, direto com o Renato ou com o terapeuta que atendeu."
       },
       {
         "q": "Qual é a política de cancelamento?",
         "a": "Sessões podem ser canceladas até 24h antes, com devolução integral do sinal. Depois desse prazo, ou em caso de não comparecimento, o sinal não é devolvido. Remarcar dentro do prazo não tem custo."
-      },
-      {
-        "q": "Posso levar meu cachorro?",
-        "a": "Sim, com regras: até determinado porte e apenas animais comprovadamente bem comportados. Combine antes, porque o silêncio da casa e o acordo com a vizinhança vêm primeiro."
       }
     ]
   },
   "newsletter": {
     "eyebrow": "Lista de avisos",
-    "title": "As datas saem por e-mail antes de ir para as redes",
-    "body": "Cursos, retiros, eventos sazonais e as primeiras vagas de hospedagem. Pouco volume, sem venda agressiva, descadastro em um clique.",
+    "title": "Novidades de agenda por e-mail",
+    "body": "Horários, terapeutas e o que o estúdio quiser avisar antes das redes. Pouco volume, descadastro em um clique.",
     "emailLabel": "Seu e-mail",
     "emailPlaceholder": "nome@email.com",
     "nameLabel": "Seu nome",
@@ -211,8 +211,8 @@
   },
   "contact": {
     "eyebrow": "Contato",
-    "title": "Fale com a casa",
-    "body": "Conte o que você procura e a gente responde pelo WhatsApp. Se preferir, chame direto pelo botão.",
+    "title": "Fale com o estúdio",
+    "body": "Conte se busca massagem terapêutica, desportiva ou relaxante. A gente responde pelo WhatsApp. Se preferir, chame direto pelo botão.",
     "whatsappCta": "Chamar no WhatsApp",
     "form": {
       "name": "Nome",
@@ -223,26 +223,23 @@
       "phonePlaceholder": "(21) 90000-0000",
       "interest": "O que você procura",
       "interestOptions": [
-        "Sessão de massagem",
+        "Massagem terapêutica",
+        "Massagem desportiva",
+        "Massagem relaxante",
         "Plano mensal",
-        "Recovery (sauna e gelo)",
-        "Aula ou curso",
-        "Hospedagem de retiro",
-        "Retiro privativo ou grupo",
-        "Aluguel do salão",
         "Outro assunto"
       ],
       "people": "Quantas pessoas",
       "peoplePlaceholder": "1",
       "dates": "Datas de interesse",
       "datesPlaceholder": "Opcional",
-      "source": "Como conheceu a casa",
+      "source": "Como conheceu o estúdio",
       "sourceOptions": [
         "Indicação de alguém",
         "Instagram",
         "Busca no Google",
-        "Já fui cliente do Aloha Sabai ou da Mana House",
-        "Sou vizinho da região",
+        "Já fui cliente do Aloha Sabai",
+        "Moro em Ipanema ou perto",
         "Outro"
       ],
       "message": "Quer contar mais alguma coisa?",
@@ -258,7 +255,7 @@
     "info": [
       {
         "label": "Região",
-        "value": "São Conrado, ao pé da Pedra da Gávea"
+        "value": "Ipanema — metrô Praça General Osório"
       },
       {
         "label": "Atendimento",
@@ -269,10 +266,10 @@
         "value": "contato@alohamalie.com.br"
       }
     ],
-    "addressNote": "O endereço completo é enviado na confirmação. É assim que a casa mantém a discrição com a vizinhança."
+    "addressNote": "O endereço completo é enviado na confirmação do agendamento. Referências: praia de Ipanema e metrô Praça General Osório."
   },
   "footer": {
-    "about": "Casa de retiro e recovery em São Conrado, Rio de Janeiro. Massagem terapêutica, recovery, movimento e hospedagem, com poucas pessoas por vez.",
+    "about": "Estúdio de massagem em Ipanema. Terapêutica, desportiva ou relaxante — você escolhe o que busca para o bem-estar.",
     "navTitle": "Navegar",
     "legalTitle": "Documentos",
     "followTitle": "Acompanhar",
@@ -287,11 +284,11 @@
     "updatedAt": "Atualizado em setembro de 2026",
     "privacy": {
       "title": "Política de Privacidade",
-      "intro": "Esta política explica quais dados a casa coleta pelo site, para que servem e como você pede a exclusão deles.",
+      "intro": "Esta política explica quais dados o estúdio coleta pelo site, para que servem e como você pede a exclusão deles.",
       "sections": [
         {
           "heading": "Quais dados coletamos",
-          "body": "Apenas o que você digita nos formulários: nome, e-mail, telefone, datas de interesse, número de pessoas, como conheceu a casa e a mensagem que escrever. Não usamos formulário para dado de saúde, e pedimos que você não escreva diagnóstico ou informação médica nos campos abertos."
+          "body": "Apenas o que você digita nos formulários: nome, e-mail, telefone, o tipo de massagem que procura, como conheceu o estúdio e a mensagem que escrever. Não usamos formulário para dado de saúde, e pedimos que você não escreva diagnóstico ou informação médica nos campos abertos."
         },
         {
           "heading": "Para que usamos",
@@ -311,37 +308,25 @@
         },
         {
           "heading": "Seus direitos",
-          "body": "Você pode pedir acesso, correção ou exclusão dos seus dados, conforme a LGPD (Lei 13.709/2018), escrevendo para o e-mail de contato da casa. Respondemos em até 15 dias."
+          "body": "Você pode pedir acesso, correção ou exclusão dos seus dados, conforme a LGPD (Lei 13.709/2018), escrevendo para o e-mail de contato do estúdio. Respondemos em até 15 dias."
         }
       ]
     },
     "terms": {
       "title": "Termos de Uso",
-      "intro": "Estas condições valem para o uso do site e para agendamentos, planos mensais e reservas feitos por ele.",
+      "intro": "Estas condições valem para o uso do site e para agendamentos e planos mensais feitos por ele.",
       "sections": [
         {
-          "heading": "O que a casa oferece",
-          "body": "Massagem terapêutica, recovery, práticas de movimento, cursos e hospedagem de retiro. Os serviços são de bem-estar e autocuidado. Não são tratamento médico, não substituem acompanhamento de saúde e não há promessa de cura."
+          "heading": "O que o estúdio oferece",
+          "body": "Massagem terapêutica, desportiva e relaxante em Ipanema. Os serviços são de bem-estar e autocuidado. Não são tratamento médico, não substituem acompanhamento de saúde e não há promessa de cura."
         },
         {
           "heading": "Antes da sessão",
-          "body": "Se você tem condição de saúde relevante, está gestante, em recuperação de cirurgia ou sob orientação médica restritiva, avise a equipe antes. Alguns recursos, como a banheira de gelo e a sauna, podem não ser indicados."
+          "body": "Se você tem condição de saúde relevante, está gestante, em recuperação de cirurgia ou sob orientação médica restritiva, avise a equipe antes."
         },
         {
           "heading": "Agendamento e pontualidade",
-          "body": "Todo atendimento é com agendamento prévio. Atrasos reduzem o tempo da sessão, porque a agenda é organizada para não sobrepor pessoas na casa."
-        },
-        {
-          "heading": "Seleção e convivência",
-          "body": "A casa recebe poucas pessoas por vez e a composição dos grupos é definida pela equipe. Silêncio, discrição e respeito à vizinhança são condição de permanência."
-        },
-        {
-          "heading": "Animais",
-          "body": "Pet friendly com regras: até determinado porte e apenas animais comprovadamente bem comportados, combinados com antecedência."
-        },
-        {
-          "heading": "Retiros guiados",
-          "body": "Nos retiros guiados não há consumo de álcool nem música ambiente. É parte do desenho da experiência."
+          "body": "Todo atendimento é com agendamento prévio. Atrasos reduzem o tempo da sessão, para não sobrepor horários."
         },
         {
           "heading": "Preços",
@@ -351,22 +336,18 @@
     },
     "cancellation": {
       "title": "Cancelamento e Reembolso",
-      "intro": "Prazos curtos e claros, para que a agenda de uma casa pequena funcione para todo mundo.",
+      "intro": "Prazos curtos e claros, para que a agenda do estúdio funcione para todo mundo.",
       "sections": [
         {
-          "heading": "Sessões, aulas e recovery",
+          "heading": "Sessões de massagem",
           "body": "O horário é confirmado com o pagamento do sinal, que é abatido do valor da sessão. Cancelamento com no mínimo 24 horas de antecedência: devolução integral do sinal. Menos de 24 horas ou não comparecimento: o sinal não é devolvido. O remarcamento dentro do prazo é livre e não gera custo."
-        },
-        {
-          "heading": "Hospedagem e retiros",
-          "body": "Cancelamento com no mínimo 4 dias de antecedência da data de entrada: devolução integral. Dentro dos 4 dias: sem reembolso, porque a casa recebe um grupo por vez e a data deixa de ser oferecida a outras pessoas."
         },
         {
           "heading": "Plano mensal",
           "body": "O plano pode ser encerrado a qualquer momento, com aviso antes da próxima cobrança. As horas não usadas no mês não acumulam para o mês seguinte. Nas versões trimestral, semestral e anual, o valor travado vale pelo período contratado."
         },
         {
-          "heading": "Quando a casa cancela",
+          "heading": "Quando o estúdio cancela",
           "body": "Se precisarmos cancelar por motivo de força maior, você escolhe entre remarcar sem custo ou receber a devolução integral."
         },
         {

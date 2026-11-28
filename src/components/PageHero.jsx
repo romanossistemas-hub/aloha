@@ -1,3 +1,5 @@
+import FadeLetters from './FadeLetters';
+
 /**
  * Topo escuro das paginas internas. Mantem o cabecalho transparente com
  * texto claro, igual ao da pagina inicial.
@@ -12,22 +14,30 @@ export default function PageHero({ eyebrow, title, intro, children }) {
       </div>
 
       <div className="container-site relative">
-        {eyebrow ? <p className="eyebrow animate-fade-rise text-agua-200/80">{eyebrow}</p> : null}
-        <h1
-          className="mt-6 max-w-4xl animate-fade-rise text-display-sm text-areia-100 lg:text-display-md"
-          style={{ animationDelay: '120ms' }}
-        >
-          {title}
-        </h1>
+        {eyebrow ? (
+          <p className="eyebrow animate-fade-rise text-agua-200/80" style={{ animationDelay: '80ms' }}>
+            {eyebrow}
+          </p>
+        ) : null}
+        <FadeLetters
+          as="h1"
+          text={title}
+          delay={160}
+          className="mt-6 max-w-4xl text-display-sm text-areia-100 lg:text-display-md"
+        />
         {intro ? (
           <p
             className="mt-6 max-w-prose animate-fade-rise text-lg leading-relaxed text-pretty text-areia-200/75"
-            style={{ animationDelay: '240ms' }}
+            style={{ animationDelay: '420ms' }}
           >
             {intro}
           </p>
         ) : null}
-        {children}
+        {children ? (
+          <div className="animate-fade-rise" style={{ animationDelay: '560ms' }}>
+            {children}
+          </div>
+        ) : null}
       </div>
     </section>
   );

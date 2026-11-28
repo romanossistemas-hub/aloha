@@ -10,11 +10,6 @@ export default function Contact({ locale, dict, showHeading = true }) {
   const [status, setStatus] = useState('idle');
   const [interest, setInterest] = useState(form.interestOptions[0]);
 
-  // Datas e numero de pessoas so aparecem quando fazem sentido, para que a
-  // triagem nao pareca interrogatorio na primeira tela do formulario.
-  const stayOptions = form.interestOptions.slice(3);
-  const needsStayFields = stayOptions.includes(interest);
-
   const onSubmit = async (event) => {
     event.preventDefault();
     if (status === 'loading') return;
@@ -155,38 +150,6 @@ export default function Contact({ locale, dict, showHeading = true }) {
                     ))}
                   </select>
                 </div>
-
-                {needsStayFields ? (
-                  <>
-                    <div>
-                      <label htmlFor="ct-people" className="field-label">
-                        {form.people}
-                      </label>
-                      <input
-                        id="ct-people"
-                        name="people"
-                        type="number"
-                        min="1"
-                        max="12"
-                        placeholder={form.peoplePlaceholder}
-                        className="field"
-                      />
-                    </div>
-
-                    <div>
-                      <label htmlFor="ct-dates" className="field-label">
-                        {form.dates}
-                      </label>
-                      <input
-                        id="ct-dates"
-                        name="dates"
-                        type="text"
-                        placeholder={form.datesPlaceholder}
-                        className="field"
-                      />
-                    </div>
-                  </>
-                ) : null}
 
                 <div className="sm:col-span-2">
                   <label htmlFor="ct-source" className="field-label">

@@ -9,8 +9,6 @@ export default function Footer({ locale, dict }) {
   const nav = [
     { href: pageHref(locale), label: dict.nav.home },
     { href: pageHref(locale, routes.therapists), label: dict.nav.therapists },
-    { href: pageHref(locale, routes.booking), label: dict.nav.cta },
-    { href: pageHref(locale, routes.events), label: dict.nav.events },
     { href: pageHref(locale, routes.about), label: dict.nav.about },
     { href: `${pageHref(locale, routes.about)}#faq`, label: 'FAQ' },
     { href: pageHref(locale, routes.contact), label: dict.nav.contact },

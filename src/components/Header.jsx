@@ -15,14 +15,12 @@ export default function Header({ locale, dict }) {
 
   const links = [
     { href: pageHref(locale, routes.therapists), label: dict.nav.therapists },
-    { href: pageHref(locale, routes.events), label: dict.nav.events },
     { href: pageHref(locale, routes.about), label: dict.nav.about },
   ];
 
   const mobileLinks = [
     { href: pageHref(locale), label: dict.nav.home },
     ...links,
-    { href: pageHref(locale, routes.booking), label: dict.nav.cta },
     { href: pageHref(locale, routes.contact), label: dict.nav.contact },
   ];
 
@@ -62,7 +60,7 @@ export default function Header({ locale, dict }) {
     <>
       <a
         href="#conteudo"
-        className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[60] focus:rounded-full focus:bg-mata-800 focus:px-5 focus:py-2 focus:text-sm focus:text-areia-100"
+        className="fixed left-4 top-4 z-[60] -translate-y-[calc(100%+2rem)] rounded-full bg-mata-800 px-5 py-2 text-sm text-areia-100 transition-transform focus:translate-y-0"
       >
         {dict.nav.skipToContent}
       </a>

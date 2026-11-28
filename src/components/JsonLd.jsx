@@ -6,8 +6,8 @@ const Script = ({ data }) => (
 );
 
 /**
- * Dados estruturados para busca local. O endereco de rua fica de fora
- * enquanto a casa nao abre; bairro e cidade ja ajudam o SEO local.
+ * Dados estruturados para busca local. Bairro e referencia de metro
+ * situam o estudio em Ipanema sem publicar o endereco de rua.
  */
 export default async function JsonLd({ locale, dict }) {
   const therapists = await getTherapists();
@@ -23,11 +23,11 @@ export default async function JsonLd({ locale, dict }) {
         sameAs: [siteConfig.contact.instagram],
         address: {
           '@type': 'PostalAddress',
-          addressLocality: 'São Conrado',
+          addressLocality: 'Ipanema',
           addressRegion: 'RJ',
           addressCountry: 'BR',
         },
-        areaServed: ['São Conrado', 'Barra da Tijuca', 'Zona Sul do Rio de Janeiro'],
+        areaServed: ['Ipanema', 'Zona Sul do Rio de Janeiro'],
         employee: therapists.map((therapist) => ({
           '@type': 'Person',
           name: therapist.name,
